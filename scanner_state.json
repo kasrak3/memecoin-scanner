@@ -1,50 +1,5 @@
 {
   "pending": {
-    "3obQvbo8XJiyJbeTpYUytLbPU4CRKbQBnrEMrbpGpump": {
-      "symbol": "DEBTDOG",
-      "created_at": "2026-11-28T20:13:40.270943992Z",
-      "first_seen": "2026-11-28T20:13:46.726009+00:00"
-    },
-    "7EhLQVg9u3ecZuQk4fhmr1EHh9JaEzKXXjUJGj3zpump": {
-      "symbol": "skmp",
-      "created_at": "2026-11-28T20:13:39.414662436Z",
-      "first_seen": "2026-11-28T20:13:46.726009+00:00"
-    },
-    "kEPoztSd7nkYjVATqi1uasfCsg129NNG7KycQnRpump": {
-      "symbol": "$REXTON",
-      "created_at": "2026-11-28T20:13:33.568449048Z",
-      "first_seen": "2026-11-28T20:13:46.726009+00:00"
-    },
-    "2Azo9p9YHNYUdevVyKZXHdkV5hQPRQ9PBxsz7YL4iskD": {
-      "symbol": "",
-      "created_at": "2026-11-28T20:13:33.088123505Z",
-      "first_seen": "2026-11-28T20:13:46.726009+00:00"
-    },
-    "Dxrz7zzYfFZJDwkVZKKyE9UqYUNjqwgWC6khRbp7zrm": {
-      "symbol": "Mooncat",
-      "created_at": "2026-11-28T20:13:31.850627908Z",
-      "first_seen": "2026-11-28T20:13:46.726009+00:00"
-    },
-    "E3wYWbkYtazVBVUS3sYYhA57EAUeS6CjE7LqhVYKpump": {
-      "symbol": "DICE",
-      "created_at": "2026-11-28T20:13:30.142239595Z",
-      "first_seen": "2026-11-28T20:13:46.726009+00:00"
-    },
-    "2BT1BGqhZBPy3ohACW3uGzVxgL9mvvKLFkxdR6uxPukb": {
-      "symbol": "MPN",
-      "created_at": "2026-11-28T20:13:29.427597976Z",
-      "first_seen": "2026-11-28T20:13:46.726009+00:00"
-    },
-    "AeG8dfdQVa2zUYFWgSXZe1A2UNpRnFgYPebqWXMqsbZJ": {
-      "symbol": "CLAIMED",
-      "created_at": "2026-11-28T20:13:28.854779858Z",
-      "first_seen": "2026-11-28T20:13:46.726009+00:00"
-    },
-    "TeWbWtf457rsMLZSbV7QGAX14r5ESn29qMefXmXv71h": {
-      "symbol": "CLAIMED",
-      "created_at": "2026-11-28T20:13:28.48532063Z",
-      "first_seen": "2026-11-28T20:13:46.726009+00:00"
-    },
     "9sXMj4eAZ9MQckKjg9SCzsYcMPJsZMDBepRGLAvxZD1a": {
       "symbol": "",
       "created_at": "2026-11-28T20:15:46.771872906Z",
@@ -1843,7 +1798,12 @@
     "24fX96RRnLtchpepshHFtRy6qFXDzt4WKMubLzHMwe5r": {
       "symbol": "CROCS",
       "created_at": "2026-11-28T21:51:25.775723347Z",
-      "first_seen": "2026-11-28T21:51:41.408398+00:00"
+      "first_seen": "2026-11-28T21:51:41.408398+00:00",
+      "confirm": {
+        "liquidity": 11027.8,
+        "market_cap": 26906,
+        "at": "2026-11-28T22:15:43.668817+00:00"
+      }
     },
     "FpskautnJAGrFeXY4NJYtmdbvdZwemwG5ttihQhRpump": {
       "symbol": "trench",
@@ -2209,6 +2169,56 @@
       "symbol": "LOCK IN",
       "created_at": "2026-11-28T22:12:37.99751711Z",
       "first_seen": "2026-11-28T22:12:50.585167+00:00"
+    },
+    "3hCzSV1ij6NKNGbuh5FHVsmF8wa1fKbb2o1RLwZ6pump": {
+      "symbol": "GrenCAT",
+      "created_at": "2026-11-28T22:15:40.425134335Z",
+      "first_seen": "2026-11-28T22:15:43.668414+00:00"
+    },
+    "6ACyfxbv2qyDxQcKMwoi1gUenYvMycNHUEGW7iSHJy46": {
+      "symbol": "CENTED",
+      "created_at": "2026-11-28T22:15:38.826720879Z",
+      "first_seen": "2026-11-28T22:15:43.668414+00:00"
+    },
+    "9JHStf5rgCMAVS126YBpPnP4gnZLytY2taHvv8ZJpump": {
+      "symbol": "MARLBORO",
+      "created_at": "2026-11-28T22:15:37.422197113Z",
+      "first_seen": "2026-11-28T22:15:43.668414+00:00"
+    },
+    "28WsxKVMh98bcHHyoF5JLK2NBsePvZE7S7U1TfRPmDTV": {
+      "symbol": "",
+      "created_at": "2026-11-28T22:15:36.111075694Z",
+      "first_seen": "2026-11-28T22:15:43.668414+00:00"
+    },
+    "DpEy2T88SatBQpzCnRthXgoxnWF1sLs1ayAnDJdiQ9dE": {
+      "symbol": "ETH-UP",
+      "created_at": "2026-11-28T22:15:31.794241261Z",
+      "first_seen": "2026-11-28T22:15:43.668414+00:00"
+    },
+    "G7Z4SsHfZmXsyy5qfgojZDtJwrZ2CKiq3VYJCMaFpump": {
+      "symbol": "MONY",
+      "created_at": "2026-11-28T22:15:31.624602668Z",
+      "first_seen": "2026-11-28T22:15:43.668414+00:00"
+    },
+    "4CCSTXvLxxqruyw3UT2L9KNen2Y4piqTV4W9bYx3pump": {
+      "symbol": "CHIMP",
+      "created_at": "2026-11-28T22:15:23.855678304Z",
+      "first_seen": "2026-11-28T22:15:43.668414+00:00"
+    },
+    "VofS5UG7Xh6mpMCx9xpEudwE72uJaycXRyV1SsMpump": {
+      "symbol": "DERP",
+      "created_at": "2026-11-28T22:15:23.414499246Z",
+      "first_seen": "2026-11-28T22:15:43.668414+00:00"
+    },
+    "7erwS4Np4SsHs8Ngu6yBMajf4TDK3i3z7h317rPvpump": {
+      "symbol": "musk",
+      "created_at": "2026-11-28T22:15:23.397684397Z",
+      "first_seen": "2026-11-28T22:15:43.668414+00:00"
+    },
+    "DCLZ2S8qoGw8ubjnd2mL3jK4q8r7aXZLjnBULYYyRgfE": {
+      "symbol": "Shitcoin",
+      "created_at": "2026-11-28T22:15:23.383876669Z",
+      "first_seen": "2026-11-28T22:15:43.668414+00:00"
     }
   },
   "alerted": [
