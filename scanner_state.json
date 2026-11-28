@@ -465,11 +465,6 @@
       "created_at": "2026-11-28T20:13:31.850627908Z",
       "first_seen": "2026-11-28T20:13:46.726009+00:00"
     },
-    "Br2DyMqtc1xQJzMaivKerW6PksEKbVBnSjWNvK1cBVRo": {
-      "symbol": "COOK",
-      "created_at": "2026-11-28T20:13:30.67704589Z",
-      "first_seen": "2026-11-28T20:13:46.726009+00:00"
-    },
     "E3wYWbkYtazVBVUS3sYYhA57EAUeS6CjE7LqhVYKpump": {
       "symbol": "DICE",
       "created_at": "2026-11-28T20:13:30.142239595Z",
@@ -1719,6 +1714,56 @@
       "symbol": "MPN",
       "created_at": "2026-11-28T21:15:57.493518807Z",
       "first_seen": "2026-11-28T21:16:15.147212+00:00"
+    },
+    "61wofV1sLSAybJQBpTQgTUNMfp9eNG2kHqC8bsLtpump": {
+      "symbol": "q",
+      "created_at": "2026-11-28T21:19:30.78873546Z",
+      "first_seen": "2026-11-28T21:19:36.373916+00:00"
+    },
+    "5p87zkhJL5SREotPrzsQa2MMbfe89gqAmgcrmWhnBBLM": {
+      "symbol": "",
+      "created_at": "2026-11-28T21:19:30.152155145Z",
+      "first_seen": "2026-11-28T21:19:36.373916+00:00"
+    },
+    "597TDXW8RsT8YyVnduUnB1phDfjfftaiJMEjRfERetV5": {
+      "symbol": "KarenBench",
+      "created_at": "2026-11-28T21:19:30.008525824Z",
+      "first_seen": "2026-11-28T21:19:36.373916+00:00"
+    },
+    "B3y3ntAbnFmoA4kmBsohuxpHv4dXASFN8PMw8yivpump": {
+      "symbol": "KARENBENCH",
+      "created_at": "2026-11-28T21:19:28.177855651Z",
+      "first_seen": "2026-11-28T21:19:36.373916+00:00"
+    },
+    "HauViaEUw85bJmn9uuGJvGkfBx95a5XaPw6WddKvpump": {
+      "symbol": "Lucia",
+      "created_at": "2026-11-28T21:19:27.513788914Z",
+      "first_seen": "2026-11-28T21:19:36.373916+00:00"
+    },
+    "GSwQ3xCf8wrdzkJGwK3aLs9JetxdWbRaF75CY3aP9ke2": {
+      "symbol": "KarenBench",
+      "created_at": "2026-11-28T21:19:26.727235777Z",
+      "first_seen": "2026-11-28T21:19:36.373916+00:00"
+    },
+    "Hm5NRye6MmiaLH4sHVfyih8jy9PoB3Egjz9AmcFcg7Dx": {
+      "symbol": "KARENBENCH",
+      "created_at": "2026-11-28T21:19:26.683157915Z",
+      "first_seen": "2026-11-28T21:19:36.373916+00:00"
+    },
+    "7Zn9Vbt3ecGwxUZGoo2x5GANwq7yMdzEs5k7FPe9pump": {
+      "symbol": "$FFY",
+      "created_at": "2026-11-28T21:19:26.387711474Z",
+      "first_seen": "2026-11-28T21:19:36.373916+00:00"
+    },
+    "7oKDAMX6vCTc5Wo6Q9y5FpsFb4pH9e5Fd1wdnmrfcv8L": {
+      "symbol": "MPN",
+      "created_at": "2026-11-28T21:19:26.310218473Z",
+      "first_seen": "2026-11-28T21:19:36.373916+00:00"
+    },
+    "2jdbjkbvAYGYYg6rt9rBRHLQ73y3kb7NHRARj4eTzRVV": {
+      "symbol": "HOG",
+      "created_at": "2026-11-28T21:19:24.615364223Z",
+      "first_seen": "2026-11-28T21:19:36.373916+00:00"
     }
   },
   "alerted": [
@@ -2368,7 +2413,6 @@
     "ANxUJcRwevw9xcWMQNrwgpzcdeSgXzNq6hLUxGG3pump"
   ],
   "rejected": [
-    "FbHh44vprjUe13zjM3FTdZ9pgkH7NFbKjTq1erZRX6CT",
     "77p2aJwDzgt6VZ4f5nShsZnUsjbjHMHxhN6urpTCzyBq",
     "G32fYWxicCq2HFhEu4Yf9CJwgykiNM9k1dtFmNuZ4Rgk",
     "2orCbThej4LRDwb7RL6o8av5Jc3Yvu2DggpyKNgetGKP",
@@ -4367,6 +4411,7 @@
     "9yVMdhtSwgsJJeVaj52YBCAt2KSwgkpSqTdMhDyoHubE",
     "8hKUJ6XTu4WoaVz8oBHDhEhH7CqgzrhRdXoz2fZqKcqY",
     "91mhcHvPXZDGrsaA6jtyTw8yFkKwVGxFxcb3BYfsBsLe",
-    "B7f1NRQeVwo9reU31K1hGDNLx9sveA3vjwdSS2Wt9mVt"
+    "B7f1NRQeVwo9reU31K1hGDNLx9sveA3vjwdSS2Wt9mVt",
+    "Br2DyMqtc1xQJzMaivKerW6PksEKbVBnSjWNvK1cBVRo"
   ]
 }
