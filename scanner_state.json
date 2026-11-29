@@ -1858,7 +1858,12 @@
     "5HqGNkuRnpWKBtbFaV48EC4Kdk8LfRM1tsS2Brm7pump": {
       "symbol": "capytrade",
       "created_at": "2026-11-29T01:27:43.453073148Z",
-      "first_seen": "2026-11-29T01:28:29.649100+00:00"
+      "first_seen": "2026-11-29T01:28:29.649100+00:00",
+      "confirm": {
+        "liquidity": 12834.06,
+        "market_cap": 39277,
+        "at": "2026-11-29T01:39:40.481125+00:00"
+      }
     },
     "8pV7RiJA5Jnkx47BLvvYRkWJVsqVsbs5SPQdGvWYpump": {
       "symbol": "$SWOJ",
@@ -2019,6 +2024,56 @@
       "symbol": "fable",
       "created_at": "2026-11-29T01:36:26.742783284Z",
       "first_seen": "2026-11-29T01:36:53.377778+00:00"
+    },
+    "Fks6GPnG3qE5vfKBKznsiZoHiG1jX6M7TgU8UukNpump": {
+      "symbol": "HUSS",
+      "created_at": "2026-11-29T01:39:30.503001932Z",
+      "first_seen": "2026-11-29T01:39:40.480777+00:00"
+    },
+    "zreLpKbgDguvXTF3N9pF5SHFZAaJkfsawgK2SzeR89e": {
+      "symbol": "WORTHY",
+      "created_at": "2026-11-29T01:39:26.060805628Z",
+      "first_seen": "2026-11-29T01:39:40.480777+00:00"
+    },
+    "2uTJA4e1eM5NezXBWXBYNbGDZ3bw36RUgt5MwxTCpump": {
+      "symbol": "sol",
+      "created_at": "2026-11-29T01:39:25.102397406Z",
+      "first_seen": "2026-11-29T01:39:40.480777+00:00"
+    },
+    "2FtJMdL6MCH59QfQBFz7zvSNAk8T8Tg79rXB9qxXpump": {
+      "symbol": "KEEF",
+      "created_at": "2026-11-29T01:39:24.653514175Z",
+      "first_seen": "2026-11-29T01:39:40.480777+00:00"
+    },
+    "8CXZPg8UBjoJg2D9mBxGeSmT1jwu2mvEQD7EF5m4AWZz": {
+      "symbol": "MPN",
+      "created_at": "2026-11-29T01:39:24.039086649Z",
+      "first_seen": "2026-11-29T01:39:40.480777+00:00"
+    },
+    "GDAa6UavgB2KeJWKdKjzwW1MtsW5eMhb3U64ywEdztbo": {
+      "symbol": "FORTNITE",
+      "created_at": "2026-11-29T01:39:21.087905746Z",
+      "first_seen": "2026-11-29T01:39:40.480777+00:00"
+    },
+    "vN2XXYaYTpAgBYGgMGvX2A2y8fy3gfLcYqAQU5vqKxV": {
+      "symbol": "",
+      "created_at": "2026-11-29T01:39:21.041144234Z",
+      "first_seen": "2026-11-29T01:39:40.480777+00:00"
+    },
+    "7iagLPo3BUWCRKP9RKKhfSu1AhnGFizej6q46Knb7iCu": {
+      "symbol": "\u054d\u0405\u13a0\u0422",
+      "created_at": "2026-11-29T01:39:17.059306829Z",
+      "first_seen": "2026-11-29T01:39:40.480777+00:00"
+    },
+    "C1ToXz1f2nzAhyxLrWuhBgFh2DUvkCGKx4vfUS7qBAGS": {
+      "symbol": "SNOW",
+      "created_at": "2026-11-29T01:39:15.190220909Z",
+      "first_seen": "2026-11-29T01:39:40.480777+00:00"
+    },
+    "3A54p1f1V1GCSStaRLPHL7FcjpBd1bezLKNPoE5v5iyf": {
+      "symbol": "SpaceX AI",
+      "created_at": "2026-11-29T01:39:07.690875801Z",
+      "first_seen": "2026-11-29T01:39:40.480777+00:00"
     }
   },
   "alerted": [
