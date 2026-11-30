@@ -1,55 +1,5 @@
 {
   "pending": {
-    "FqujDteCmdfhTxzDcpgry5TRdZCxHmeerGsAEkpu7tW9": {
-      "symbol": "MPN",
-      "created_at": "2026-11-30T09:00:20.477790444Z",
-      "first_seen": "2026-11-30T09:00:25.751966+00:00"
-    },
-    "6SFyCofckuVyEACD3Ezxd5ewyRH4ukDeQdt9msE3pump": {
-      "symbol": "Grompilla",
-      "created_at": "2026-11-30T09:00:19.300421975Z",
-      "first_seen": "2026-11-30T09:00:25.751966+00:00"
-    },
-    "8on9mnbKuvSt7x19swZSMdT7j1bmaNPkEABFnDkgpump": {
-      "symbol": "WOJAK",
-      "created_at": "2026-11-30T09:00:18.771947388Z",
-      "first_seen": "2026-11-30T09:00:25.751966+00:00"
-    },
-    "8zGPq84Q5pcBf7xmDyp7Sm21xzBVN2tE3fx6e7Svpump": {
-      "symbol": "FortCat",
-      "created_at": "2026-11-30T09:00:16.508740199Z",
-      "first_seen": "2026-11-30T09:00:25.751966+00:00"
-    },
-    "4gd1brsb65mnVgrSrRNNxsAzvhNyJCHnimtNdpKapump": {
-      "symbol": "sol",
-      "created_at": "2026-11-30T09:00:13.99656288Z",
-      "first_seen": "2026-11-30T09:00:25.751966+00:00"
-    },
-    "GgiYyv3CYgjc7DdXcDSpJKRttT7gZiH2Ee8R72AMpump": {
-      "symbol": "STENKS",
-      "created_at": "2026-11-30T09:00:09.731917953Z",
-      "first_seen": "2026-11-30T09:00:25.751966+00:00"
-    },
-    "3hBWsj4j76PaC7E78FnPrv8NagFDKFaXrEANCNkZpump": {
-      "symbol": "ICE",
-      "created_at": "2026-11-30T09:00:08.864200669Z",
-      "first_seen": "2026-11-30T09:00:25.751966+00:00"
-    },
-    "CYFeJpaBUd9WsgWJskv5V4hcG4eMYFU5xrfehSELpump": {
-      "symbol": "PEGA",
-      "created_at": "2026-11-30T09:00:05.865373546Z",
-      "first_seen": "2026-11-30T09:00:25.751966+00:00"
-    },
-    "8ocjEjwB756PB3iQHHZdSDtPFN59K7dMm5Dm4LF7dbzF": {
-      "symbol": "OWP",
-      "created_at": "2026-11-30T08:59:55.055269822Z",
-      "first_seen": "2026-11-30T09:00:25.751966+00:00"
-    },
-    "ceMUS2C2N5qnm7KuUJNdcpd3kjJXESYvKMxF84ZZR1q": {
-      "symbol": "\u8da3\u5473\u8d22\u7ecf",
-      "created_at": "2026-11-30T08:59:53.87303564Z",
-      "first_seen": "2026-11-30T09:00:25.751966+00:00"
-    },
     "6MjQ2WSdYaGRdKfuDDvxnuNcjbSTXebV9VRjrhXUpump": {
       "symbol": "\u6b62\u75db\u836f",
       "created_at": "2026-11-30T09:03:00.705928097Z",
@@ -1693,7 +1643,12 @@
     "9YTkBST3LzjFMXNUj93cJF3YbKMxvdXyF9rTKW3Npump": {
       "symbol": "Smug",
       "created_at": "2026-11-30T10:37:03.837349982Z",
-      "first_seen": "2026-11-30T10:37:30.579033+00:00"
+      "first_seen": "2026-11-30T10:37:30.579033+00:00",
+      "confirm": {
+        "liquidity": 12504.34,
+        "market_cap": 36950,
+        "at": "2026-11-30T11:00:51.305901+00:00"
+      }
     },
     "5VBrRkCPZ6z9xuFBbDPHWGHLBdvs5TzJWFnEt3w2hwoV": {
       "symbol": "RIPCOINS",
@@ -2054,6 +2009,56 @@
       "symbol": "KYC",
       "created_at": "2026-11-30T10:57:49.098448981Z",
       "first_seen": "2026-11-30T10:58:02.239334+00:00"
+    },
+    "BA36FGyC2U1MMZC1HpEJdiyi1rNMpisvB2owUyTUpump": {
+      "symbol": "BUCKEYE",
+      "created_at": "2026-11-30T11:00:43.137134456Z",
+      "first_seen": "2026-11-30T11:00:51.305309+00:00"
+    },
+    "BsiKYtJULdD32iB19o3LkNb9ZApcrAutCzpWUPPZDed9": {
+      "symbol": "OWP",
+      "created_at": "2026-11-30T11:00:41.540428482Z",
+      "first_seen": "2026-11-30T11:00:51.305309+00:00"
+    },
+    "JC6Gay1S35CtzSHKKdbK1sL1KPy4ErCf26CcCREUpump": {
+      "symbol": "CABKIT",
+      "created_at": "2026-11-30T11:00:41.180628597Z",
+      "first_seen": "2026-11-30T11:00:51.305309+00:00"
+    },
+    "9smpop8zv7NqDmZSCwKVZ1S2DtpibV5Jx3S4vS5ppump": {
+      "symbol": "piper",
+      "created_at": "2026-11-30T11:00:38.303195961Z",
+      "first_seen": "2026-11-30T11:00:51.305309+00:00"
+    },
+    "2jHhFfdiBVg9cxoHuDGAQHE2p5TeNFhCakP28z8Jpump": {
+      "symbol": "TIPPD",
+      "created_at": "2026-11-30T11:00:36.326639101Z",
+      "first_seen": "2026-11-30T11:00:51.305309+00:00"
+    },
+    "Bk6sWBjvbtcy6cLMAFmnKQLMQsqtHYKf3svM3tskpump": {
+      "symbol": "HIJACK",
+      "created_at": "2026-11-30T11:00:34.191214774Z",
+      "first_seen": "2026-11-30T11:00:51.305309+00:00"
+    },
+    "FMgfMbbEM65zW6BvtB8BWBTZGRRDAmDNru5QozMppump": {
+      "symbol": "GoodBoy",
+      "created_at": "2026-11-30T11:00:33.097771639Z",
+      "first_seen": "2026-11-30T11:00:51.305309+00:00"
+    },
+    "92anTu1CKHBuWXMJArRvKAZmnFVctKTbv8JXrLmLpump": {
+      "symbol": "Chanchi",
+      "created_at": "2026-11-30T11:00:31.268576709Z",
+      "first_seen": "2026-11-30T11:00:51.305309+00:00"
+    },
+    "6G9oqKE4or8sgL82CKrGCQgMYYUmoZ8zMypnHqsFs2ya": {
+      "symbol": "SOL-UP",
+      "created_at": "2026-11-30T11:00:29.870961933Z",
+      "first_seen": "2026-11-30T11:00:51.305309+00:00"
+    },
+    "9U2MBnLocm23KPWmS4KYL6eCQ5kfovpDw61k8fRGpump": {
+      "symbol": "GTAVI",
+      "created_at": "2026-11-30T11:00:27.060271102Z",
+      "first_seen": "2026-11-30T11:00:51.305309+00:00"
     }
   },
   "alerted": [
