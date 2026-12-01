@@ -230,16 +230,6 @@
       "created_at": "2026-12-01T01:57:37.654186255Z",
       "first_seen": "2026-12-01T01:57:54.588070+00:00"
     },
-    "3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump": {
-      "symbol": "PEGE",
-      "created_at": "2026-12-01T01:57:37.399613449Z",
-      "first_seen": "2026-12-01T01:57:54.588070+00:00",
-      "confirm": {
-        "liquidity": 40154.34,
-        "market_cap": 313359,
-        "at": "2026-12-01T02:08:19.329283+00:00"
-      }
-    },
     "FxZf1aib6c9UrmWJFXJmbH8u6p5xinX74GDeHFKkpump": {
       "symbol": "moooon",
       "created_at": "2026-12-01T01:57:37.195362056Z",
@@ -494,6 +484,56 @@
       "symbol": "HEAT",
       "created_at": "2026-12-01T02:07:59.744040352Z",
       "first_seen": "2026-12-01T02:08:19.328907+00:00"
+    },
+    "3PCXbaQPo1YKxGxLgbMwPuTELR8CCMgxfk2mQss7Bwm7": {
+      "symbol": "BTC-DN",
+      "created_at": "2026-12-01T02:10:24.061465914Z",
+      "first_seen": "2026-12-01T02:10:30.202197+00:00"
+    },
+    "4VhfHsFy57uC8eGCWUYmaLVPJDYNGYyCU5s5USbqpump": {
+      "symbol": "\u6c38\u751f\u8005",
+      "created_at": "2026-12-01T02:10:22.981308215Z",
+      "first_seen": "2026-12-01T02:10:30.202197+00:00"
+    },
+    "6WBVr9kQZ1r1pfL4adMQ98rDAv7ypP7TeqgufH3spump": {
+      "symbol": "Heretic",
+      "created_at": "2026-12-01T02:10:22.442138383Z",
+      "first_seen": "2026-12-01T02:10:30.202197+00:00"
+    },
+    "EVgAo7xVi4LSkDcgCKbccBSvcPapAgxz2zzk9urFpump": {
+      "symbol": "GT$$$$$AA",
+      "created_at": "2026-12-01T02:10:20.349313585Z",
+      "first_seen": "2026-12-01T02:10:30.202197+00:00"
+    },
+    "JdRjmDrLpTe89VfJexLiKDCGkyxbk6rYaG4Vdyspump": {
+      "symbol": "foid",
+      "created_at": "2026-12-01T02:10:11.093035212Z",
+      "first_seen": "2026-12-01T02:10:30.202197+00:00"
+    },
+    "1txTRiAK3KX5egy1hTQym3bjWSJASjiLjQZsbuspump": {
+      "symbol": "DEX PAID",
+      "created_at": "2026-12-01T02:10:10.676501338Z",
+      "first_seen": "2026-12-01T02:10:30.202197+00:00"
+    },
+    "uoYcHyKbihwugQuUqmnSuucxbCF2PYWxhdCVcHBpump": {
+      "symbol": "PARIS",
+      "created_at": "2026-12-01T02:10:09.154180957Z",
+      "first_seen": "2026-12-01T02:10:30.202197+00:00"
+    },
+    "7B7QjGuTRFQmYanVUo4pPgk5RViZ9WyCgo2QjsGxpump": {
+      "symbol": "Nailong",
+      "created_at": "2026-12-01T02:10:06.496060509Z",
+      "first_seen": "2026-12-01T02:10:30.202197+00:00"
+    },
+    "7X8MQGMkRGC5rChvUMTyyx8TriubrPD41Dk4qYiDJbuq": {
+      "symbol": "OWP",
+      "created_at": "2026-12-01T02:09:59.792106943Z",
+      "first_seen": "2026-12-01T02:10:30.202197+00:00"
+    },
+    "AePTp11wjNRaYWNRViwCyxgswZb2328jwbGHS5xGBURN": {
+      "symbol": "BURN",
+      "created_at": "2026-12-01T02:09:58.54348238Z",
+      "first_seen": "2026-12-01T02:10:30.202197+00:00"
     }
   },
   "alerted": [
@@ -1147,7 +1187,6 @@
     "CGdQYCmWbU1jzsJUvBdStFvDVUu8qGK82eUm7YpUpump"
   ],
   "rejected": [
-    "BE4yGB6yduEjgBQwUX6rczqyVRkAHQo9vUrQ7k6RmHZF",
     "E5pZM5GH1WaCWxNnDvhtWVjvzR7P5iUqXU8epki2pump",
     "CCiMP3naqqpbfcxt492BynRh7yh1TU9xmqgb24qGPK4P",
     "81qeukFhS2H7cZfef2oUV3M9mbL1hbMqvM4GfEY26gRN",
@@ -3146,6 +3185,7 @@
     "99VJGgXfkZjhhg2jNP716vFfAABKVX235wbz5NPazLDo",
     "4jGTS1RTKXQfcgxWU1EzcQMeixUww7nNyVFvAzJft1Ko",
     "3do6Xrj1G7Q3MGg7SKx6WcNB5soLjtpFtCDV1aGvpA3R",
-    "8bEQMhMqB9XKjxownmgjvKa33Woc2gUpXEfoAqnhSmjR"
+    "8bEQMhMqB9XKjxownmgjvKa33Woc2gUpXEfoAqnhSmjR",
+    "3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump"
   ]
 }
