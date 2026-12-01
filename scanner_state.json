@@ -1,55 +1,5 @@
 {
   "pending": {
-    "EvQSY4LG3rXWRZQ77CVZhyQ2q6MTLwgFAvZHCMyHCtCJ": {
-      "symbol": "",
-      "created_at": "2026-12-01T04:58:57.071550579Z",
-      "first_seen": "2026-12-01T04:59:01.007819+00:00"
-    },
-    "HcnV63vGUkrUmu5N2zNHs65AA3G27iZ54CiYaNLmpump": {
-      "symbol": "SMB",
-      "created_at": "2026-12-01T04:58:56.143740804Z",
-      "first_seen": "2026-12-01T04:59:01.007819+00:00"
-    },
-    "7H3kjNyh4rLq1BBxsTjMtzwr8JBpQ7C5MCrPq4jCpump": {
-      "symbol": "pug",
-      "created_at": "2026-12-01T04:58:55.580661654Z",
-      "first_seen": "2026-12-01T04:59:01.007819+00:00"
-    },
-    "FJKNx3MCk5RQk9vbVx2sX2xjRm7NYrmBZK9TSUZxpump": {
-      "symbol": "sol",
-      "created_at": "2026-12-01T04:58:53.711924495Z",
-      "first_seen": "2026-12-01T04:59:01.007819+00:00"
-    },
-    "J6m2E1LA6JZwgnTMHdhxQnWAtHxVJqVmFYb2va2mpump": {
-      "symbol": "LZY DUR",
-      "created_at": "2026-12-01T04:58:53.265280326Z",
-      "first_seen": "2026-12-01T04:59:01.007819+00:00"
-    },
-    "FxkxuJXiryUNPUTeVD4HAZWFiJk7GqVFZWz19a5KinjD": {
-      "symbol": "SOL-DN",
-      "created_at": "2026-12-01T04:58:52.521706562Z",
-      "first_seen": "2026-12-01T04:59:01.007819+00:00"
-    },
-    "FGh24bc1WBCET2q2wDtZ6s8Aq8CcgM54rhX7J4yepump": {
-      "symbol": "USAID",
-      "created_at": "2026-12-01T04:58:51.294270511Z",
-      "first_seen": "2026-12-01T04:59:01.007819+00:00"
-    },
-    "8qWtCk6NwBqVT96mV73wzX36M4LjqWvjGrqUqrfKpump": {
-      "symbol": "Monkey.",
-      "created_at": "2026-12-01T04:58:51.195570637Z",
-      "first_seen": "2026-12-01T04:59:01.007819+00:00"
-    },
-    "AbSejwxdxx9qbLXyENdX5iLcLpMB8HUuQqfW58cepump": {
-      "symbol": "SAVPIR",
-      "created_at": "2026-12-01T04:58:50.043619836Z",
-      "first_seen": "2026-12-01T04:59:01.007819+00:00"
-    },
-    "HTQ18HHjwCNHZyQgPgYeDPnA9FZX7oBYJDgfuCLJpump": {
-      "symbol": "NUGGY",
-      "created_at": "2026-12-01T04:58:48.709095906Z",
-      "first_seen": "2026-12-01T04:59:01.007819+00:00"
-    },
     "CwbqKcPyxigLVSLsFgNA3SPnGRPNCEJ83xqde3VUv1gF": {
       "symbol": "MPN",
       "created_at": "2026-12-01T05:02:19.550290195Z",
@@ -1493,7 +1443,12 @@
     "hZNL4q5VJnT2xKMeFPZni7U9gzHZRsRdGxPGvDSpump": {
       "symbol": "Mirumi",
       "created_at": "2026-12-01T06:39:21.436576476Z",
-      "first_seen": "2026-12-01T06:39:39.845323+00:00"
+      "first_seen": "2026-12-01T06:39:39.845323+00:00",
+      "confirm": {
+        "liquidity": 9876.43,
+        "market_cap": 23957,
+        "at": "2026-12-01T07:01:58.573427+00:00"
+      }
     },
     "6HJrzwPRWhBN9aeWnXjd5dvg3jgbf3JxP9LEPvc2M6MB": {
       "symbol": "OI",
@@ -1804,6 +1759,56 @@
       "symbol": "Mascot",
       "created_at": "2026-12-01T06:58:23.734393916Z",
       "first_seen": "2026-12-01T06:58:44.797612+00:00"
+    },
+    "BUJSbzWpzAxaqnGFuSmjCxbyRR1r7uwJWRTPbWRVpump": {
+      "symbol": "Gmeow",
+      "created_at": "2026-12-01T07:01:50.929408289Z",
+      "first_seen": "2026-12-01T07:01:58.573034+00:00"
+    },
+    "6PMuRgBUwX8xaKMjEWzQdEbHC28AKdEdti5uTMnLDELw": {
+      "symbol": "",
+      "created_at": "2026-12-01T07:01:50.553205565Z",
+      "first_seen": "2026-12-01T07:01:58.573034+00:00"
+    },
+    "2KSfmWHg5hv1c8AaMRZbMm3rRRaVMvgXnmknaShiBuNX": {
+      "symbol": "MPN",
+      "created_at": "2026-12-01T07:01:50.525963262Z",
+      "first_seen": "2026-12-01T07:01:58.573034+00:00"
+    },
+    "83yi57duJX4GS7F3rkp9kZHpmKMuCM1uhVbboFmyNK6H": {
+      "symbol": "Decembull",
+      "created_at": "2026-12-01T07:01:48.131375705Z",
+      "first_seen": "2026-12-01T07:01:58.573034+00:00"
+    },
+    "F4hsfeznCjmZUW2fxPTB6aH5N5oAQ8DdVD5hbc8Qpump": {
+      "symbol": "rhd",
+      "created_at": "2026-12-01T07:01:47.295707976Z",
+      "first_seen": "2026-12-01T07:01:58.573034+00:00"
+    },
+    "EEjMrTU4fWvpfBKUEX7mnA4WARhmRxyuEDh7bo6GxuoL": {
+      "symbol": "MPN",
+      "created_at": "2026-12-01T07:01:46.958615451Z",
+      "first_seen": "2026-12-01T07:01:58.573034+00:00"
+    },
+    "HsoWEYMJ9L63mZoehx4cyYdEU7FKNpcugVDU3Myfpump": {
+      "symbol": "Ploughman",
+      "created_at": "2026-12-01T07:01:44.136949024Z",
+      "first_seen": "2026-12-01T07:01:58.573034+00:00"
+    },
+    "FEbU98oJU3c5TbsBaKuCTkpYWtiyouRQtH7CBVrebJvh": {
+      "symbol": "Froggie",
+      "created_at": "2026-12-01T07:01:41.890155913Z",
+      "first_seen": "2026-12-01T07:01:58.573034+00:00"
+    },
+    "F3BqbmJRdtHrghBwEd4Ffv1ouj8KJHHQHYxbZX5kZAYv": {
+      "symbol": "MPN",
+      "created_at": "2026-12-01T07:01:34.225678672Z",
+      "first_seen": "2026-12-01T07:01:58.573034+00:00"
+    },
+    "FaTVUE3eyc6ESos5HSGqj1ShsFYpFcNHShNkmjc7pgLD": {
+      "symbol": "JOB",
+      "created_at": "2026-12-01T07:01:29.859706972Z",
+      "first_seen": "2026-12-01T07:01:58.573034+00:00"
     }
   },
   "alerted": [
