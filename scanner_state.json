@@ -205,11 +205,6 @@
       "created_at": "2026-12-02T02:13:28.897366362Z",
       "first_seen": "2026-12-02T02:13:45.693507+00:00"
     },
-    "2CDgifFLnC8r31DneMt5F5rBkuSkyVLmSbHricNNLF61": {
-      "symbol": "BUFFETT",
-      "created_at": "2026-12-02T02:13:28.650412835Z",
-      "first_seen": "2026-12-02T02:13:45.693507+00:00"
-    },
     "4eDN8m6HdMd6izYEtZtSqWj68Aa63FHtTSXNnYKxpump": {
       "symbol": "WAWA",
       "created_at": "2026-12-02T02:13:25.658255986Z",
@@ -378,11 +373,6 @@
     "3E5uDpPRMKNydNSVro9n8579cp7Tqpd8AXDQwkdRpump": {
       "symbol": "GIGACAT",
       "created_at": "2026-12-02T02:19:24.205861673Z",
-      "first_seen": "2026-12-02T02:19:54.203853+00:00"
-    },
-    "9YKr7w5t8oUS47bHUGZYw2UPPTfYt6VJLkKfFSTitK4T": {
-      "symbol": "ABRCOIN",
-      "created_at": "2026-12-02T02:19:21.071710084Z",
       "first_seen": "2026-12-02T02:19:54.203853+00:00"
     },
     "Bt4gg1gTsxGWQTt5LJNcKfQDbD24NjZ3vpDLThZZpump": {
@@ -589,6 +579,56 @@
       "symbol": "IVANKA",
       "created_at": "2026-12-02T02:28:14.416487845Z",
       "first_seen": "2026-12-02T02:28:35.773651+00:00"
+    },
+    "92ijBK84p71h7DdVmjkpF2yJ3VxNMtVEg3BpQhYWcPeg": {
+      "symbol": "IVANKA",
+      "created_at": "2026-12-02T02:30:45.332225138Z",
+      "first_seen": "2026-12-02T02:30:50.346958+00:00"
+    },
+    "GKuQCUnSgVhPxS8pBeiW7UZuWDXvYed3XtrzrSJepump": {
+      "symbol": "DREW",
+      "created_at": "2026-12-02T02:30:44.18854541Z",
+      "first_seen": "2026-12-02T02:30:50.346958+00:00"
+    },
+    "Hhd6CMSKGDhhQLsn8bVNefWvMhxkUJBpTv4TXEYBpump": {
+      "symbol": "ATM",
+      "created_at": "2026-12-02T02:30:43.335305054Z",
+      "first_seen": "2026-12-02T02:30:50.346958+00:00"
+    },
+    "DyYoUWuv2sY6u8GLJsnJe8GE6Hvy2BqoY34dUsj5ZTY7": {
+      "symbol": "MPN",
+      "created_at": "2026-12-02T02:30:42.546158356Z",
+      "first_seen": "2026-12-02T02:30:50.346958+00:00"
+    },
+    "Dr7upNoPUp6vvs48Y2HuCPcGJjdVZg2PT3S4s4GHvhSn": {
+      "symbol": "",
+      "created_at": "2026-12-02T02:30:40.060830147Z",
+      "first_seen": "2026-12-02T02:30:50.346958+00:00"
+    },
+    "HCdGNscWMMvzgwh2wu9gtxvpkkPJq645xp89VLoU9Y8A": {
+      "symbol": "JI",
+      "created_at": "2026-12-02T02:30:39.738014766Z",
+      "first_seen": "2026-12-02T02:30:50.346958+00:00"
+    },
+    "HvyqAi4jvcKJjwiCoh27ZGmmASsD8BsFf8gjtcRseY5X": {
+      "symbol": "COLLECTOR",
+      "created_at": "2026-12-02T02:30:39.437684154Z",
+      "first_seen": "2026-12-02T02:30:50.346958+00:00"
+    },
+    "FZEjH1GUDoPUL5rN2TkvXeMeBkqb3is3zHL4SrVMRSLM": {
+      "symbol": "MPN",
+      "created_at": "2026-12-02T02:30:39.345441466Z",
+      "first_seen": "2026-12-02T02:30:50.346958+00:00"
+    },
+    "p6fP6kJq3QtAjoFDnX1y2vtoTbpxpsLBajWJZdAhyW1": {
+      "symbol": "SIMBA",
+      "created_at": "2026-12-02T02:30:39.280861161Z",
+      "first_seen": "2026-12-02T02:30:50.346958+00:00"
+    },
+    "3vs5CZoy3WjezbPznvEuRkgRWpmSHUkZvRc9RzuTFWH5": {
+      "symbol": "BTC-DN",
+      "created_at": "2026-12-02T02:30:37.641398524Z",
+      "first_seen": "2026-12-02T02:30:50.346958+00:00"
     }
   },
   "alerted": [
@@ -1245,8 +1285,6 @@
     "hZNL4q5VJnT2xKMeFPZni7U9gzHZRsRdGxPGvDSpump"
   ],
   "rejected": [
-    "8fvwMWaf4nX7pX7Bn3HdFuRhb4e5LugAnYbfyNQbpump",
-    "TJafhg2yipBetzkWuZQ85QmmPfdzHrGBTgQ5bCzHVCv",
     "3Z2gCq7A8EAjQTwXoTjVDn9n8nJpgRLELEoPMmnBSPT1",
     "T52KSuMZshVRCro2QUMgFPgGrXakcWZbFnt8q7Npump",
     "5N1zsjBNqiij1cVEztEMffwcbxsJdHmSPm5ahtjF5suR",
@@ -3244,6 +3282,8 @@
     "H5RhQJxVnd2FP5uN6r9QSBDLkQquPZDDr9YntGkZLAdW",
     "6mh6MGhxrS5v1a7p7qwMSkBFJ4PAvQmc2N3KPZ175sy",
     "5fcX6CCu61GKMQjSW53VSz5dN59eqWFwsX5W5dusZCu9",
-    "6Rx7KTSKzXJxP72BEToWW5cww4J2hLcrpoeRLkXctXKt"
+    "6Rx7KTSKzXJxP72BEToWW5cww4J2hLcrpoeRLkXctXKt",
+    "2CDgifFLnC8r31DneMt5F5rBkuSkyVLmSbHricNNLF61",
+    "9YKr7w5t8oUS47bHUGZYw2UPPTfYt6VJLkKfFSTitK4T"
   ]
 }
