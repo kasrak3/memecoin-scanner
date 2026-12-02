@@ -925,11 +925,6 @@
       "created_at": "2026-12-02T02:46:54.606114742Z",
       "first_seen": "2026-12-02T02:47:13.967152+00:00"
     },
-    "7eD1Nc1KEeNpuCjCdK6RqLKzRi8SisJLkyYLM83SPJp5": {
-      "symbol": "ALTARCAT",
-      "created_at": "2026-12-02T02:46:52.896835401Z",
-      "first_seen": "2026-12-02T02:47:13.967152+00:00"
-    },
     "Cfuu66uo69oPFokfVxTAnbSyeRg1LFjJPvYcnJhGbonk": {
       "symbol": "CRAMER",
       "created_at": "2026-12-02T02:46:50.903140761Z",
@@ -958,11 +953,6 @@
     "H176ExYJ3pUd3fqSKFL2THG5Nng1gbMDMXeAb2nepump": {
       "symbol": "GIGACAT",
       "created_at": "2026-12-02T02:49:30.987410199Z",
-      "first_seen": "2026-12-02T02:49:37.464487+00:00"
-    },
-    "Dd9gx2NfX5CfS5sBVxFTkH8vCxqMrRScsPQG5CocE336": {
-      "symbol": "\u5df4\u83f2\u7279",
-      "created_at": "2026-12-02T02:49:30.208329026Z",
       "first_seen": "2026-12-02T02:49:37.464487+00:00"
     },
     "8uLFniN4Ad1neKoJdUSkJKJ8vJEUsuzxp745qUwppump": {
@@ -1013,7 +1003,12 @@
     "CDJjWMg3kLBimVRZZWswDb4WPTs4k1f1DyFMkaNqbonk": {
       "symbol": "Inu",
       "created_at": "2026-12-02T02:51:50.058299041Z",
-      "first_seen": "2026-12-02T02:52:01.897746+00:00"
+      "first_seen": "2026-12-02T02:52:01.897746+00:00",
+      "confirm": {
+        "liquidity": 13776.18,
+        "market_cap": 27269,
+        "at": "2026-12-02T03:01:50.429329+00:00"
+      }
     },
     "3pKsgWfdtVvjsdicw1P7357AZpFqJbXyyoS9gmLgpump": {
       "symbol": "BRAINROT",
@@ -1199,6 +1194,56 @@
       "symbol": "NCAPY",
       "created_at": "2026-12-02T02:59:01.818693418Z",
       "first_seen": "2026-12-02T02:59:21.304763+00:00"
+    },
+    "28PCM1ZYfcDyXWXBufb7WjBFxSdwMocAEDopaLcNpump": {
+      "symbol": "BUFF",
+      "created_at": "2026-12-02T03:01:45.741526645Z",
+      "first_seen": "2026-12-02T03:01:50.428918+00:00"
+    },
+    "8DqsBz7gCaf9JvboTdbuSZ1dfBTXPhL5wvxvrrLabonk": {
+      "symbol": "Hosico",
+      "created_at": "2026-12-02T03:01:44.004589613Z",
+      "first_seen": "2026-12-02T03:01:50.428918+00:00"
+    },
+    "7gNvsUp2u8CABkY2fogLVGCA9uXb76R35ZgYYzeBpump": {
+      "symbol": "iny",
+      "created_at": "2026-12-02T03:01:43.6002373Z",
+      "first_seen": "2026-12-02T03:01:50.428918+00:00"
+    },
+    "ELFKk3wQ1ay4M6hLDa9fxjxUDtuszp3RK7ec9jidwBbB": {
+      "symbol": "",
+      "created_at": "2026-12-02T03:01:39.966349065Z",
+      "first_seen": "2026-12-02T03:01:50.428918+00:00"
+    },
+    "ETbHfBkK1JSUPBskretmtACcBhYG2mEqHyhzXJqJAfic": {
+      "symbol": "BTC-DN",
+      "created_at": "2026-12-02T03:01:36.497050227Z",
+      "first_seen": "2026-12-02T03:01:50.428918+00:00"
+    },
+    "GvrMCgxFJKtKdYGixQyth2JsaXXHBXefy9NC8WcvyEJn": {
+      "symbol": "",
+      "created_at": "2026-12-02T03:01:35.735957748Z",
+      "first_seen": "2026-12-02T03:01:50.428918+00:00"
+    },
+    "GCFNjZweYgX7ALJfC8EE11SrVo3wTmoLWfctg3knbonk": {
+      "symbol": "BEPE",
+      "created_at": "2026-12-02T03:01:34.301120313Z",
+      "first_seen": "2026-12-02T03:01:50.428918+00:00"
+    },
+    "8ousp9P18TXnPyuBpmmEKxkHvaX5BDAb2kie7KXMbonk": {
+      "symbol": "CHEEMS",
+      "created_at": "2026-12-02T03:01:31.708474085Z",
+      "first_seen": "2026-12-02T03:01:50.428918+00:00"
+    },
+    "J6Gj7AhvkFuEoojZEfz49ThP8azPxC46XTvW8omTpump": {
+      "symbol": "ITW",
+      "created_at": "2026-12-02T03:01:29.877256697Z",
+      "first_seen": "2026-12-02T03:01:50.428918+00:00"
+    },
+    "5zqDSBZyuWF5vcxERSNXiTLj5HQ8G4JobCSTDe6upump": {
+      "symbol": "$LUCIA",
+      "created_at": "2026-12-02T03:01:28.831826152Z",
+      "first_seen": "2026-12-02T03:01:50.428918+00:00"
     }
   },
   "alerted": [
@@ -1856,8 +1901,6 @@
     "8siGU29CxmFMK3MQxxzaH7s9mPtNgmqApPWtaZK8pump"
   ],
   "rejected": [
-    "GEWDAj3NaK3WVpgjhusnZq8CMsYu9yQPRRxApfXwpump",
-    "7TxoLMB4vdRuHpBT2BQSwPtxwMeFNYVRJJbkUPXMJCMy",
     "g6qV4v6xRUi6vrTZREqssYFvLu83e2fc2qi4qTHpump",
     "wKvSwxNVrVHFzQJhmTwsQTfoYQnewrwYcpybWknSwsr",
     "FEkmuBSzE3ibzVWwGDGfCc6jNUXmj8LTaxFkbMdJmvfE",
@@ -3855,6 +3898,8 @@
     "ExXxB2ursBtxkLDuHBrr7Za1oa6beNbuR73Jnt4s8dZs",
     "7JjyzwSk8GsFCBowHxLxHRqkUdMUGzRjF2Po2FxKr742",
     "8pA4jER54wcb8cjPq9Zo6zQw4pJmdwnTgJNXZ1S3pump",
-    "GSHEi44ySrcot7aazkMaagLfkMvZE5E9Ug29t95BjV5p"
+    "GSHEi44ySrcot7aazkMaagLfkMvZE5E9Ug29t95BjV5p",
+    "7eD1Nc1KEeNpuCjCdK6RqLKzRi8SisJLkyYLM83SPJp5",
+    "Dd9gx2NfX5CfS5sBVxFTkH8vCxqMrRScsPQG5CocE336"
   ]
 }
