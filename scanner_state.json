@@ -390,19 +390,9 @@
       "created_at": "2026-12-02T02:21:55.321269445Z",
       "first_seen": "2026-12-02T02:22:00.748870+00:00"
     },
-    "5jtamhqpZuZufJhUag8EB1YCnVCnRndUFXbRm6NJV9HQ": {
-      "symbol": "\u80a1\u795e\u5df4\u83f2\u7279",
-      "created_at": "2026-12-02T02:21:53.601181938Z",
-      "first_seen": "2026-12-02T02:22:00.748870+00:00"
-    },
     "HjoWcsyEsrtn3gpQG1DbX664tTmcKe6dVRcVm5KfCN1H": {
       "symbol": "GTA",
       "created_at": "2026-12-02T02:21:52.555509369Z",
-      "first_seen": "2026-12-02T02:22:00.748870+00:00"
-    },
-    "ExXxB2ursBtxkLDuHBrr7Za1oa6beNbuR73Jnt4s8dZs": {
-      "symbol": "BUFFETT",
-      "created_at": "2026-12-02T02:21:51.263778781Z",
       "first_seen": "2026-12-02T02:22:00.748870+00:00"
     },
     "94mqknfoGFJkGrPy1amLTA5NCNZQZtvU9CGCgZzpvpes": {
@@ -629,6 +619,56 @@
       "symbol": "BTC-DN",
       "created_at": "2026-12-02T02:30:37.641398524Z",
       "first_seen": "2026-12-02T02:30:50.346958+00:00"
+    },
+    "FLi18Y5bJP66iCgNG12QXQdcfMR2PfnMuNWk9dirpump": {
+      "symbol": "MIM",
+      "created_at": "2026-12-02T02:32:53.886764413Z",
+      "first_seen": "2026-12-02T02:33:07.791085+00:00"
+    },
+    "31ox55jc6oPgDTDMsu2svWkRY5uwLE5L2DKnYKq4pump": {
+      "symbol": "Mochi",
+      "created_at": "2026-12-02T02:32:52.33058845Z",
+      "first_seen": "2026-12-02T02:33:07.791085+00:00"
+    },
+    "5f5tyaPoyR3e5N5FQHhW4P3p7ANkwVq7jGY2DVwJgn1E": {
+      "symbol": "copper",
+      "created_at": "2026-12-02T02:32:45.634923105Z",
+      "first_seen": "2026-12-02T02:33:07.791085+00:00"
+    },
+    "8oNkxdteq9upvC3zzypCu637D9xmgG3wXWnFBYEjiDmV": {
+      "symbol": "",
+      "created_at": "2026-12-02T02:32:45.597195048Z",
+      "first_seen": "2026-12-02T02:33:07.791085+00:00"
+    },
+    "Dr9CzBmm4k4iqFesQtMziBPUwNUzRineE7nwoFEDSmsG": {
+      "symbol": "\uc138\uc6a9",
+      "created_at": "2026-12-02T02:32:45.351972217Z",
+      "first_seen": "2026-12-02T02:33:07.791085+00:00"
+    },
+    "QLhHYsmyru7MEzcPMcVcAmudNsuXjfVFJ9Yrj4ipump": {
+      "symbol": "MOCHI",
+      "created_at": "2026-12-02T02:32:44.789123117Z",
+      "first_seen": "2026-12-02T02:33:07.791085+00:00"
+    },
+    "7aKcPGDxvbJFqLxkFt9z6kVeDvSQWocwhXVjDQqQpump": {
+      "symbol": "Fed rate",
+      "created_at": "2026-12-02T02:32:43.333962664Z",
+      "first_seen": "2026-12-02T02:33:07.791085+00:00"
+    },
+    "HyTb6aNvKL3N52uWCvK5ZWQGgCtzbphiSQCrqcSPpump": {
+      "symbol": "$NEEGY",
+      "created_at": "2026-12-02T02:32:42.218617602Z",
+      "first_seen": "2026-12-02T02:33:07.791085+00:00"
+    },
+    "HXjiiGpJnmzefFx6iLBxRTjt1RAjCm4xL3UwNqfppump": {
+      "symbol": "M&M",
+      "created_at": "2026-12-02T02:32:37.180906412Z",
+      "first_seen": "2026-12-02T02:33:07.791085+00:00"
+    },
+    "7h6QnsTAwh3VvihoexYELV2aRqubJFGMNQmVZa65pump": {
+      "symbol": "WAWA",
+      "created_at": "2026-12-02T02:32:36.893664345Z",
+      "first_seen": "2026-12-02T02:33:07.791085+00:00"
     }
   },
   "alerted": [
@@ -1285,8 +1325,6 @@
     "hZNL4q5VJnT2xKMeFPZni7U9gzHZRsRdGxPGvDSpump"
   ],
   "rejected": [
-    "3Z2gCq7A8EAjQTwXoTjVDn9n8nJpgRLELEoPMmnBSPT1",
-    "T52KSuMZshVRCro2QUMgFPgGrXakcWZbFnt8q7Npump",
     "5N1zsjBNqiij1cVEztEMffwcbxsJdHmSPm5ahtjF5suR",
     "27MWqjFnGt2ma5xkLB4AG9zkbNF1bzRVQ4WrtWmqz1cc",
     "H3f8M2eZ8AVvUKtXKTcaK2syotZijFSYh6sV27TLcAFT",
@@ -3284,6 +3322,8 @@
     "5fcX6CCu61GKMQjSW53VSz5dN59eqWFwsX5W5dusZCu9",
     "6Rx7KTSKzXJxP72BEToWW5cww4J2hLcrpoeRLkXctXKt",
     "2CDgifFLnC8r31DneMt5F5rBkuSkyVLmSbHricNNLF61",
-    "9YKr7w5t8oUS47bHUGZYw2UPPTfYt6VJLkKfFSTitK4T"
+    "9YKr7w5t8oUS47bHUGZYw2UPPTfYt6VJLkKfFSTitK4T",
+    "5jtamhqpZuZufJhUag8EB1YCnVCnRndUFXbRm6NJV9HQ",
+    "ExXxB2ursBtxkLDuHBrr7Za1oa6beNbuR73Jnt4s8dZs"
   ]
 }
