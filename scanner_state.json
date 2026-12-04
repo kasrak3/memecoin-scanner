@@ -1295,16 +1295,6 @@
       "created_at": "2026-12-04T21:42:17.208061121Z",
       "first_seen": "2026-12-04T21:42:34.096308+00:00"
     },
-    "GQZcjf7CGnEZJdkM7SqyM4NvnpDFfQ8MPPnK352SmV2v": {
-      "symbol": "qCAT",
-      "created_at": "2026-12-04T21:42:16.266189872Z",
-      "first_seen": "2026-12-04T21:42:34.096308+00:00",
-      "confirm": {
-        "liquidity": 6203.95,
-        "market_cap": 10358,
-        "at": "2026-12-04T21:53:34.294659+00:00"
-      }
-    },
     "8421i8qKsBp3amkWkwYFw45e22ME9h9jTY3giV4rpump": {
       "symbol": "$SLEIGH",
       "created_at": "2026-12-04T21:42:15.718078837Z",
@@ -1509,6 +1499,56 @@
       "symbol": "OWP",
       "created_at": "2026-12-04T21:53:20.590447688Z",
       "first_seen": "2026-12-04T21:53:34.294251+00:00"
+    },
+    "DUBbnhxtj6BwtFQgcU8HtLD5agZRzTzqVFL61Jbepump": {
+      "symbol": "SO DID",
+      "created_at": "2026-12-04T21:56:10.861968037Z",
+      "first_seen": "2026-12-04T21:56:21.642182+00:00"
+    },
+    "4ezVLxVeFGGX81dqjCfg79SYdGEdshNVP3VvcKfj5qQA": {
+      "symbol": "OWP",
+      "created_at": "2026-12-04T21:56:10.571259412Z",
+      "first_seen": "2026-12-04T21:56:21.642182+00:00"
+    },
+    "Cv2TYMb3u4um7GY3TgDsEng3xFqcewFtCziNfrFnW2V2": {
+      "symbol": "",
+      "created_at": "2026-12-04T21:56:09.187585278Z",
+      "first_seen": "2026-12-04T21:56:21.642182+00:00"
+    },
+    "2KHWr5VQRQCabzSemPsDKH7iHoL3FiuKFmRWR5Jipump": {
+      "symbol": "PQ",
+      "created_at": "2026-12-04T21:56:08.75337159Z",
+      "first_seen": "2026-12-04T21:56:21.642182+00:00"
+    },
+    "CweyA8CEfUPpQD4GQYQQQC9q2EKEirSLPG4168Xppump": {
+      "symbol": "RIP",
+      "created_at": "2026-12-04T21:56:08.005343359Z",
+      "first_seen": "2026-12-04T21:56:21.642182+00:00"
+    },
+    "CvwTYSgYvxNqRgADTKH9rPrKAu4LutTXNPb9MzgJpump": {
+      "symbol": "Pump Adic",
+      "created_at": "2026-12-04T21:56:05.304429598Z",
+      "first_seen": "2026-12-04T21:56:21.642182+00:00"
+    },
+    "6BanWLKqjVjUUzB7ezJLn2RdrSuzX8QMGPRM4ZRTpump": {
+      "symbol": "WLFI",
+      "created_at": "2026-12-04T21:56:03.875298283Z",
+      "first_seen": "2026-12-04T21:56:21.642182+00:00"
+    },
+    "CEvUKxoSbQJWCgzFJaAaUahjvAbzoorpAfz1SoKtpump": {
+      "symbol": "qCAT",
+      "created_at": "2026-12-04T21:56:02.363248705Z",
+      "first_seen": "2026-12-04T21:56:21.642182+00:00"
+    },
+    "3djJPHZwi7ymvCrBJB1fp1FbgFA4syh8ebpUaaiJgH8F": {
+      "symbol": "MICRO",
+      "created_at": "2026-12-04T21:56:02.290128624Z",
+      "first_seen": "2026-12-04T21:56:21.642182+00:00"
+    },
+    "At3u95MLJ8UuYTTPvTNfuFKt9JihPVuo4FCSEQo8pump": {
+      "symbol": "QC",
+      "created_at": "2026-12-04T21:56:02.252965489Z",
+      "first_seen": "2026-12-04T21:56:21.642182+00:00"
     }
   },
   "alerted": [
@@ -2168,7 +2208,8 @@
     "A9HwEvn65sNC9gqChTqztv9paNPor2zZ6b1D4Lw6pump",
     "Bf1HoJCgmZf14QgZSxJU7Ex9XNQPnGS9d3wQcxV46eJx",
     "HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump",
-    "A3KxbTUwR7RvXavEc164BqfBHqS6QhPB6gVjwWU7pump"
+    "A3KxbTUwR7RvXavEc164BqfBHqS6QhPB6gVjwWU7pump",
+    "GQZcjf7CGnEZJdkM7SqyM4NvnpDFfQ8MPPnK352SmV2v"
   ],
   "rejected": [
     "DXULXLm4TPof5rCK2EUgkAaVimp1uxdnZub23Ud5FFZB",
