@@ -348,7 +348,12 @@
     "A3KxbTUwR7RvXavEc164BqfBHqS6QhPB6gVjwWU7pump": {
       "symbol": "Schr\u00f6dinger",
       "created_at": "2026-12-04T20:56:46.976062061Z",
-      "first_seen": "2026-12-04T20:56:48.831149+00:00"
+      "first_seen": "2026-12-04T20:56:48.831149+00:00",
+      "confirm": {
+        "liquidity": 8790.71,
+        "market_cap": 22394,
+        "at": "2026-12-04T21:19:15.739808+00:00"
+      }
     },
     "Y6PPtXho8bR3CTLfuB4daNg3barbnd5Z7zmgaZppump": {
       "symbol": "SOL",
@@ -834,6 +839,56 @@
       "symbol": "MPN",
       "created_at": "2026-12-04T21:16:36.459104627Z",
       "first_seen": "2026-12-04T21:16:52.617491+00:00"
+    },
+    "FrPNLZCHAwJc38srbCbshdc2ct73kmfWC3f937tRwXHh": {
+      "symbol": "POOPCOIN",
+      "created_at": "2026-12-04T21:19:13.84316365Z",
+      "first_seen": "2026-12-04T21:19:15.739557+00:00"
+    },
+    "CBGVjZUHCuDr3R7N531efmUT2WcvxdmzZ4hWhnz4abpz": {
+      "symbol": "",
+      "created_at": "2026-12-04T21:19:12.897004223Z",
+      "first_seen": "2026-12-04T21:19:15.739557+00:00"
+    },
+    "3BLjWc4WdoeBAjZnhbsnH9reLZeNtbRqw23PKXYgpump": {
+      "symbol": "XENA",
+      "created_at": "2026-12-04T21:19:12.371394739Z",
+      "first_seen": "2026-12-04T21:19:15.739557+00:00"
+    },
+    "5bSemtF3186hbycpQyULWnnyHtNuZkBj2LDBdrPvpump": {
+      "symbol": "XENA",
+      "created_at": "2026-12-04T21:19:11.44709329Z",
+      "first_seen": "2026-12-04T21:19:15.739557+00:00"
+    },
+    "4PwxGfwN2HruuJYWE1sK2xwbhcpnUcomWQR6GaJppump": {
+      "symbol": "sol",
+      "created_at": "2026-12-04T21:19:08.886886925Z",
+      "first_seen": "2026-12-04T21:19:15.739557+00:00"
+    },
+    "HwuRwnM35CGdWwsuk3xiJLnKx7hm3UtjdpqqQCv9pump": {
+      "symbol": "XENA",
+      "created_at": "2026-12-04T21:19:05.29445404Z",
+      "first_seen": "2026-12-04T21:19:15.739557+00:00"
+    },
+    "DPbJAjuYZC34NDdE7j7V3DjyFypy1Sa2o8gwhB39pump": {
+      "symbol": "I",
+      "created_at": "2026-12-04T21:19:02.902161707Z",
+      "first_seen": "2026-12-04T21:19:15.739557+00:00"
+    },
+    "6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ": {
+      "symbol": "LPQC",
+      "created_at": "2026-12-04T21:19:02.852389976Z",
+      "first_seen": "2026-12-04T21:19:15.739557+00:00"
+    },
+    "BttUwki97SJhXoiJxxRsw49nABagGb9iCgS4CoAkvAbK": {
+      "symbol": "MPN",
+      "created_at": "2026-12-04T21:19:02.561326028Z",
+      "first_seen": "2026-12-04T21:19:15.739557+00:00"
+    },
+    "To8ydKDw7DP6FEs29kbvbjxPfF6pd6sbFCon28gpump": {
+      "symbol": "SpaceX",
+      "created_at": "2026-12-04T21:19:02.262511906Z",
+      "first_seen": "2026-12-04T21:19:15.739557+00:00"
     }
   },
   "alerted": [
