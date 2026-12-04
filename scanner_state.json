@@ -345,16 +345,6 @@
       "created_at": "2026-12-04T20:56:47.045146496Z",
       "first_seen": "2026-12-04T20:56:48.831149+00:00"
     },
-    "A3KxbTUwR7RvXavEc164BqfBHqS6QhPB6gVjwWU7pump": {
-      "symbol": "Schr\u00f6dinger",
-      "created_at": "2026-12-04T20:56:46.976062061Z",
-      "first_seen": "2026-12-04T20:56:48.831149+00:00",
-      "confirm": {
-        "liquidity": 8790.71,
-        "market_cap": 22394,
-        "at": "2026-12-04T21:19:15.739808+00:00"
-      }
-    },
     "Y6PPtXho8bR3CTLfuB4daNg3barbnd5Z7zmgaZppump": {
       "symbol": "SOL",
       "created_at": "2026-12-04T20:56:46.95959139Z",
@@ -889,6 +879,56 @@
       "symbol": "SpaceX",
       "created_at": "2026-12-04T21:19:02.262511906Z",
       "first_seen": "2026-12-04T21:19:15.739557+00:00"
+    },
+    "2L865ij4Rwt8bdrAGBMFsexP6nZqaKb637Vy9Ubspump": {
+      "symbol": "CANCER",
+      "created_at": "2026-12-04T21:21:35.166698241Z",
+      "first_seen": "2026-12-04T21:21:42.614017+00:00"
+    },
+    "3oqAjnzNaYJfavMGJYsQt6xPQvCB337dAuPEUSCApump": {
+      "symbol": "DICE",
+      "created_at": "2026-12-04T21:21:34.54376776Z",
+      "first_seen": "2026-12-04T21:21:42.614017+00:00"
+    },
+    "BveRZRMxKFR6ohmSCnoREMKeAXEYjFJtGtzFHDQ8pump": {
+      "symbol": "BTC",
+      "created_at": "2026-12-04T21:21:33.637480858Z",
+      "first_seen": "2026-12-04T21:21:42.614017+00:00"
+    },
+    "81zKHutHjCmJUosYhhupjMjijAfmZYUu8Vh23mg9pump": {
+      "symbol": "$MFRG",
+      "created_at": "2026-12-04T21:21:33.217387377Z",
+      "first_seen": "2026-12-04T21:21:42.614017+00:00"
+    },
+    "9dXPKYpWD9sgbx5gnT8AasuXfzU9puSvWnin1Uuepump": {
+      "symbol": "ANNIE",
+      "created_at": "2026-12-04T21:21:32.886387595Z",
+      "first_seen": "2026-12-04T21:21:42.614017+00:00"
+    },
+    "55i418kkJTUoveP72JfD3aVYBwZaivEp2rQT4EZgxirZ": {
+      "symbol": "MOOBY",
+      "created_at": "2026-12-04T21:21:29.535379016Z",
+      "first_seen": "2026-12-04T21:21:42.614017+00:00"
+    },
+    "CVKtxzkP2JcAh1by2LuzmnpjDnfART8vbtpjbqFDpump": {
+      "symbol": "Thomas",
+      "created_at": "2026-12-04T21:21:29.381661933Z",
+      "first_seen": "2026-12-04T21:21:42.614017+00:00"
+    },
+    "G4D7bpqXxZXu9CYGcUJ8ZuFd3ZojjdxozbGHptmXpump": {
+      "symbol": "Cat",
+      "created_at": "2026-12-04T21:21:28.95340883Z",
+      "first_seen": "2026-12-04T21:21:42.614017+00:00"
+    },
+    "4BVaS18wqVmDqpF5DeUMkiimZMqRwx1MLTdV1b6xfpte": {
+      "symbol": "TEST",
+      "created_at": "2026-12-04T21:21:28.658267995Z",
+      "first_seen": "2026-12-04T21:21:42.614017+00:00"
+    },
+    "9S6uqw5uqkUtT8pMaPgw5p7AKsQ3osMBitgGrP1Mpump": {
+      "symbol": "QiDoge",
+      "created_at": "2026-12-04T21:21:27.176071097Z",
+      "first_seen": "2026-12-04T21:21:42.614017+00:00"
     }
   },
   "alerted": [
@@ -1547,7 +1587,8 @@
     "CDJjWMg3kLBimVRZZWswDb4WPTs4k1f1DyFMkaNqbonk",
     "A9HwEvn65sNC9gqChTqztv9paNPor2zZ6b1D4Lw6pump",
     "Bf1HoJCgmZf14QgZSxJU7Ex9XNQPnGS9d3wQcxV46eJx",
-    "HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump"
+    "HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump",
+    "A3KxbTUwR7RvXavEc164BqfBHqS6QhPB6gVjwWU7pump"
   ],
   "rejected": [
     "J3JLsCojAYCVKmMKvMKNqvTwwihGMfvZ48js9XZfW9AZ",
