@@ -1820,19 +1820,9 @@
       "created_at": "2026-12-05T21:52:07.050785025Z",
       "first_seen": "2026-12-05T21:52:14.288407+00:00"
     },
-    "ET17i6maTniHHBXmk8bjMn37GyRMH8poMvspHYActRyh": {
-      "symbol": "QRL",
-      "created_at": "2026-12-05T21:52:06.452389422Z",
-      "first_seen": "2026-12-05T21:52:14.288407+00:00"
-    },
     "WSKcEw16JD2CCqDpDddVZpKAuoyh7VgnR82KD6k98V2": {
       "symbol": "",
       "created_at": "2026-12-05T21:52:05.660043715Z",
-      "first_seen": "2026-12-05T21:52:14.288407+00:00"
-    },
-    "DfUnnS2H7tBTMXAWzzRxmHJorSnYmM6GaTmZN8TDy4fF": {
-      "symbol": "MONERO",
-      "created_at": "2026-12-05T21:52:05.32865813Z",
       "first_seen": "2026-12-05T21:52:14.288407+00:00"
     },
     "6oKJgpne815WSkSFKFvJirVDdGQV5F6ctuJv1bQ2wPPn": {
@@ -1858,11 +1848,6 @@
     "FdfP4zoqHxDgzp5t7RDJBS3FKQ7ZTonXhbicWGsppump": {
       "symbol": "SpaceX",
       "created_at": "2026-12-05T21:51:59.712807016Z",
-      "first_seen": "2026-12-05T21:52:14.288407+00:00"
-    },
-    "FBdi6eUPCej2f993W1CiQf1Xur6jy4C2fzEf6hK8pump": {
-      "symbol": "Q",
-      "created_at": "2026-12-05T21:51:59.111493754Z",
       "first_seen": "2026-12-05T21:52:14.288407+00:00"
     },
     "8mo8pmBVXQAZ2T1Gw3bup4rmV63KfBnjFk2ahfqmiuvh": {
@@ -2014,6 +1999,56 @@
       "symbol": "ETH-UP",
       "created_at": "2026-12-05T22:01:08.289848604Z",
       "first_seen": "2026-12-05T22:01:29.826517+00:00"
+    },
+    "uNvNUf1cm8GgJgmevMCHkaifmFcWarnVfrzxL7NKS7X": {
+      "symbol": "ML",
+      "created_at": "2026-12-05T22:04:34.79686349Z",
+      "first_seen": "2026-12-05T22:04:41.063690+00:00"
+    },
+    "J7zMESAnugK9GsT3RhRT94E9Wi6EnhwKVPjebU4GX91d": {
+      "symbol": "ACAT",
+      "created_at": "2026-12-05T22:04:33.273188185Z",
+      "first_seen": "2026-12-05T22:04:41.063690+00:00"
+    },
+    "BeSF5SmjcVZPwHUCg4Rfdst6ATPvnmpCww8CW538pump": {
+      "symbol": "MFISH",
+      "created_at": "2026-12-05T22:04:30.624597222Z",
+      "first_seen": "2026-12-05T22:04:41.063690+00:00"
+    },
+    "5wDyXq2oPSmbyK6tEbfuck7JTppGae9fM2Vg1qHpeQGC": {
+      "symbol": "ML",
+      "created_at": "2026-12-05T22:04:30.274939422Z",
+      "first_seen": "2026-12-05T22:04:41.063690+00:00"
+    },
+    "RB1gfHhmLy3MkrsUDREieTvFCkqmqvMn82GrqSgpump": {
+      "symbol": "Fox",
+      "created_at": "2026-12-05T22:04:29.60581295Z",
+      "first_seen": "2026-12-05T22:04:41.063690+00:00"
+    },
+    "5AgfHKSrSrnrFkr3VEy5nd5LbVzEVJWvZubXRsWVSR9o": {
+      "symbol": "",
+      "created_at": "2026-12-05T22:04:28.761580399Z",
+      "first_seen": "2026-12-05T22:04:41.063690+00:00"
+    },
+    "DfEvH41GFgpbNZbGi1jFM3sEABp7VVfHyQKQmHSTiKRm": {
+      "symbol": "ML",
+      "created_at": "2026-12-05T22:04:27.862623579Z",
+      "first_seen": "2026-12-05T22:04:41.063690+00:00"
+    },
+    "ArB5DFLtysbfV8i4cvcJxv4gYZ9mxZXDiiq4qA7UKrRv": {
+      "symbol": "OPSEC",
+      "created_at": "2026-12-05T22:04:26.490727313Z",
+      "first_seen": "2026-12-05T22:04:41.063690+00:00"
+    },
+    "6vmvtMzTF6NQdAcKebaQgZWyFumWsGfgDK7FNf5C4oSz": {
+      "symbol": "ML",
+      "created_at": "2026-12-05T22:04:26.272742936Z",
+      "first_seen": "2026-12-05T22:04:41.063690+00:00"
+    },
+    "8mbuTDL1NXwzv7L9VUYJxE7Dzd4XQsDubRkwnk9nD5do": {
+      "symbol": "QCAT",
+      "created_at": "2026-12-05T22:04:26.150160049Z",
+      "first_seen": "2026-12-05T22:04:41.063690+00:00"
     }
   },
   "alerted": [
@@ -2680,9 +2715,6 @@
     "U4WvGs5xUPA9Quvc6WYXPjcY3WvnazpqN6N8EqSpump"
   ],
   "rejected": [
-    "J5CZu9v9DHPAdXZrShzcFLKyKKTxTXZdJXH84mvefgJz",
-    "G2orJUDBPiAaVcVfbrbqG6nVERNy7JDDrogzGmeK1zwf",
-    "7sewQWqvaqwqBz6ScwixXAmZSiJpx7xir4gxKQTyJRf2",
     "F2kaFktvKk5kE63DLbpsn4gCPHkrBw8PKK7TnLbJx6Qc",
     "DqGBYgQM9Cna4QDpCsKZgyxt2PUmsVKaXYdFoMVwWjMA",
     "Et6xt9DjFKmRRbp5wG3Ej1x2zZyJ4JYFFM3pvPuRv3iF",
@@ -4679,6 +4711,9 @@
     "46vj3QuV4ooh5Rfxuo1H4JV8LhvZWaUejGZ3bcxm25Kc",
     "8Nxjz5Rb5q5e5cb9Hs8YVcFYt9f6qfrCBzGxuAWhuTct",
     "CL9s1HyJ4hVzSB2NCY2jCtRaLSv7G4Kg4GHXtbbvLtQu",
-    "CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump"
+    "CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump",
+    "ET17i6maTniHHBXmk8bjMn37GyRMH8poMvspHYActRyh",
+    "DfUnnS2H7tBTMXAWzzRxmHJorSnYmM6GaTmZN8TDy4fF",
+    "FBdi6eUPCej2f993W1CiQf1Xur6jy4C2fzEf6hK8pump"
   ]
 }
