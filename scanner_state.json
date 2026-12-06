@@ -665,16 +665,6 @@
       "created_at": "2026-12-06T07:46:36.855173555Z",
       "first_seen": "2026-12-06T07:46:48.926655+00:00"
     },
-    "39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58": {
-      "symbol": "wifmas",
-      "created_at": "2026-12-06T07:46:34.570153957Z",
-      "first_seen": "2026-12-06T07:46:48.926655+00:00",
-      "confirm": {
-        "liquidity": 9286.12,
-        "market_cap": 25322,
-        "at": "2026-12-06T07:58:05.679044+00:00"
-      }
-    },
     "MNovBto2K9PDq1Bmnz5ZHorHeHHvNtbhXvU4E5Xpump": {
       "symbol": "EVIL",
       "created_at": "2026-12-06T07:46:33.030827789Z",
@@ -944,6 +934,56 @@
       "symbol": "SCUM",
       "created_at": "2026-12-06T07:57:41.698263433Z",
       "first_seen": "2026-12-06T07:58:05.678798+00:00"
+    },
+    "E4RtqUQiuirYh9R3xxRox4s8PJm58ecAoGdMJSoEpump": {
+      "symbol": "wifmas2",
+      "created_at": "2026-12-06T08:00:22.874449478Z",
+      "first_seen": "2026-12-06T08:00:27.509299+00:00"
+    },
+    "5KkueDmYjvnc7PqgCJaffEoqgPjp64E26m9yc8kmpump": {
+      "symbol": "BALUN",
+      "created_at": "2026-12-06T08:00:18.830990449Z",
+      "first_seen": "2026-12-06T08:00:27.509299+00:00"
+    },
+    "6jgWfVUCFQauCopmErwS3XKBVsLkcVSwY5gfTr4XQLBr": {
+      "symbol": "",
+      "created_at": "2026-12-06T08:00:17.091093753Z",
+      "first_seen": "2026-12-06T08:00:27.509299+00:00"
+    },
+    "8MnW9NnBcz8GTebYwpJ8Facbw7tsf2dpDDd1Zet8zodu": {
+      "symbol": "OWP",
+      "created_at": "2026-12-06T08:00:15.845396316Z",
+      "first_seen": "2026-12-06T08:00:27.509299+00:00"
+    },
+    "HTZgDTT8caHEkEZvfgGtYAND2zk1UnWufNEKqPnvmKBn": {
+      "symbol": "BTC-DN",
+      "created_at": "2026-12-06T08:00:13.503413764Z",
+      "first_seen": "2026-12-06T08:00:27.509299+00:00"
+    },
+    "GjuVFfZL4CdJCjKUiphnQawe6gMyoKJfr4i8YztGpump": {
+      "symbol": "Q4429",
+      "created_at": "2026-12-06T08:00:12.787213467Z",
+      "first_seen": "2026-12-06T08:00:27.509299+00:00"
+    },
+    "DSERU1c3q4aLntFa1XaTFbjgNZbrEfADzsGt2Hhvpump": {
+      "symbol": "filth",
+      "created_at": "2026-12-06T08:00:12.67664826Z",
+      "first_seen": "2026-12-06T08:00:27.509299+00:00"
+    },
+    "3fDdwM4yF43LzWArUCa3zJ7aABQ59Ha5YBdbvivxpump": {
+      "symbol": "kittylick",
+      "created_at": "2026-12-06T08:00:11.826842525Z",
+      "first_seen": "2026-12-06T08:00:27.509299+00:00"
+    },
+    "GqH41Jm1Fprdp5FDSkBdbYpnStdSmm21GFvb6s7rpump": {
+      "symbol": "MGOAT",
+      "created_at": "2026-12-06T08:00:11.099190006Z",
+      "first_seen": "2026-12-06T08:00:27.509299+00:00"
+    },
+    "8gtz2JgM5nwya7QgACiVPTxbxBNs38t4dBPN5iLSLt5H": {
+      "symbol": "qrBTC",
+      "created_at": "2026-12-06T08:00:10.9023954Z",
+      "first_seen": "2026-12-06T08:00:27.509299+00:00"
     }
   },
   "alerted": [
@@ -1610,7 +1650,8 @@
     "U4WvGs5xUPA9Quvc6WYXPjcY3WvnazpqN6N8EqSpump",
     "HMFzx3o2FQCFJARejR5Utb7PuzWjQgr5boV6PETTpump",
     "94C8jSVsm4CzUab788tpwBstvSyaiYgEaWvde4EYpump",
-    "6DcFqgAGDZbsbykBsopVWhAfigdsjCwur1RoZwBApump"
+    "6DcFqgAGDZbsbykBsopVWhAfigdsjCwur1RoZwBApump",
+    "39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58"
   ],
   "rejected": [
     "8PheFapWY4XFKzSTMpAMBfg2eVgbghxiQvJFPS4pump",
