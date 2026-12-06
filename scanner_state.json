@@ -443,7 +443,12 @@
     "2Y9n2ngPjrVkptTaCkra1EKDangmtxytgtvS11xYpump": {
       "symbol": "BOOM",
       "created_at": "2026-12-06T07:37:57.185626754Z",
-      "first_seen": "2026-12-06T07:38:09.342706+00:00"
+      "first_seen": "2026-12-06T07:38:09.342706+00:00",
+      "confirm": {
+        "liquidity": 4952.82,
+        "market_cap": 6035,
+        "at": "2026-12-06T08:20:07.452861+00:00"
+      }
     },
     "DSwG9pEVYiLvXeM8KLsCHmkWt6vZebgeV4NQQETaXVLF": {
       "symbol": "e/acc",
@@ -1075,11 +1080,6 @@
       "created_at": "2026-12-06T08:07:38.404281822Z",
       "first_seen": "2026-12-06T08:07:39.484347+00:00"
     },
-    "DTgRrvLC1LBjRi9WzUrPHWxeqY3UKZQdahbEDywKdRea": {
-      "symbol": "\u6297\u91cf\u5b50\u6bd4\u7279\u5e01",
-      "created_at": "2026-12-06T08:07:38.078922266Z",
-      "first_seen": "2026-12-06T08:07:39.484347+00:00"
-    },
     "3RdufkVTDWjG5e5DJv8ng6NXa6GqwoWi7x9t7nJDpump": {
       "symbol": "kittylick",
       "created_at": "2026-12-06T08:07:36.594623697Z",
@@ -1319,6 +1319,56 @@
       "symbol": "P=NIS",
       "created_at": "2026-12-06T08:17:05.515607306Z",
       "first_seen": "2026-12-06T08:17:34.613744+00:00"
+    },
+    "4tPssZs24A46Mc8kBAuQ2X56qkQBZBinA7P1qVvApump": {
+      "symbol": "fg",
+      "created_at": "2026-12-06T08:20:04.836370912Z",
+      "first_seen": "2026-12-06T08:20:07.452595+00:00"
+    },
+    "5dRSbj2uKanCcjg9GvDvxGFfPpr2NeX3SBjvBjUbpump": {
+      "symbol": "SAVPIR",
+      "created_at": "2026-12-06T08:20:04.752555317Z",
+      "first_seen": "2026-12-06T08:20:07.452595+00:00"
+    },
+    "9zfj6FUwo9XCCqzvdBNWDBo3qWk8cDQJM1iU3fFhLXNW": {
+      "symbol": "Donny",
+      "created_at": "2026-12-06T08:20:04.636001679Z",
+      "first_seen": "2026-12-06T08:20:07.452595+00:00"
+    },
+    "HC9K777FgRamwp2HC6uksch6rBsugSiRRxLstptpump": {
+      "symbol": "$elvis",
+      "created_at": "2026-12-06T08:19:58.754765701Z",
+      "first_seen": "2026-12-06T08:20:07.452595+00:00"
+    },
+    "5Ah8erN49uiE7rzSvo491eVjZYhZjfXrS1u5cPx8vify": {
+      "symbol": "QLIFE",
+      "created_at": "2026-12-06T08:19:53.579550337Z",
+      "first_seen": "2026-12-06T08:20:07.452595+00:00"
+    },
+    "DHW5EQqqxgQcsD3sGRYavbwhVcPLmtWyFdcGk7Mi4nLk": {
+      "symbol": "EWH",
+      "created_at": "2026-12-06T08:19:50.140974409Z",
+      "first_seen": "2026-12-06T08:20:07.452595+00:00"
+    },
+    "7YETi8F8cE7doQyS28tqhGfc6pLXc3GifDFD6vvruq6b": {
+      "symbol": "LTCCOIN",
+      "created_at": "2026-12-06T08:19:48.24142251Z",
+      "first_seen": "2026-12-06T08:20:07.452595+00:00"
+    },
+    "CRB1n6BumrxBYJ3Rx8NdTKnr9t35pfpiSseS69Jopump": {
+      "symbol": "kittylick",
+      "created_at": "2026-12-06T08:19:44.516942978Z",
+      "first_seen": "2026-12-06T08:20:07.452595+00:00"
+    },
+    "8YfhmCgSkgdHDCbY4ooD2t2xAgdVF6ZfxERpwCHEpump": {
+      "symbol": "DATASEND",
+      "created_at": "2026-12-06T08:19:42.586127576Z",
+      "first_seen": "2026-12-06T08:20:07.452595+00:00"
+    },
+    "28Wfhs7Yq8efCsKSyEX7zjuGU94VJKAKSCiNYwBnpump": {
+      "symbol": "Moon",
+      "created_at": "2026-12-06T08:19:41.850480712Z",
+      "first_seen": "2026-12-06T08:20:07.452595+00:00"
     }
   },
   "alerted": [
@@ -1989,7 +2039,6 @@
     "39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58"
   ],
   "rejected": [
-    "L4uvMWeByn2N5PCyJKnZBqyGmzw1DSVSEd3N6eb4KuU",
     "5GBEC6dEhW63aN5h5x6CRcMzFvZBVr9ugqNYaZrmRQf5",
     "8wzVsQLk9hNY66edJyU3oQ2x9idyTzjAsYzweZjkpump",
     "DB8gNKNYG4bRE1rvKdM4bnEfBVwjGDBQWzhL739kHAZ4",
@@ -3988,6 +4037,7 @@
     "2G5xNFc7iPk1YuLKCV1JWiuyB4KbedoyN3TLqYRr8555",
     "3HVdDVYc3mC5s9o2FGXCevFm7EN15dRn6gM76mwsiFhe",
     "8BE8TnLGwBSPsB946N2eN8jiQHCpSCPVnuCqrVJ48999",
-    "B2ZMHQTMeVfg8RuSDLxEN1uZiaobSkQ4opDHmtrJJLNC"
+    "B2ZMHQTMeVfg8RuSDLxEN1uZiaobSkQ4opDHmtrJJLNC",
+    "DTgRrvLC1LBjRi9WzUrPHWxeqY3UKZQdahbEDywKdRea"
   ]
 }
