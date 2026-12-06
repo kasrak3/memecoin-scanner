@@ -1720,16 +1720,6 @@
       "created_at": "2026-12-06T21:43:28.694883272Z",
       "first_seen": "2026-12-06T21:43:48.663584+00:00"
     },
-    "GJ4GR93VgWnkArzkoap3P7ofKaUxMWXQ4p3iKfq3pump": {
-      "symbol": "bottom",
-      "created_at": "2026-12-06T21:43:28.360997888Z",
-      "first_seen": "2026-12-06T21:43:48.663584+00:00",
-      "confirm": {
-        "liquidity": 8319.17,
-        "market_cap": 20154,
-        "at": "2026-12-06T21:54:39.615645+00:00"
-      }
-    },
     "G5zvhwwv35c8Q9zsBo5UfCBi8hCr3vzKsS4SYAQfaXr2": {
       "symbol": "ROXE",
       "created_at": "2026-12-06T21:43:27.668821218Z",
@@ -2004,6 +1994,56 @@
       "symbol": "LAURA",
       "created_at": "2026-12-06T21:57:07.903361698Z",
       "first_seen": "2026-12-06T21:57:25.972812+00:00"
+    },
+    "7pefepmDmGGhpvzpfF8MbAdbE3Sa5tUiX4nkX9b3mjRS": {
+      "symbol": "FIREFIGHTE",
+      "created_at": "2026-12-06T22:00:05.142097187Z",
+      "first_seen": "2026-12-06T22:00:10.987666+00:00"
+    },
+    "4eyybqPa425MCZuiGsGGLm1RRVsvQ78GVcRkgg2kpump": {
+      "symbol": "TREND",
+      "created_at": "2026-12-06T22:00:02.446285613Z",
+      "first_seen": "2026-12-06T22:00:10.987666+00:00"
+    },
+    "HVSJGxNYWnrq2TZ17voP3LoGqricdLQAuHZxbLvopump": {
+      "symbol": "NAP",
+      "created_at": "2026-12-06T22:00:02.316021999Z",
+      "first_seen": "2026-12-06T22:00:10.987666+00:00"
+    },
+    "DwxmPTdrrt7txZyqcT1pQ9VWVj8GxkGJPJWzGdTfytJE": {
+      "symbol": "MPN",
+      "created_at": "2026-12-06T22:00:02.057576337Z",
+      "first_seen": "2026-12-06T22:00:10.987666+00:00"
+    },
+    "BcYzC9Jcqx2bRbm8QfZ3HFSdBx1pFa8ryvwCW1Azpump": {
+      "symbol": "rug",
+      "created_at": "2026-12-06T22:00:00.341320669Z",
+      "first_seen": "2026-12-06T22:00:10.987666+00:00"
+    },
+    "6eHByEKHENiQd1WTJxWbnA72pT42AEkdyg7gn6Dfpump": {
+      "symbol": "bottomboy",
+      "created_at": "2026-12-06T21:59:59.642600012Z",
+      "first_seen": "2026-12-06T22:00:10.987666+00:00"
+    },
+    "9QiU1u4TSAbS9mNMrdfPoACFbjRJ4jdzVjL6eGHBpump": {
+      "symbol": "DK",
+      "created_at": "2026-12-06T21:59:59.635583542Z",
+      "first_seen": "2026-12-06T22:00:10.987666+00:00"
+    },
+    "13cyWMNrd2fB8j1H7hDxwXiuKZt6Vb3EP4c12yCtvZN8": {
+      "symbol": "CI",
+      "created_at": "2026-12-06T21:59:51.617112263Z",
+      "first_seen": "2026-12-06T22:00:10.987666+00:00"
+    },
+    "FwUiiYNwKkucttRm783jMiHVWyf932W41K4GY6QKzP1d": {
+      "symbol": "QI",
+      "created_at": "2026-12-06T21:59:51.611509885Z",
+      "first_seen": "2026-12-06T22:00:10.987666+00:00"
+    },
+    "EJVJ6M4Qo9n44jtMG9e9P1bNNEhEvFr5e285gYSVpump": {
+      "symbol": "T37",
+      "created_at": "2026-12-06T21:59:49.757953308Z",
+      "first_seen": "2026-12-06T22:00:10.987666+00:00"
     }
   },
   "alerted": [
@@ -2671,7 +2711,8 @@
     "HMFzx3o2FQCFJARejR5Utb7PuzWjQgr5boV6PETTpump",
     "94C8jSVsm4CzUab788tpwBstvSyaiYgEaWvde4EYpump",
     "6DcFqgAGDZbsbykBsopVWhAfigdsjCwur1RoZwBApump",
-    "39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58"
+    "39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58",
+    "GJ4GR93VgWnkArzkoap3P7ofKaUxMWXQ4p3iKfq3pump"
   ],
   "rejected": [
     "AmNgg88tKhUcTFyv2q4jqUqU9MY88pBVpVmhe6VRFBXy",
