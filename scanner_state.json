@@ -90,11 +90,6 @@
       "created_at": "2026-12-07T07:55:54.681685491Z",
       "first_seen": "2026-12-07T07:56:12.475324+00:00"
     },
-    "3UUUmsfX7FPWTtVW8AQ1QVvuPUuKyzS755DL6VFRLR7R": {
-      "symbol": "\u9762\u9762",
-      "created_at": "2026-12-07T07:58:08.948782009Z",
-      "first_seen": "2026-12-07T07:58:14.387581+00:00"
-    },
     "7xcb1kSmvZQE3dxniGB7aqEPx4cBccTGJZNpwGNcin1P": {
       "symbol": "XRP-UP",
       "created_at": "2026-12-07T07:58:08.617899048Z",
@@ -339,6 +334,56 @@
       "symbol": "SATINU",
       "created_at": "2026-12-07T08:05:58.436917076Z",
       "first_seen": "2026-12-07T08:06:24.213783+00:00"
+    },
+    "JDf1onhdS1WimvdLrmUx9CDmtWkvNTynPUfv9V3Hqfui": {
+      "symbol": "SOL-DN",
+      "created_at": "2026-12-07T08:08:24.084242268Z",
+      "first_seen": "2026-12-07T08:08:30.092903+00:00"
+    },
+    "8fpYVZ7ZLBTWWDCJ46mp9d3P4efWUudy1hjr2coKg3m9": {
+      "symbol": "QI",
+      "created_at": "2026-12-07T08:08:24.071015544Z",
+      "first_seen": "2026-12-07T08:08:30.092903+00:00"
+    },
+    "GhtvKzkL6ndduXbeCw1xmZW1YjtWbSQ2qWrxWxKyGWWE": {
+      "symbol": "QI",
+      "created_at": "2026-12-07T08:08:24.069714444Z",
+      "first_seen": "2026-12-07T08:08:30.092903+00:00"
+    },
+    "5Fw4WJQKikSUQ5vCKNcSQ1qT4DJ8qzWg4AAFizNunRUE": {
+      "symbol": "XRP-DN",
+      "created_at": "2026-12-07T08:08:23.895225553Z",
+      "first_seen": "2026-12-07T08:08:30.092903+00:00"
+    },
+    "EjHV3S7DtNMJbR1Z1mdLEYtcae6c5nnhunYqAqzypump": {
+      "symbol": "BitCurve",
+      "created_at": "2026-12-07T08:08:23.404742686Z",
+      "first_seen": "2026-12-07T08:08:30.092903+00:00"
+    },
+    "CMMRiYtbmUAQucAohtdJ2s91fpLeK4FdZ4PBXygHfZ6Q": {
+      "symbol": "QI",
+      "created_at": "2026-12-07T08:08:23.12085678Z",
+      "first_seen": "2026-12-07T08:08:30.092903+00:00"
+    },
+    "G1JMxxi9UyyCEDd9bkB8dL7cWmQWFhdq94ZXLcN6JvFF": {
+      "symbol": "SOL-DN",
+      "created_at": "2026-12-07T08:08:22.630080412Z",
+      "first_seen": "2026-12-07T08:08:30.092903+00:00"
+    },
+    "9nc4Awitbvn7YaFTxePtinEmU6t4Bm34BFQ5nJ2QQbVF": {
+      "symbol": "QI",
+      "created_at": "2026-12-07T08:08:22.035515869Z",
+      "first_seen": "2026-12-07T08:08:30.092903+00:00"
+    },
+    "GqkUEBkuhnAJKWQ7MZPEnMbKjHcYJaQxhv76UY65TdkT": {
+      "symbol": "ETH-UP",
+      "created_at": "2026-12-07T08:08:21.385388507Z",
+      "first_seen": "2026-12-07T08:08:30.092903+00:00"
+    },
+    "4TZeoixk6bawhsjnu2WTgkhWMcW6qhfyXQPtGYfk8yUE": {
+      "symbol": "QI",
+      "created_at": "2026-12-07T08:08:21.380271531Z",
+      "first_seen": "2026-12-07T08:08:30.092903+00:00"
     }
   },
   "alerted": [
@@ -1010,7 +1055,6 @@
     "GJ4GR93VgWnkArzkoap3P7ofKaUxMWXQ4p3iKfq3pump"
   ],
   "rejected": [
-    "7B6tvbfPukERVdTQjzJbeoqZY1KYuyWk3XrRgcZN3MmG",
     "CcdALuFstfokjdDCC9kdzyfW3v7RoA22UpwwDkCi8QgC",
     "BZYkZXtHNK7g1ZQ26iNgkLe1ufDrLUX8EcCGLGF7pump",
     "7jDEGcdcfx9UUgFdpXSCaShaCXi8snAriCTKwD65onUD",
@@ -3009,6 +3053,7 @@
     "64tHAhLRANfe2YPiq4nRcsgpdP5zG9M7oigxhQ3Hpump",
     "xPT1WLkBZKj6pfyt8donEh41v8JzzqgruvDXgicpump",
     "A2jF6DgN3c7WHxpMeJRekqu6a8nYSPWTqHPTDEMJsh6H",
-    "AjENv5i55K8FQUhcrYuYe5NdDtuVmJ9yfSK4nxgoZB7z"
+    "AjENv5i55K8FQUhcrYuYe5NdDtuVmJ9yfSK4nxgoZB7z",
+    "3UUUmsfX7FPWTtVW8AQ1QVvuPUuKyzS755DL6VFRLR7R"
   ]
 }
