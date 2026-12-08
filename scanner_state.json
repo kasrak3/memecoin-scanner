@@ -1,50 +1,5 @@
 {
   "pending": {
-    "4bgG9ptRn6QuBZfbszSNG5spcdQ4pVPT4rumjonQi83u": {
-      "symbol": "",
-      "created_at": "2026-12-08T18:32:37.990129583Z",
-      "first_seen": "2026-12-08T18:32:46.197299+00:00"
-    },
-    "HB85K1Ws5WHNYq4poSnkQwUMGbiChCzdPKAyN6LWpump": {
-      "symbol": "PUPPETS",
-      "created_at": "2026-12-08T18:32:36.973525958Z",
-      "first_seen": "2026-12-08T18:32:46.197299+00:00"
-    },
-    "9GnPj3RRZfKDry78BFZzUfSP5J8F3dakGBgKT5afpump": {
-      "symbol": "FHC",
-      "created_at": "2026-12-08T18:32:34.144090319Z",
-      "first_seen": "2026-12-08T18:32:46.197299+00:00"
-    },
-    "AcFk9zMMR4xQrkdqNQTWRzt2WoDXY9PXYyMeN8sppump": {
-      "symbol": "MAMA",
-      "created_at": "2026-12-08T18:32:33.145064516Z",
-      "first_seen": "2026-12-08T18:32:46.197299+00:00"
-    },
-    "4Nza8z6WD5yaD5mk3CcxjJcXvjoHiAkB3hiYq7Bspump": {
-      "symbol": "NOPE",
-      "created_at": "2026-12-08T18:32:29.473227891Z",
-      "first_seen": "2026-12-08T18:32:46.197299+00:00"
-    },
-    "9vfV774k4dFycdgFvbTfWUuhaXbtnShDbcMVt6xQ7tVF": {
-      "symbol": "RI",
-      "created_at": "2026-12-08T18:32:28.319357825Z",
-      "first_seen": "2026-12-08T18:32:46.197299+00:00"
-    },
-    "BYcwiqUWW65NiY1wmqbzijFC9nDSEiKtrV7sSk5x2VBE": {
-      "symbol": "Kenny",
-      "created_at": "2026-12-08T18:32:25.114800668Z",
-      "first_seen": "2026-12-08T18:32:46.197299+00:00"
-    },
-    "ETFCHnRaVqwJpNkMrtsgxqhd9pDfBEUDRJHSK27opump": {
-      "symbol": "$GAPP",
-      "created_at": "2026-12-08T18:32:24.94713635Z",
-      "first_seen": "2026-12-08T18:32:46.197299+00:00"
-    },
-    "FxDfBia5Upe4aQQH9g93tw1wi9pdNkJYzTkBi9D4oa4f": {
-      "symbol": "PUMPMAS",
-      "created_at": "2026-12-08T18:32:22.568143822Z",
-      "first_seen": "2026-12-08T18:32:46.197299+00:00"
-    },
     "6JMxHGVozurz1rYJWVSLmVLfqUDggMUBd5JCPW6yszDG": {
       "symbol": "BTC-UP",
       "created_at": "2026-12-08T18:35:16.829571843Z",
@@ -1508,7 +1463,12 @@
     "6iMWzS4Ps16J6VikY4bFUn1dYJuShUR4N4k9758vgQBu": {
       "symbol": "Thicken",
       "created_at": "2026-12-08T20:24:22.85510482Z",
-      "first_seen": "2026-12-08T20:24:29.944727+00:00"
+      "first_seen": "2026-12-08T20:24:29.944727+00:00",
+      "confirm": {
+        "liquidity": 7399.63,
+        "market_cap": 11517,
+        "at": "2026-12-08T20:34:49.041915+00:00"
+      }
     },
     "3zbhbqfqxkNVAxdSdAUC8ANhYfVwLUeLWAffpZbTpump": {
       "symbol": "DERP",
@@ -1649,6 +1609,56 @@
       "symbol": "$dog",
       "created_at": "2026-12-08T20:30:58.541975041Z",
       "first_seen": "2026-12-08T20:31:21.802462+00:00"
+    },
+    "5MihNzQMx4bpCF8vWQixNp7ALxhyTM2CLA9fC3dqpump": {
+      "symbol": "Time",
+      "created_at": "2026-12-08T20:34:42.982744076Z",
+      "first_seen": "2026-12-08T20:34:49.041412+00:00"
+    },
+    "8UUU9G4PBqbNL6VXPy8XdkXiyLy2LHRo9HidFTYjV7BK": {
+      "symbol": "MPN",
+      "created_at": "2026-12-08T20:34:42.579754917Z",
+      "first_seen": "2026-12-08T20:34:49.041412+00:00"
+    },
+    "8JmYy9ZfwNb4pNywKHCqe9sBphJ9FLDgpqBvjR7apump": {
+      "symbol": "moshc0re",
+      "created_at": "2026-12-08T20:34:42.258630337Z",
+      "first_seen": "2026-12-08T20:34:49.041412+00:00"
+    },
+    "58sqt1zoLEX5dp9pnCijCYxJJCUhcFSznmNEshTnpump": {
+      "symbol": "$BWIZ",
+      "created_at": "2026-12-08T20:34:41.794248522Z",
+      "first_seen": "2026-12-08T20:34:49.041412+00:00"
+    },
+    "GiJ7S6iLvwchoCoZtCFSYWUkRC2iFUM3FJ9ggrKCuRyw": {
+      "symbol": "WINU",
+      "created_at": "2026-12-08T20:34:39.798364819Z",
+      "first_seen": "2026-12-08T20:34:49.041412+00:00"
+    },
+    "BTDmvLyP362moxCR2CddPGpyg3viruLvYYBSq9eEaFDe": {
+      "symbol": "wSol",
+      "created_at": "2026-12-08T20:34:38.054406895Z",
+      "first_seen": "2026-12-08T20:34:49.041412+00:00"
+    },
+    "FzZdf6u5tMx1tL1UPDSyASLDncPvcdJXrk6EEncapump": {
+      "symbol": "INU",
+      "created_at": "2026-12-08T20:34:36.373561318Z",
+      "first_seen": "2026-12-08T20:34:49.041412+00:00"
+    },
+    "6Mf2sTPLzg5K48EUbCpzQ4R2Pv8m1DXxU6KUm2Npump": {
+      "symbol": "ICM",
+      "created_at": "2026-12-08T20:34:35.077803158Z",
+      "first_seen": "2026-12-08T20:34:49.041412+00:00"
+    },
+    "GGWAUfXHQp7KpjUrrrEVkTP6nYEBKCnArfzQyuR6MT8C": {
+      "symbol": "ROVER",
+      "created_at": "2026-12-08T20:34:34.626719399Z",
+      "first_seen": "2026-12-08T20:34:49.041412+00:00"
+    },
+    "Bb9w2PsJf9UzSMzffajh4FqKZyZhSaBzU7mNnWtnpump": {
+      "symbol": "Solnana",
+      "created_at": "2026-12-08T20:34:33.60062508Z",
+      "first_seen": "2026-12-08T20:34:49.041412+00:00"
     }
   },
   "alerted": [
