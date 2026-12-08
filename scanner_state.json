@@ -1035,16 +1035,6 @@
       "created_at": "2026-12-08T02:38:24.802698481Z",
       "first_seen": "2026-12-08T02:38:36.329627+00:00"
     },
-    "e1zZUCSMtpy75Gsb7CBE3xia3xUREB1xViH4MBspump": {
-      "symbol": "MEMELESS",
-      "created_at": "2026-12-08T02:38:24.452631585Z",
-      "first_seen": "2026-12-08T02:38:36.329627+00:00",
-      "confirm": {
-        "liquidity": 20287.39,
-        "market_cap": 107555,
-        "at": "2026-12-08T02:49:12.620494+00:00"
-      }
-    },
     "Aw5wkii7xWE7GH8n5mBvc5zzBG6ww5w5robAupjSi5XL": {
       "symbol": "Angel",
       "created_at": "2026-12-08T02:38:21.567657772Z",
@@ -1259,6 +1249,56 @@
       "symbol": "PONZI",
       "created_at": "2026-12-08T02:48:56.501704636Z",
       "first_seen": "2026-12-08T02:49:12.620180+00:00"
+    },
+    "AGAQ9p7Dp2QwMeQTeJybj1VbqpMoSTiVkM5bcvNGpump": {
+      "symbol": "popdog",
+      "created_at": "2026-12-08T02:51:52.142365921Z",
+      "first_seen": "2026-12-08T02:51:56.431104+00:00"
+    },
+    "8egubUzCvbnUEJq1KnNfSyaMJJe3sXkqLsxMMErRpump": {
+      "symbol": "E",
+      "created_at": "2026-12-08T02:51:51.771009363Z",
+      "first_seen": "2026-12-08T02:51:56.431104+00:00"
+    },
+    "ANDupEQaHcHURoocMQPK17z2WPxdHZKvjQijfpiKpump": {
+      "symbol": "calebwin",
+      "created_at": "2026-12-08T02:51:50.779586655Z",
+      "first_seen": "2026-12-08T02:51:56.431104+00:00"
+    },
+    "8gfdLiJN8NTzPT1BizZm9SYUm7dGLfjb28ujeg4cpump": {
+      "symbol": "DESK",
+      "created_at": "2026-12-08T02:51:48.79787804Z",
+      "first_seen": "2026-12-08T02:51:56.431104+00:00"
+    },
+    "95f2yRqdzGjkgebw4YnDSy1VBiSdVDwQGHAhkPrcaNbH": {
+      "symbol": "WOLF",
+      "created_at": "2026-12-08T02:51:47.309916904Z",
+      "first_seen": "2026-12-08T02:51:56.431104+00:00"
+    },
+    "Agn8DMDSeQT8U7YjbGGaVJi8bCSaygEb5ZtD8Zy9pump": {
+      "symbol": "$CAT",
+      "created_at": "2026-12-08T02:51:44.961337106Z",
+      "first_seen": "2026-12-08T02:51:56.431104+00:00"
+    },
+    "FkSHPGp6tNwvJq2DRt39ywK94121ZbrSGeiDr5rnpump": {
+      "symbol": "beer",
+      "created_at": "2026-12-08T02:51:44.754576578Z",
+      "first_seen": "2026-12-08T02:51:56.431104+00:00"
+    },
+    "51eLCXwxfFqiaQ1m8DJ1T3w4KqzoreWbFs9AknH5pump": {
+      "symbol": "WHITEcAT",
+      "created_at": "2026-12-08T02:51:43.780421441Z",
+      "first_seen": "2026-12-08T02:51:56.431104+00:00"
+    },
+    "9KmMQ9camJXuFnhoBpyPq2e4WAaTLAdKbBYo8TnBpump": {
+      "symbol": "GTA$$$$AA",
+      "created_at": "2026-12-08T02:51:42.506334306Z",
+      "first_seen": "2026-12-08T02:51:56.431104+00:00"
+    },
+    "HrCjLro3VvPA3f7V86osRHNuHYtRMUxT3VvQky5jpump": {
+      "symbol": "WHATUP",
+      "created_at": "2026-12-08T02:51:36.1864932Z",
+      "first_seen": "2026-12-08T02:51:56.431104+00:00"
     }
   },
   "alerted": [
@@ -1930,7 +1970,8 @@
     "GJ4GR93VgWnkArzkoap3P7ofKaUxMWXQ4p3iKfq3pump",
     "4Yhv34FoavcLc9xf37YBX1oGCkCm9et3KwruCMezpump",
     "8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump",
-    "3KvucwvG6R9pqECBDt2mJJyU1brJzcMAfsGSpi8cpump"
+    "3KvucwvG6R9pqECBDt2mJJyU1brJzcMAfsGSpi8cpump",
+    "e1zZUCSMtpy75Gsb7CBE3xia3xUREB1xViH4MBspump"
   ],
   "rejected": [
     "147jyvMX95J51owW8JnQiAimH96gpNxmREgoWainsCTh",
