@@ -1435,11 +1435,6 @@
       "created_at": "2026-12-08T02:59:39.840410795Z",
       "first_seen": "2026-12-08T03:00:00.356924+00:00"
     },
-    "97SESVYBqLsA9xoS1dHaEYU3Ewn22PtCQbRGCzyhVwWV": {
-      "symbol": "SI",
-      "created_at": "2026-12-08T02:59:36.377274448Z",
-      "first_seen": "2026-12-08T03:00:00.356924+00:00"
-    },
     "4Yn5JZh9piQRigLgiNDMEcBjNY34KFEJbKPCTKXBpump": {
       "symbol": "PPH",
       "created_at": "2026-12-08T03:02:58.888001052Z",
@@ -1589,6 +1584,56 @@
       "symbol": "GTA$$$$AA",
       "created_at": "2026-12-08T03:08:26.837481416Z",
       "first_seen": "2026-12-08T03:08:47.862514+00:00"
+    },
+    "2mR7PsYXaryxnrT4AX1rECGdy3WPUCFHr4Ys9pLvpump": {
+      "symbol": "TEST",
+      "created_at": "2026-12-08T03:11:30.498183376Z",
+      "first_seen": "2026-12-08T03:11:41.134335+00:00"
+    },
+    "2rNJwnpcBne42VXSddLZkSdcvhpjm9REWGn5dLp7pump": {
+      "symbol": "$CAT",
+      "created_at": "2026-12-08T03:11:27.324256794Z",
+      "first_seen": "2026-12-08T03:11:41.134335+00:00"
+    },
+    "Ejuo91ycd7vqLHaWJvgx1kbP2FtMXkUSrUt9orQXpump": {
+      "symbol": "goodnight",
+      "created_at": "2026-12-08T03:11:25.318199378Z",
+      "first_seen": "2026-12-08T03:11:41.134335+00:00"
+    },
+    "J8g6rCpVX8CczgxRUKWpTZJWS3WJXG8AtMBSruVFpump": {
+      "symbol": "Angel",
+      "created_at": "2026-12-08T03:11:24.431195175Z",
+      "first_seen": "2026-12-08T03:11:41.134335+00:00"
+    },
+    "4X1JQiAqsiv4vsy2hS4addtktidc5WLssTXuKEomWDVY": {
+      "symbol": "DIVVY",
+      "created_at": "2026-12-08T03:11:23.913727891Z",
+      "first_seen": "2026-12-08T03:11:41.134335+00:00"
+    },
+    "56Jyx6HGdKUgnunWkNreoEjhd2m1F9TGVfg3XcD4LDVY": {
+      "symbol": "",
+      "created_at": "2026-12-08T03:11:23.738027625Z",
+      "first_seen": "2026-12-08T03:11:41.134335+00:00"
+    },
+    "52jkk7gDpQu3S6SgZKtEUDEBhgbCsECWN2TmAjn4B98X": {
+      "symbol": "Shibmas",
+      "created_at": "2026-12-08T03:11:22.956437758Z",
+      "first_seen": "2026-12-08T03:11:41.134335+00:00"
+    },
+    "3jxbVuLVwypsRweV5DB9f1WVT9q7TDB4TkzbS5a7pump": {
+      "symbol": "fg",
+      "created_at": "2026-12-08T03:11:21.322691653Z",
+      "first_seen": "2026-12-08T03:11:41.134335+00:00"
+    },
+    "CNXk66T6wAr2k2LEHPqyE2R9Nw5NaS58kzFte7Zqzbwp": {
+      "symbol": "MEME",
+      "created_at": "2026-12-08T03:11:18.302047594Z",
+      "first_seen": "2026-12-08T03:11:41.134335+00:00"
+    },
+    "CknwhRz1NFpgXTZHgbv4LsaZbWBxy1s4CPMtcReSsUM": {
+      "symbol": "OWP",
+      "created_at": "2026-12-08T03:11:12.069045382Z",
+      "first_seen": "2026-12-08T03:11:41.134335+00:00"
     }
   },
   "alerted": [
@@ -2264,7 +2309,6 @@
     "e1zZUCSMtpy75Gsb7CBE3xia3xUREB1xViH4MBspump"
   ],
   "rejected": [
-    "4FTfuUAEM6oV2ur9ZRaVmK5ZAgKpQFnwQZ5LqzDzB8Xa",
     "G6PCVuJPbWjrDM9qukCNrT3vzWTxvXVZqidf5xTNx6GQ",
     "Ew3LgTZmA22jqcM9Ckfzdn7CYhA83pTv3XNXp3TThEYT",
     "9TZxzCvFgNePoetuEMaeucnGaPErWy9gxBfd8RCW7aXi",
@@ -4263,6 +4307,7 @@
     "h9ZFC5x2KQyGLQGHZCvveGYDWD5FirRYjwSFhjfpump",
     "3qMQmna61KpuMEqi46FrgMJsb6P5GCxPcGuYxx45VJJu",
     "FUM4PTCT2KYQoPhaKXQVqbK5wvFbbM8jKxgM3Fwpump",
-    "5QfUiUiEq9Dj71D9tqfhXn5Wx18TRvvp4Ue8zZGppaHm"
+    "5QfUiUiEq9Dj71D9tqfhXn5Wx18TRvvp4Ue8zZGppaHm",
+    "97SESVYBqLsA9xoS1dHaEYU3Ewn22PtCQbRGCzyhVwWV"
   ]
 }
