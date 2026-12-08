@@ -533,12 +533,12 @@
     "8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump": {
       "symbol": "Flokimas",
       "created_at": "2026-12-08T02:14:20.85039895Z",
-      "first_seen": "2026-12-08T02:14:29.683340+00:00"
-    },
-    "h9ZFC5x2KQyGLQGHZCvveGYDWD5FirRYjwSFhjfpump": {
-      "symbol": "AU79",
-      "created_at": "2026-12-08T02:14:17.66578409Z",
-      "first_seen": "2026-12-08T02:14:29.683340+00:00"
+      "first_seen": "2026-12-08T02:14:29.683340+00:00",
+      "confirm": {
+        "liquidity": 24489.09,
+        "market_cap": 150532,
+        "at": "2026-12-08T02:26:05.147856+00:00"
+      }
     },
     "8SZZeU8SDnXfW2n25Me8NMR41k87x5iHBtacgGsFpump": {
       "symbol": "Cichio",
@@ -774,6 +774,56 @@
       "symbol": "kittylick",
       "created_at": "2026-12-08T02:23:21.250528251Z",
       "first_seen": "2026-12-08T02:23:45.184270+00:00"
+    },
+    "2JnMJfA7Vjp98WsUhUdxoJbAETEmuCTjL8SYpFZ9pump": {
+      "symbol": "SHEEP",
+      "created_at": "2026-12-08T02:25:56.12954131Z",
+      "first_seen": "2026-12-08T02:26:05.147477+00:00"
+    },
+    "2H9k2SU8vKvdEbeD4wYYqCYhS1mjeQk3aCSfGngapump": {
+      "symbol": "HALH",
+      "created_at": "2026-12-08T02:25:55.772692447Z",
+      "first_seen": "2026-12-08T02:26:05.147477+00:00"
+    },
+    "8aTDG3sPTEhVquMqemFnWr2RdER6RCAhKkbqHXKKpump": {
+      "symbol": "HANS",
+      "created_at": "2026-12-08T02:25:53.560669211Z",
+      "first_seen": "2026-12-08T02:26:05.147477+00:00"
+    },
+    "H6vMp5eC6HF47PyzQ6PhCFeXMk27nRgASDfPTVg5pump": {
+      "symbol": "TAPSOL",
+      "created_at": "2026-12-08T02:25:53.557830644Z",
+      "first_seen": "2026-12-08T02:26:05.147477+00:00"
+    },
+    "JCF6DpfznZhjqErLXEc37ZHDdgq1NFAtUAGyGTA2HCyk": {
+      "symbol": ".mp4",
+      "created_at": "2026-12-08T02:25:53.240513354Z",
+      "first_seen": "2026-12-08T02:26:05.147477+00:00"
+    },
+    "6scDTF2HM6yEYPe5JHy1TUtR3iX6PLFrYnvALKMXpump": {
+      "symbol": "BUNS",
+      "created_at": "2026-12-08T02:25:52.684188913Z",
+      "first_seen": "2026-12-08T02:26:05.147477+00:00"
+    },
+    "22weh3nT6KkReuekPU3GdP5Qu5N7N5sL6sg2A2ULL67n": {
+      "symbol": "BTC-DN",
+      "created_at": "2026-12-08T02:25:52.491885266Z",
+      "first_seen": "2026-12-08T02:26:05.147477+00:00"
+    },
+    "EJBKfPK8ruVmAAEAiCMhvMUa7bCRbHL5wts5V1hVSTNK": {
+      "symbol": "juan",
+      "created_at": "2026-12-08T02:25:51.177181269Z",
+      "first_seen": "2026-12-08T02:26:05.147477+00:00"
+    },
+    "HNAtdtM4i1S3Yk9ZJZUgJN8EZkuJAiXVinHERY8BvwyM": {
+      "symbol": "ELON BTC",
+      "created_at": "2026-12-08T02:25:50.512382431Z",
+      "first_seen": "2026-12-08T02:26:05.147477+00:00"
+    },
+    "DymLgFsNdAVsm4jNgG7ZMTwcBoWnjGd5LRGyZLXQpump": {
+      "symbol": "GT$$$$$AA",
+      "created_at": "2026-12-08T02:25:50.490903245Z",
+      "first_seen": "2026-12-08T02:26:05.147477+00:00"
     }
   },
   "alerted": [
@@ -1446,7 +1496,6 @@
     "4Yhv34FoavcLc9xf37YBX1oGCkCm9et3KwruCMezpump"
   ],
   "rejected": [
-    "Ge8Y8xuWFgVZLdT7hqiHoVbyPbKUq86Yd8Mi9kfxExcm",
     "4xjucGcJcYMxscVDVLKCj4FPf663V8hpX7xGMKuK5Zeg",
     "147jyvMX95J51owW8JnQiAimH96gpNxmREgoWainsCTh",
     "G5zZb8KYBFGJm9QG5H2Hxa97wMRh1GRpgytmyaDpump",
@@ -3445,6 +3494,7 @@
     "7FBY8qWx8n1mKX7tGc1YZze5beqvDDm4jg6TPJMVs8bH",
     "4x9qMwc5c77Cc3PnRJqdUsog8vG1XijyBCWPuW8Ve1GT",
     "97TJjgwT1U2126Z7RCkCKoUFCZrDT9W1gq1TbQUgH666",
-    "EBeYUr8NkYxRrr1r8asjMkAMYYmYZsSgYtxKm5WdE5f5"
+    "EBeYUr8NkYxRrr1r8asjMkAMYYmYZsSgYtxKm5WdE5f5",
+    "h9ZFC5x2KQyGLQGHZCvveGYDWD5FirRYjwSFhjfpump"
   ]
 }
