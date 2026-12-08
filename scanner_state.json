@@ -1,50 +1,5 @@
 {
   "pending": {
-    "CSiwe9GMweiS8Ue69C7Ak3poGxs8fjfZfaL2XDurpump": {
-      "symbol": "Jew",
-      "created_at": "2026-12-08T21:37:35.074519256Z",
-      "first_seen": "2026-12-08T21:37:45.568854+00:00"
-    },
-    "GAWdhYqJTdQ1qDRrp1adit1Skzq8xitPuY9igxMzpump": {
-      "symbol": "$MILLER",
-      "created_at": "2026-12-08T21:37:33.563828833Z",
-      "first_seen": "2026-12-08T21:37:45.568854+00:00"
-    },
-    "GHuNgVRbB65PwtdqjFypTHC1kn1HTmaVeAnjeXYtsPgr": {
-      "symbol": "BTC-UP",
-      "created_at": "2026-12-08T21:37:30.858408941Z",
-      "first_seen": "2026-12-08T21:37:45.568854+00:00"
-    },
-    "Cqmc6u4E5V7J9gKPbFL2uUTxRwNYp7vthUC5MWUDbkYG": {
-      "symbol": "ETH-UP",
-      "created_at": "2026-12-08T21:37:29.108728177Z",
-      "first_seen": "2026-12-08T21:37:45.568854+00:00"
-    },
-    "AweoZ4pr9kNkm5vsMY1SbeSFJxAx63tozHE9xiqbpump": {
-      "symbol": "Comeandsee",
-      "created_at": "2026-12-08T21:37:26.748028834Z",
-      "first_seen": "2026-12-08T21:37:45.568854+00:00"
-    },
-    "7bvqhGZWAfYggmwBH3efLSMWcxwjsWCpJk8CpMEopump": {
-      "symbol": "lptp",
-      "created_at": "2026-12-08T21:37:21.965372175Z",
-      "first_seen": "2026-12-08T21:37:45.568854+00:00"
-    },
-    "Af4gbnefgsMViYrwCmaurHmJDG3CQCPP7PvcfXNvvBjK": {
-      "symbol": "",
-      "created_at": "2026-12-08T21:37:21.189907306Z",
-      "first_seen": "2026-12-08T21:37:45.568854+00:00"
-    },
-    "BReJhzfFb3h5ZxBfQ6MAFXEQ32CMPfY7DBDhtiSFpump": {
-      "symbol": "I",
-      "created_at": "2026-12-08T21:37:15.203974715Z",
-      "first_seen": "2026-12-08T21:37:45.568854+00:00"
-    },
-    "6LPr7QQ3GQWR9f16TpXQJsKVE59WbvrM3dxcdosvpump": {
-      "symbol": "SECP",
-      "created_at": "2026-12-08T21:37:12.601329302Z",
-      "first_seen": "2026-12-08T21:37:45.568854+00:00"
-    },
     "HTN83HF5J3a46c61ASJkckmZzJYsjUQYUTCSFhLfvHPa": {
       "symbol": "TARDS",
       "created_at": "2026-12-08T21:40:43.970646429Z",
@@ -1703,7 +1658,12 @@
     "R2biCmoA5gVjt6Et7X65rqT5P2U2aj7hhB3ffjJpump": {
       "symbol": "AMERICA",
       "created_at": "2026-12-08T23:00:21.31115788Z",
-      "first_seen": "2026-12-08T23:00:38.433318+00:00"
+      "first_seen": "2026-12-08T23:00:38.433318+00:00",
+      "confirm": {
+        "liquidity": 30598.71,
+        "market_cap": 120700,
+        "at": "2026-12-08T23:38:43.787055+00:00"
+      }
     },
     "DgZWrsYcNcgT45mUVLesebd44bGkEkkh6sGmH5RFHb29": {
       "symbol": "",
@@ -2424,6 +2384,56 @@
       "symbol": "HINVAN",
       "created_at": "2026-12-08T23:36:05.20936246Z",
       "first_seen": "2026-12-08T23:36:10.910426+00:00"
+    },
+    "GsMaJPdkuuUtuMaFMp6Tm7aZ9BzdCmMQQHRnDqn1pump": {
+      "symbol": "Congrats",
+      "created_at": "2026-12-08T23:38:37.441213724Z",
+      "first_seen": "2026-12-08T23:38:43.786699+00:00"
+    },
+    "CzKix8jJQRNPpYU5HgeYdGSkXU3iFMtBnFJqq4Vapump": {
+      "symbol": "ULTRA",
+      "created_at": "2026-12-08T23:38:37.099136774Z",
+      "first_seen": "2026-12-08T23:38:43.786699+00:00"
+    },
+    "8wVhRcLugKM9NHLvXiqQLCBpYBFrerfvezQ2THZmym91": {
+      "symbol": "microsoft",
+      "created_at": "2026-12-08T23:38:36.295518099Z",
+      "first_seen": "2026-12-08T23:38:43.786699+00:00"
+    },
+    "DeTyA7yrJnyg9kuqvDjU1hct6WHhUNGHrVsRfQRj58ER": {
+      "symbol": "",
+      "created_at": "2026-12-08T23:38:35.849128508Z",
+      "first_seen": "2026-12-08T23:38:43.786699+00:00"
+    },
+    "7GGEB1MQMcZkmNt4UbSw2K1CZiUrxUETEDepPK5Tpump": {
+      "symbol": "DORTO",
+      "created_at": "2026-12-08T23:38:35.79365773Z",
+      "first_seen": "2026-12-08T23:38:43.786699+00:00"
+    },
+    "3As7jdUFoRotuMhhf1yTqzYAgF83Y6uL1qAuhmuwpump": {
+      "symbol": "croli",
+      "created_at": "2026-12-08T23:38:34.326083183Z",
+      "first_seen": "2026-12-08T23:38:43.786699+00:00"
+    },
+    "E2C6WFusa3wkdpnogzwFsN7eZ2PgsaoERfBm9vwHpump": {
+      "symbol": "DAFEN",
+      "created_at": "2026-12-08T23:38:34.281805461Z",
+      "first_seen": "2026-12-08T23:38:43.786699+00:00"
+    },
+    "9VZr4x21DY2eG2SSFp3JQfqRG3WmQRfj4e8wg7h1pump": {
+      "symbol": "XMASOUT",
+      "created_at": "2026-12-08T23:38:33.698586414Z",
+      "first_seen": "2026-12-08T23:38:43.786699+00:00"
+    },
+    "3GsNYqKPuLXA7d5iyRAUUrcNpfB2Bbg6pAvDiENxpump": {
+      "symbol": "GAPE",
+      "created_at": "2026-12-08T23:38:32.625195722Z",
+      "first_seen": "2026-12-08T23:38:43.786699+00:00"
+    },
+    "96Ho1eXnHDYamTdotWMcV9p9uL3dgYJgh7Gr4jVtpump": {
+      "symbol": "KAZE",
+      "created_at": "2026-12-08T23:38:32.583519797Z",
+      "first_seen": "2026-12-08T23:38:43.786699+00:00"
     }
   },
   "alerted": [
