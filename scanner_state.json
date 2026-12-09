@@ -705,16 +705,6 @@
       "created_at": "2026-12-09T21:29:01.22577851Z",
       "first_seen": "2026-12-09T21:29:15.259587+00:00"
     },
-    "HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump": {
-      "symbol": "CLAWDE",
-      "created_at": "2026-12-09T21:28:58.965704668Z",
-      "first_seen": "2026-12-09T21:29:15.259587+00:00",
-      "confirm": {
-        "liquidity": 37718.47,
-        "market_cap": 323364,
-        "at": "2026-12-09T21:40:09.438954+00:00"
-      }
-    },
     "yTXyjGQYmZqZbHgpPLTdQbxTKgA7vHfiqWKf6X7LbWw": {
       "symbol": "",
       "created_at": "2026-12-09T21:28:56.081744036Z",
@@ -989,6 +979,56 @@
       "symbol": "CHARLOT",
       "created_at": "2026-12-09T21:39:44.58181722Z",
       "first_seen": "2026-12-09T21:40:09.438664+00:00"
+    },
+    "GfeeXLf2eoaqdQqZKWwBRy9qijm69osQst1uVKTXyJpV": {
+      "symbol": "ETH-DN",
+      "created_at": "2026-12-09T21:42:12.462221729Z",
+      "first_seen": "2026-12-09T21:42:24.055280+00:00"
+    },
+    "8yhw2wq1SoN7htqDSvYYAjvFJkqLPk19XkDhv57Cpump": {
+      "symbol": "FLEEB",
+      "created_at": "2026-12-09T21:42:10.219408607Z",
+      "first_seen": "2026-12-09T21:42:24.055280+00:00"
+    },
+    "51sSaXGdCvtaimQWjAmxxkmYcgAE9LGtkt3g711ArbXf": {
+      "symbol": "PAPER",
+      "created_at": "2026-12-09T21:42:10.195486665Z",
+      "first_seen": "2026-12-09T21:42:24.055280+00:00"
+    },
+    "J28DgT7c6JCQjVJgs6xiB82ZLGKzEQKdX45Q9GvSpump": {
+      "symbol": "$1",
+      "created_at": "2026-12-09T21:42:07.887990744Z",
+      "first_seen": "2026-12-09T21:42:24.055280+00:00"
+    },
+    "DqHU4MLCA87qc25QwgaPVPokCJvMUJMcRewArdXepump": {
+      "symbol": "FYRE",
+      "created_at": "2026-12-09T21:42:06.207017324Z",
+      "first_seen": "2026-12-09T21:42:24.055280+00:00"
+    },
+    "G8RmBeAvPtPfkepUVvXkr6bfZJ52EPfepWJEQuAj4YL": {
+      "symbol": "UAGY",
+      "created_at": "2026-12-09T21:42:05.863145696Z",
+      "first_seen": "2026-12-09T21:42:24.055280+00:00"
+    },
+    "AwKqHwhWneHhbaGq8bdUopZS6X3fEDbRWj8k7QVApump": {
+      "symbol": "Gumby",
+      "created_at": "2026-12-09T21:42:05.743205826Z",
+      "first_seen": "2026-12-09T21:42:24.055280+00:00"
+    },
+    "GyWWdoJs9vVNKjc2HEtUz5C3cU4bN2LqXL9LxmQkpump": {
+      "symbol": "KRESS",
+      "created_at": "2026-12-09T21:42:05.721461383Z",
+      "first_seen": "2026-12-09T21:42:24.055280+00:00"
+    },
+    "FxbGgpQhnR68BdMrrt9wHKyshGwzC1dGeypUKnyCfXsD": {
+      "symbol": "1",
+      "created_at": "2026-12-09T21:42:02.953860792Z",
+      "first_seen": "2026-12-09T21:42:24.055280+00:00"
+    },
+    "8brr8nmEBkV5Y3CpfuWCvFvJfP4QJ2ZcrJ7FWuNupump": {
+      "symbol": "SKIIT",
+      "created_at": "2026-12-09T21:41:59.756557923Z",
+      "first_seen": "2026-12-09T21:42:24.055280+00:00"
     }
   },
   "alerted": [
@@ -1669,7 +1709,6 @@
     "QWUTMPUxNaxs9Cq4Ut6YCTXjdbwEsVVz6wuFVqR19QW"
   ],
   "rejected": [
-    "BbGkC4dNJio9BEYsnrCb9nYsEnppii6GfeUvJquouXLF",
     "ES2nNnamyFE6Lk1a2pvr1TP5dvXf5BMiDzozeE6XEzci",
     "3JgvVomCa519Gz3kGh6P8BQNjrvRNzWrXT3NVny2nWEM",
     "83pSCcuHGccttLoUmB7wSEEuWgkMLqvzdwCzXCcHk9yh",
@@ -3668,6 +3707,7 @@
     "Ct7bwvi274u1TnSAxPKjvwx8bzy5UjTQLWuBJAQxqQkB",
     "4r8EZvofDjawtV3VvDohL8CMqKs4Z1HW9hCpBRWGoeSA",
     "5TuuEvSLHhidUnjqFysVWsAhBMqaHxr2ywf4SdnxithU",
-    "9gDxwMqaKEJWAjz6RXHJe7QA1C1AQyVRTXhpgewAsiA7"
+    "9gDxwMqaKEJWAjz6RXHJe7QA1C1AQyVRTXhpgewAsiA7",
+    "HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump"
   ]
 }
