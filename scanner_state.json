@@ -300,16 +300,6 @@
       "created_at": "2026-12-09T20:55:28.177566802Z",
       "first_seen": "2026-12-09T20:55:31.892715+00:00"
     },
-    "QWUTMPUxNaxs9Cq4Ut6YCTXjdbwEsVVz6wuFVqR19QW": {
-      "symbol": "QWALLET",
-      "created_at": "2026-12-09T20:55:27.938048061Z",
-      "first_seen": "2026-12-09T20:55:31.892715+00:00",
-      "confirm": {
-        "liquidity": 9986.58,
-        "market_cap": 27924,
-        "at": "2026-12-09T21:37:57.608823+00:00"
-      }
-    },
     "B15XQ2dY3zeexjE7rstzMutqUjtW7KL8DhAEsYZGpump": {
       "symbol": "mayhem",
       "created_at": "2026-12-09T20:55:26.032628633Z",
@@ -718,7 +708,12 @@
     "HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump": {
       "symbol": "CLAWDE",
       "created_at": "2026-12-09T21:28:58.965704668Z",
-      "first_seen": "2026-12-09T21:29:15.259587+00:00"
+      "first_seen": "2026-12-09T21:29:15.259587+00:00",
+      "confirm": {
+        "liquidity": 37718.47,
+        "market_cap": 323364,
+        "at": "2026-12-09T21:40:09.438954+00:00"
+      }
     },
     "yTXyjGQYmZqZbHgpPLTdQbxTKgA7vHfiqWKf6X7LbWw": {
       "symbol": "",
@@ -944,6 +939,56 @@
       "symbol": "BUY",
       "created_at": "2026-12-09T21:37:33.914975283Z",
       "first_seen": "2026-12-09T21:37:57.608531+00:00"
+    },
+    "H2N1SWLQnYBJ73HxpF34Fb1MrcenYJHaajBXnwXdpump": {
+      "symbol": "MARALAGO",
+      "created_at": "2026-12-09T21:40:02.503831882Z",
+      "first_seen": "2026-12-09T21:40:09.438664+00:00"
+    },
+    "2Zyrhy4a6dwRC7dBFYwSCURsHyRQBzbRTh7Vch6QoYiV": {
+      "symbol": "",
+      "created_at": "2026-12-09T21:39:58.821880531Z",
+      "first_seen": "2026-12-09T21:40:09.438664+00:00"
+    },
+    "638e7VxQN4dW67Byg9sB9FeJZe9PSV1YZhDjfpHLpump": {
+      "symbol": "AUR",
+      "created_at": "2026-12-09T21:39:58.820308067Z",
+      "first_seen": "2026-12-09T21:40:09.438664+00:00"
+    },
+    "5x67SFGoSQPiP4VFJRndxUPRZ6m8VrHjmcVP9Fz3XFGe": {
+      "symbol": "MONKEY",
+      "created_at": "2026-12-09T21:39:54.93643564Z",
+      "first_seen": "2026-12-09T21:40:09.438664+00:00"
+    },
+    "8xWur6dxmJAgzc3KSPanSa136gbTMAmBaC6WTFL7pump": {
+      "symbol": "OTTER",
+      "created_at": "2026-12-09T21:39:54.781609914Z",
+      "first_seen": "2026-12-09T21:40:09.438664+00:00"
+    },
+    "CMHDQfS7TcLL6dLpqMsqnrkxpeJEgJj7yUZevpggpump": {
+      "symbol": "XMAS",
+      "created_at": "2026-12-09T21:39:50.926885053Z",
+      "first_seen": "2026-12-09T21:40:09.438664+00:00"
+    },
+    "GMz7CpE8X1CrHDpvswWu8FUqQeJfpwmNakUpzA6pump": {
+      "symbol": "HOLD",
+      "created_at": "2026-12-09T21:39:50.108320188Z",
+      "first_seen": "2026-12-09T21:40:09.438664+00:00"
+    },
+    "9e5coCbgWUrFiJ5Rt7vAD15E1KXRqZBuScwkJ87ypump": {
+      "symbol": "RICK",
+      "created_at": "2026-12-09T21:39:49.375402902Z",
+      "first_seen": "2026-12-09T21:40:09.438664+00:00"
+    },
+    "91vKyEiqwkdHjgJqS4cSi3ubDinx8rd58aXwwxv6Y2aU": {
+      "symbol": "HOLD",
+      "created_at": "2026-12-09T21:39:45.787438844Z",
+      "first_seen": "2026-12-09T21:40:09.438664+00:00"
+    },
+    "EZRh3QyN6oudTPQSNhbzvYb38mmMkZGpXRJSYHU6pump": {
+      "symbol": "CHARLOT",
+      "created_at": "2026-12-09T21:39:44.58181722Z",
+      "first_seen": "2026-12-09T21:40:09.438664+00:00"
     }
   },
   "alerted": [
@@ -1620,7 +1665,8 @@
     "9QPyP5MSzvJA88dy7FXwiEC73pK9BJHgP4KPA41pump",
     "13Tq1YfptAfkM4hT9i9Nq3e2JV9JQ6185W7DiPEHpump",
     "R2biCmoA5gVjt6Et7X65rqT5P2U2aj7hhB3ffjJpump",
-    "2pu6cxsbryrQtYZ2wJAm5hitNe5yhCJ8aQyU5H3wpump"
+    "2pu6cxsbryrQtYZ2wJAm5hitNe5yhCJ8aQyU5H3wpump",
+    "QWUTMPUxNaxs9Cq4Ut6YCTXjdbwEsVVz6wuFVqR19QW"
   ],
   "rejected": [
     "BbGkC4dNJio9BEYsnrCb9nYsEnppii6GfeUvJquouXLF",
