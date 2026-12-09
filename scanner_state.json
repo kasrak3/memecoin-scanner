@@ -303,7 +303,12 @@
     "QWUTMPUxNaxs9Cq4Ut6YCTXjdbwEsVVz6wuFVqR19QW": {
       "symbol": "QWALLET",
       "created_at": "2026-12-09T20:55:27.938048061Z",
-      "first_seen": "2026-12-09T20:55:31.892715+00:00"
+      "first_seen": "2026-12-09T20:55:31.892715+00:00",
+      "confirm": {
+        "liquidity": 9986.58,
+        "market_cap": 27924,
+        "at": "2026-12-09T21:37:57.608823+00:00"
+      }
     },
     "B15XQ2dY3zeexjE7rstzMutqUjtW7KL8DhAEsYZGpump": {
       "symbol": "mayhem",
@@ -889,6 +894,56 @@
       "symbol": "GMAXX",
       "created_at": "2026-12-09T21:35:36.860465889Z",
       "first_seen": "2026-12-09T21:35:46.006581+00:00"
+    },
+    "6xVE9A5om1ZfYRquvabpyiTb55T5HiorgX5ixXpBXjDq": {
+      "symbol": "RCL",
+      "created_at": "2026-12-09T21:37:48.947679114Z",
+      "first_seen": "2026-12-09T21:37:57.608531+00:00"
+    },
+    "EUfvq1KRJqGyC9b5CLEka8aE3iCLQbpw8uPBjzVWKqfH": {
+      "symbol": "ACT:H",
+      "created_at": "2026-12-09T21:37:47.947833259Z",
+      "first_seen": "2026-12-09T21:37:57.608531+00:00"
+    },
+    "C5KdwojvDpUkxbixbPfGtpXaqxTmuACJJ55jXxTxpump": {
+      "symbol": "TIMING",
+      "created_at": "2026-12-09T21:37:47.43820018Z",
+      "first_seen": "2026-12-09T21:37:57.608531+00:00"
+    },
+    "7rM8y4TAhpayXrLNwC6nNzMaBMboyhrFu3DqYX7u23cT": {
+      "symbol": "HOLD",
+      "created_at": "2026-12-09T21:37:47.291467957Z",
+      "first_seen": "2026-12-09T21:37:57.608531+00:00"
+    },
+    "6cKkJ9qWx3S7WufkW3F93PRCt2DmT48ZEVNVtX9kpump": {
+      "symbol": "ACTHold",
+      "created_at": "2026-12-09T21:37:46.81400386Z",
+      "first_seen": "2026-12-09T21:37:57.608531+00:00"
+    },
+    "4dyLckev1VEpVzW1E24PiZutTw3UpCH1kozZtd8bpump": {
+      "symbol": "CUMENERGY",
+      "created_at": "2026-12-09T21:37:43.1464001Z",
+      "first_seen": "2026-12-09T21:37:57.608531+00:00"
+    },
+    "FqNCKVdg2aYyfKTZp1ZLT9YPTjw6m42dvjCTegvLpump": {
+      "symbol": "CHARLOT",
+      "created_at": "2026-12-09T21:37:42.727598178Z",
+      "first_seen": "2026-12-09T21:37:57.608531+00:00"
+    },
+    "EborSxJFWmGpGSxUsuecUyD1xdJ72ksbrUe9T64JvtzG": {
+      "symbol": "HOLD",
+      "created_at": "2026-12-09T21:37:40.054256095Z",
+      "first_seen": "2026-12-09T21:37:57.608531+00:00"
+    },
+    "3xz9bFrG8ucnHqzmyhb22uhNtK56xQFVZKGG9MJZpump": {
+      "symbol": "DOOB",
+      "created_at": "2026-12-09T21:37:36.914989355Z",
+      "first_seen": "2026-12-09T21:37:57.608531+00:00"
+    },
+    "8cbyE5CAKnhNZJrvNd8wXzwsLg3GQkRD4ZdmrNBeyUrD": {
+      "symbol": "BUY",
+      "created_at": "2026-12-09T21:37:33.914975283Z",
+      "first_seen": "2026-12-09T21:37:57.608531+00:00"
     }
   },
   "alerted": [
