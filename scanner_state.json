@@ -560,16 +560,6 @@
       "created_at": "2026-12-10T14:40:44.908784926Z",
       "first_seen": "2026-12-10T14:40:51.166426+00:00"
     },
-    "MVRKdwkfjCxTvhfo6fXMgpQdn7U1AdbVy84G1Fvpump": {
-      "symbol": "FURCHIN",
-      "created_at": "2026-12-10T14:40:43.923281542Z",
-      "first_seen": "2026-12-10T14:40:51.166426+00:00",
-      "confirm": {
-        "liquidity": 9872.65,
-        "market_cap": 28165,
-        "at": "2026-12-10T14:51:36.955870+00:00"
-      }
-    },
     "9dkcKUJZWK7gwaQ8avffrorMWKLSBsHNnTSnSRrnpump": {
       "symbol": "QI",
       "created_at": "2026-12-10T14:40:43.156723271Z",
@@ -598,16 +588,6 @@
     "CLRR25cNbvWwW9ZpdbS3UKEMMNCimJuqMFd9hoY3pump": {
       "symbol": "ETCH",
       "created_at": "2026-12-10T14:42:49.006810792Z",
-      "first_seen": "2026-12-10T14:42:57.672518+00:00"
-    },
-    "9ZXBcoaw7fg8HqHUjXrRD9myUEKpTPSHh6uhZQBz2VRf": {
-      "symbol": "SKYAI",
-      "created_at": "2026-12-10T14:42:48.895555517Z",
-      "first_seen": "2026-12-10T14:42:57.672518+00:00"
-    },
-    "GdJwTybL6TKMm6vxwEHVipAzbsaQDeTkLER4qmHJpump": {
-      "symbol": "QI",
-      "created_at": "2026-12-10T14:42:48.033631963Z",
       "first_seen": "2026-12-10T14:42:57.672518+00:00"
     },
     "CPsCQx2eCfvsV68rCej3Q81riSbLB8Cuqn9CB59vpump": {
@@ -839,6 +819,56 @@
       "symbol": "PUMPXMAS",
       "created_at": "2026-12-10T14:51:15.806805224Z",
       "first_seen": "2026-12-10T14:51:36.955650+00:00"
+    },
+    "8paejcvKMHd5y22YLzVBaJ7d9cEjkfDwmcN9bSkGpump": {
+      "symbol": "zeitgeist",
+      "created_at": "2026-12-10T14:53:42.694953041Z",
+      "first_seen": "2026-12-10T14:53:48.886373+00:00"
+    },
+    "2FU63Nh5J2vasMvU1TqDkTzTXipnJr1HbGnfnbAHpump": {
+      "symbol": "rq",
+      "created_at": "2026-12-10T14:53:42.286545584Z",
+      "first_seen": "2026-12-10T14:53:48.886373+00:00"
+    },
+    "BYnTCHBcoATQcaSVczamv3nDgCCBj15GxbbbGpqmfScu": {
+      "symbol": "",
+      "created_at": "2026-12-10T14:53:38.96025961Z",
+      "first_seen": "2026-12-10T14:53:48.886373+00:00"
+    },
+    "AarvU5jSvGdcZzZBJWZo2m68q49KoKxmbCWjmV2qpump": {
+      "symbol": "TWO",
+      "created_at": "2026-12-10T14:53:35.817896132Z",
+      "first_seen": "2026-12-10T14:53:48.886373+00:00"
+    },
+    "BntTLeEbsKwU54PyH39jHZiu3x8QD7uxCoio7hAfpump": {
+      "symbol": "beer",
+      "created_at": "2026-12-10T14:53:35.411764949Z",
+      "first_seen": "2026-12-10T14:53:48.886373+00:00"
+    },
+    "qEnE5jtcSmLvBrDmm2VtaP5m5v9AncNGh7rcfTbg4zS": {
+      "symbol": "",
+      "created_at": "2026-12-10T14:53:35.185112027Z",
+      "first_seen": "2026-12-10T14:53:48.886373+00:00"
+    },
+    "34KYy6Y4Q5ZTuaW7dzywhjwBAf5sDenn36sKcrAWUa6s": {
+      "symbol": "BTC-UP",
+      "created_at": "2026-12-10T14:53:33.80604997Z",
+      "first_seen": "2026-12-10T14:53:48.886373+00:00"
+    },
+    "48vZvKiSHJnZFNvCQ4oTceKgxNMYRjkpWYJut6eEf9pg": {
+      "symbol": "FET",
+      "created_at": "2026-12-10T14:53:33.673011896Z",
+      "first_seen": "2026-12-10T14:53:48.886373+00:00"
+    },
+    "82sLM3HqDErm2YRUp74nB4sauN7eSgR8yqS4U21Fpump": {
+      "symbol": "lptp",
+      "created_at": "2026-12-10T14:53:31.021469659Z",
+      "first_seen": "2026-12-10T14:53:48.886373+00:00"
+    },
+    "Gxk6pTHtZ8Jr9tHeohWZUdFcdjMddJ31thRc4sHhwodR": {
+      "symbol": "RPAY",
+      "created_at": "2026-12-10T14:53:31.009784083Z",
+      "first_seen": "2026-12-10T14:53:48.886373+00:00"
     }
   },
   "alerted": [
@@ -1517,11 +1547,10 @@
     "R2biCmoA5gVjt6Et7X65rqT5P2U2aj7hhB3ffjJpump",
     "2pu6cxsbryrQtYZ2wJAm5hitNe5yhCJ8aQyU5H3wpump",
     "QWUTMPUxNaxs9Cq4Ut6YCTXjdbwEsVVz6wuFVqR19QW",
-    "Dogo3G6ekTSUVPv9Hqg9cqyz7HrBqNz9Enrm1LUDyGSG"
+    "Dogo3G6ekTSUVPv9Hqg9cqyz7HrBqNz9Enrm1LUDyGSG",
+    "MVRKdwkfjCxTvhfo6fXMgpQdn7U1AdbVy84G1Fvpump"
   ],
   "rejected": [
-    "EPtKTgDxv8ANcdFz2Q2pfQW1c6PD3poUya19cSTFG18Y",
-    "9aSi2YRnWecPuZo1Z7eAdh6mfVEmMLwnyiQizTpvQzZ8",
     "2qMATy4NCZEdKJHPoxEPp4yP9VRf18xpZL3VDqEzRjzP",
     "CaLCDJUVrxEqjvFYCJ1vat7xPfjjopeQR6vSb4U8X78r",
     "8uqzQqUkSbHTkWCq2At3yS43wpCaLwyGDNj6d7zpump",
@@ -3519,6 +3548,8 @@
     "iGXdkfFzKK8VDvvBXgdds1zUpmsPhZpeBLdHGuCpump",
     "B5NYhtoKXYVkQtNtcN7PrcoCMLwR58fRBbrfKYnvS48P",
     "GPwATD4tViCfcRtR8UgTTj4CBfFDo42quPg1trVgac6x",
-    "GwE3u1fWfV9StXRAnmk6P41h2jWG7PvBo6Hze7zgcvv1"
+    "GwE3u1fWfV9StXRAnmk6P41h2jWG7PvBo6Hze7zgcvv1",
+    "9ZXBcoaw7fg8HqHUjXrRD9myUEKpTPSHh6uhZQBz2VRf",
+    "GdJwTybL6TKMm6vxwEHVipAzbsaQDeTkLER4qmHJpump"
   ]
 }
