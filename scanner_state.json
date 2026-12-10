@@ -1,55 +1,5 @@
 {
   "pending": {
-    "DPaQLk8CjboQe8wTQdAP1g2Y39mrUHMkZTq36BAFpump": {
-      "symbol": "DOOB",
-      "created_at": "2026-12-09T22:02:39.990036701Z",
-      "first_seen": "2026-12-09T22:02:50.799526+00:00"
-    },
-    "Nc7Wyxi4MvMNDq1KEYeFVT6FiQJhiyqEHRxb93ppump": {
-      "symbol": "OTTER",
-      "created_at": "2026-12-09T22:02:38.955593765Z",
-      "first_seen": "2026-12-09T22:02:50.799526+00:00"
-    },
-    "C9cEwM3YAhC19HCAFYGp8gL2TFf2MDkY5Bqb9YnTpump": {
-      "symbol": "$CCOW",
-      "created_at": "2026-12-09T22:02:37.88107048Z",
-      "first_seen": "2026-12-09T22:02:50.799526+00:00"
-    },
-    "2X5CN5w42HLNqVbX2ETEFN253pbYG9BgG4atEPys8oEX": {
-      "symbol": "Kernel",
-      "created_at": "2026-12-09T22:02:37.244404464Z",
-      "first_seen": "2026-12-09T22:02:50.799526+00:00"
-    },
-    "8XSRiooscm7nuZZmoJUKEvPmHBCSv9tXn5MpbtFpump": {
-      "symbol": "$LICKDOG",
-      "created_at": "2026-12-09T22:02:36.57375689Z",
-      "first_seen": "2026-12-09T22:02:50.799526+00:00"
-    },
-    "3AKmp5AVyLCb9C4G7T8gXPkmT3Y59wuw9pwaY2mypump": {
-      "symbol": "LMAO",
-      "created_at": "2026-12-09T22:02:36.380072919Z",
-      "first_seen": "2026-12-09T22:02:50.799526+00:00"
-    },
-    "9EZRobHq4z4bGZ7SeRzoiXrXdaeaWp3HfW51ztKqpump": {
-      "symbol": "$SLJK",
-      "created_at": "2026-12-09T22:02:34.268105672Z",
-      "first_seen": "2026-12-09T22:02:50.799526+00:00"
-    },
-    "FPg8cnBpy7vbiLAHZf5ejzCDygfK8VT7PK3D9rRADpnd": {
-      "symbol": "INU",
-      "created_at": "2026-12-09T22:02:33.778377326Z",
-      "first_seen": "2026-12-09T22:02:50.799526+00:00"
-    },
-    "GoHMnQKv8d8CMan2P7XzmVVKUZEaS8BmSgXsfW6qTZNU": {
-      "symbol": "INU",
-      "created_at": "2026-12-09T22:02:31.931699007Z",
-      "first_seen": "2026-12-09T22:02:50.799526+00:00"
-    },
-    "3WEDPXg9rYVek9kbuBXEojN7zbT2Q4i8zmfWJ3uqpump": {
-      "symbol": "mike",
-      "created_at": "2026-12-09T22:02:30.504691644Z",
-      "first_seen": "2026-12-09T22:02:50.799526+00:00"
-    },
     "B7A9u8x2EYbWpzXe941RpkSCdmgjo5Kv5DSa3RtYpump": {
       "symbol": "ELIZABETH",
       "created_at": "2026-12-09T22:04:59.476410663Z",
@@ -1683,7 +1633,12 @@
     "Dogo3G6ekTSUVPv9Hqg9cqyz7HrBqNz9Enrm1LUDyGSG": {
       "symbol": "DOG",
       "created_at": "2026-12-09T23:26:17.544479164Z",
-      "first_seen": "2026-12-09T23:26:26.551631+00:00"
+      "first_seen": "2026-12-09T23:26:26.551631+00:00",
+      "confirm": {
+        "liquidity": 8613.67,
+        "market_cap": 20951,
+        "at": "2026-12-10T00:03:52.490173+00:00"
+      }
     },
     "4Uc63b9Xb4P66M9x74wW4tzGR67xjdE6xpgwDWJXpump": {
       "symbol": "Druglon",
@@ -2429,6 +2384,56 @@
       "symbol": "WAGMI",
       "created_at": "2026-12-10T00:01:08.785127735Z",
       "first_seen": "2026-12-10T00:01:23.504170+00:00"
+    },
+    "8JkY8VVTKzgU9vNVgWxhve8jiC9t9BYMHk6oe7FCpump": {
+      "symbol": "baby",
+      "created_at": "2026-12-10T00:03:43.980128035Z",
+      "first_seen": "2026-12-10T00:03:52.489915+00:00"
+    },
+    "5mXHJ96au5rXuksQHf8xDxzEax1Xgzn5DWkLRNj8pump": {
+      "symbol": "MAYSAL",
+      "created_at": "2026-12-10T00:03:40.547827898Z",
+      "first_seen": "2026-12-10T00:03:52.489915+00:00"
+    },
+    "GEgubrifBfu2D4NXWLPpHoUwU1vxf1uTwjMsjpwzzmDv": {
+      "symbol": "test",
+      "created_at": "2026-12-10T00:03:40.367254985Z",
+      "first_seen": "2026-12-10T00:03:52.489915+00:00"
+    },
+    "CXLBwLQBzQ498WG8ke7ATXsSiAm3RiGTcw2wgwAEpump": {
+      "symbol": "mayhem",
+      "created_at": "2026-12-10T00:03:40.161417043Z",
+      "first_seen": "2026-12-10T00:03:52.489915+00:00"
+    },
+    "5D2o5oEiA5XKLRvM2t6YKsNFMr63Wk8bkgPMHvzfBAGS": {
+      "symbol": "",
+      "created_at": "2026-12-10T00:03:38.812155949Z",
+      "first_seen": "2026-12-10T00:03:52.489915+00:00"
+    },
+    "2iDmE8skH7EDR4MuhHL8vN4oiArDzdGdYJXwt1hApump": {
+      "symbol": "jigsaw",
+      "created_at": "2026-12-10T00:03:38.807984694Z",
+      "first_seen": "2026-12-10T00:03:52.489915+00:00"
+    },
+    "HcND55WiAuQpXct8GMPmaPUVvxKa8MA1PB9hDfSZQczv": {
+      "symbol": "Setoshi",
+      "created_at": "2026-12-10T00:03:38.727909293Z",
+      "first_seen": "2026-12-10T00:03:52.489915+00:00"
+    },
+    "9hNhmofUxoRoTn25Tjuuk78CHCUUcuHk5Ho65Z6pump": {
+      "symbol": "SATINU",
+      "created_at": "2026-12-10T00:03:38.343184449Z",
+      "first_seen": "2026-12-10T00:03:52.489915+00:00"
+    },
+    "DHt3ogLiqU12sGZWNNJ1FAQoviHhmxgNodJBVSLTpump": {
+      "symbol": "$CAT",
+      "created_at": "2026-12-10T00:03:36.635395799Z",
+      "first_seen": "2026-12-10T00:03:52.489915+00:00"
+    },
+    "Bn1aB3u1ZHmHRquLx94bx5rsJryHgSWcwnQ5jfptpump": {
+      "symbol": "SIDEYE",
+      "created_at": "2026-12-10T00:03:34.701785273Z",
+      "first_seen": "2026-12-10T00:03:52.489915+00:00"
     }
   },
   "alerted": [
