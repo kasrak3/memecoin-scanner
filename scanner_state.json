@@ -563,7 +563,12 @@
     "MVRKdwkfjCxTvhfo6fXMgpQdn7U1AdbVy84G1Fvpump": {
       "symbol": "FURCHIN",
       "created_at": "2026-12-10T14:40:43.923281542Z",
-      "first_seen": "2026-12-10T14:40:51.166426+00:00"
+      "first_seen": "2026-12-10T14:40:51.166426+00:00",
+      "confirm": {
+        "liquidity": 9872.65,
+        "market_cap": 28165,
+        "at": "2026-12-10T14:51:36.955870+00:00"
+      }
     },
     "9dkcKUJZWK7gwaQ8avffrorMWKLSBsHNnTSnSRrnpump": {
       "symbol": "QI",
@@ -784,6 +789,56 @@
       "symbol": "Btc",
       "created_at": "2026-12-10T14:48:55.473159486Z",
       "first_seen": "2026-12-10T14:49:26.759776+00:00"
+    },
+    "Fx9vnEmXWEz7Fb8286KPLBp4PkWSHCZTvwx5jqYLE4VG": {
+      "symbol": "NOLOGS",
+      "created_at": "2026-12-10T14:51:30.603130774Z",
+      "first_seen": "2026-12-10T14:51:36.955650+00:00"
+    },
+    "FqSA1qzZQJnKRgSH2zejS1iHsAGYxbirmp2S5UJ3pump": {
+      "symbol": "HALH",
+      "created_at": "2026-12-10T14:51:30.004689818Z",
+      "first_seen": "2026-12-10T14:51:36.955650+00:00"
+    },
+    "5voKiXegSYZfFCvqLNrJht8zRNjDEev6Lqayzuhipump": {
+      "symbol": "Qrog",
+      "created_at": "2026-12-10T14:51:28.247023872Z",
+      "first_seen": "2026-12-10T14:51:36.955650+00:00"
+    },
+    "HcbVARfpYfUeCPhdWTWLk9RUqNvvc33R15PChcqfBLNK": {
+      "symbol": "MINT",
+      "created_at": "2026-12-10T14:51:28.067487262Z",
+      "first_seen": "2026-12-10T14:51:36.955650+00:00"
+    },
+    "hFJR9TSkFwZQ1mvsmpUuDss4L69PoTbdKc9LuUUHjrF": {
+      "symbol": "HAT",
+      "created_at": "2026-12-10T14:51:23.544948031Z",
+      "first_seen": "2026-12-10T14:51:36.955650+00:00"
+    },
+    "3jK4HNxQ5NTftQtZNfJfb4xW52JLvdYmwgjQCsSorca6": {
+      "symbol": "",
+      "created_at": "2026-12-10T14:51:22.457877284Z",
+      "first_seen": "2026-12-10T14:51:36.955650+00:00"
+    },
+    "P5pL7xkLEC1fpW88SCKVALQ3Lvm4g78YDCbp2bQzegT": {
+      "symbol": "",
+      "created_at": "2026-12-10T14:51:18.945795901Z",
+      "first_seen": "2026-12-10T14:51:36.955650+00:00"
+    },
+    "7TQAJQAbC9jLejwUtkwfpxuwheGM1aYcCHPqXngZpump": {
+      "symbol": "RICK",
+      "created_at": "2026-12-10T14:51:16.705237642Z",
+      "first_seen": "2026-12-10T14:51:36.955650+00:00"
+    },
+    "5Hyu454rh63rEyLxWj92ZL7zhKvyXzEc3QDKBDthpump": {
+      "symbol": "STARKs",
+      "created_at": "2026-12-10T14:51:15.857320249Z",
+      "first_seen": "2026-12-10T14:51:36.955650+00:00"
+    },
+    "DXyHMg6K4frMePfQPGxYJNszGiW4D6JARHoaHpsfpump": {
+      "symbol": "PUMPXMAS",
+      "created_at": "2026-12-10T14:51:15.806805224Z",
+      "first_seen": "2026-12-10T14:51:36.955650+00:00"
     }
   },
   "alerted": [
