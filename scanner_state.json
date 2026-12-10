@@ -655,11 +655,6 @@
       "created_at": "2026-12-10T14:44:50.708357798Z",
       "first_seen": "2026-12-10T14:45:05.814566+00:00"
     },
-    "7qR2LRaetWEmwdcyvQU8KGHr66vmBhMVmtrmYXhNLJiN": {
-      "symbol": "LIT",
-      "created_at": "2026-12-10T14:44:50.136701191Z",
-      "first_seen": "2026-12-10T14:45:05.814566+00:00"
-    },
     "2MAM4tzaHY74EUm3zpzoytax7KjbJ9KPNMGkkwf5pump": {
       "symbol": "ECAT",
       "created_at": "2026-12-10T14:44:49.669066209Z",
@@ -869,6 +864,56 @@
       "symbol": "RPAY",
       "created_at": "2026-12-10T14:53:31.009784083Z",
       "first_seen": "2026-12-10T14:53:48.886373+00:00"
+    },
+    "FAsFr9rcnNceiAYXuNtSZNFGj2qyD1VvR5nh1dfppump": {
+      "symbol": "SATOSHI",
+      "created_at": "2026-12-10T14:56:03.159869487Z",
+      "first_seen": "2026-12-10T14:56:05.100460+00:00"
+    },
+    "4o3ECf7JQCeDtuCqtsqiQNzLbYe2N81dYWpTH8qrpump": {
+      "symbol": "USMS",
+      "created_at": "2026-12-10T14:56:01.927755565Z",
+      "first_seen": "2026-12-10T14:56:05.100460+00:00"
+    },
+    "G5gFt9PGScfUhWimhcDQey2k3SDWRpgUGUsEQjS3JuyM": {
+      "symbol": "",
+      "created_at": "2026-12-10T14:56:01.532501836Z",
+      "first_seen": "2026-12-10T14:56:05.100460+00:00"
+    },
+    "E74VM79NEt8t64hSWQCKxBAfckNi3uevAyTZnWSRpump": {
+      "symbol": "trench",
+      "created_at": "2026-12-10T14:56:01.365023605Z",
+      "first_seen": "2026-12-10T14:56:05.100460+00:00"
+    },
+    "2BpsyJJ62KdSpBDvMGk3SGLdwcb1s4cB57FeMfCkpump": {
+      "symbol": "JOHNNY",
+      "created_at": "2026-12-10T14:56:00.948249168Z",
+      "first_seen": "2026-12-10T14:56:05.100460+00:00"
+    },
+    "4M1ToQ25nUcdiyxqB3krqLGMcBm2rR31KPJ5JTreDxhC": {
+      "symbol": "PIXELHAM",
+      "created_at": "2026-12-10T14:56:00.442982265Z",
+      "first_seen": "2026-12-10T14:56:05.100460+00:00"
+    },
+    "4CUvMMenB3JgvJoca4t6BxbiKpK1GMZ1GKbU6eZ4pump": {
+      "symbol": "ETCHY",
+      "created_at": "2026-12-10T14:55:57.414887804Z",
+      "first_seen": "2026-12-10T14:56:05.100460+00:00"
+    },
+    "9QGdYovv156QtCZQDBixerhR8otFVc1bEW64FLUhpump": {
+      "symbol": "GOOPER",
+      "created_at": "2026-12-10T14:55:54.458942191Z",
+      "first_seen": "2026-12-10T14:56:05.100460+00:00"
+    },
+    "2bnMjpiNiTyw8Y4u5oxHLzsgDKNPhBgHMSjg6VnLpump": {
+      "symbol": "Neymar",
+      "created_at": "2026-12-10T14:55:52.433416173Z",
+      "first_seen": "2026-12-10T14:56:05.100460+00:00"
+    },
+    "834nHuSPbeRCBvHjkzcbcodzX64G6jnZAvwv7kiETCH": {
+      "symbol": "NAKAMOTO",
+      "created_at": "2026-12-10T14:55:52.163703037Z",
+      "first_seen": "2026-12-10T14:56:05.100460+00:00"
     }
   },
   "alerted": [
@@ -1551,7 +1596,6 @@
     "MVRKdwkfjCxTvhfo6fXMgpQdn7U1AdbVy84G1Fvpump"
   ],
   "rejected": [
-    "2qMATy4NCZEdKJHPoxEPp4yP9VRf18xpZL3VDqEzRjzP",
     "CaLCDJUVrxEqjvFYCJ1vat7xPfjjopeQR6vSb4U8X78r",
     "8uqzQqUkSbHTkWCq2At3yS43wpCaLwyGDNj6d7zpump",
     "2Vhu3vduEnLd22U1XqBGvmemyKBx3K5nYyfGLYz3pump",
@@ -3550,6 +3594,7 @@
     "GPwATD4tViCfcRtR8UgTTj4CBfFDo42quPg1trVgac6x",
     "GwE3u1fWfV9StXRAnmk6P41h2jWG7PvBo6Hze7zgcvv1",
     "9ZXBcoaw7fg8HqHUjXrRD9myUEKpTPSHh6uhZQBz2VRf",
-    "GdJwTybL6TKMm6vxwEHVipAzbsaQDeTkLER4qmHJpump"
+    "GdJwTybL6TKMm6vxwEHVipAzbsaQDeTkLER4qmHJpump",
+    "7qR2LRaetWEmwdcyvQU8KGHr66vmBhMVmtrmYXhNLJiN"
   ]
 }
