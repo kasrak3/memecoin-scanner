@@ -1150,16 +1150,6 @@
       "created_at": "2026-12-14T08:36:50.259359718Z",
       "first_seen": "2026-12-14T08:37:06.578506+00:00"
     },
-    "6xk5fdddwWkzT2VwG27Ayh5avkBDENhBH4Ftj3q8pump": {
-      "symbol": "snowball",
-      "created_at": "2026-12-14T08:36:47.827546776Z",
-      "first_seen": "2026-12-14T08:37:06.578506+00:00",
-      "confirm": {
-        "liquidity": 8331.58,
-        "market_cap": 21492,
-        "at": "2026-12-14T08:54:42.221797+00:00"
-      }
-    },
     "5PWyMtwkXQMhhxhcB8Ka63Uq5JJz8TLYYwMfv2CtNWPP": {
       "symbol": "OWP",
       "created_at": "2026-12-14T08:36:45.29276198Z",
@@ -1313,11 +1303,6 @@
     "991CnoR2dGsCMUd48GEQgiCJC2QZgxomur7CxSWypump": {
       "symbol": "JS",
       "created_at": "2026-12-14T08:46:46.094718173Z",
-      "first_seen": "2026-12-14T08:47:00.656494+00:00"
-    },
-    "BPHfSp8h5Gpnxign9M1fvoGkfyaRXZBKxruYLwFRvpEM": {
-      "symbol": "OKKZ",
-      "created_at": "2026-12-14T08:46:45.834122866Z",
       "first_seen": "2026-12-14T08:47:00.656494+00:00"
     },
     "F8icFM9AtgAfxVLkHKegJTbJsYHqLyZ7MvBnVAxvpump": {
@@ -1509,6 +1494,56 @@
       "symbol": "LAST/ACC",
       "created_at": "2026-12-14T08:54:10.941155016Z",
       "first_seen": "2026-12-14T08:54:42.221470+00:00"
+    },
+    "85YnCQjHBqxhbbgvXoxfZQWfrHu93XDbA46ARkE7CqR8": {
+      "symbol": "OWP",
+      "created_at": "2026-12-14T08:57:11.906936237Z",
+      "first_seen": "2026-12-14T08:57:21.532239+00:00"
+    },
+    "7FA645oHkDw5u2gWm7MH8PtXjkLGFZr5TuDQ4fxDV6h1": {
+      "symbol": "DOGESKY",
+      "created_at": "2026-12-14T08:57:11.524650425Z",
+      "first_seen": "2026-12-14T08:57:21.532239+00:00"
+    },
+    "2MX35CP8zYFwFwefBt1YULK9Fn5bN3hFheFP7yr8pump": {
+      "symbol": "e\u02e3",
+      "created_at": "2026-12-14T08:57:09.027350676Z",
+      "first_seen": "2026-12-14T08:57:21.532239+00:00"
+    },
+    "7bSS5dYqMbD12JBSxFWv7pHZkRyadeExjQ4vuyBsQVhy": {
+      "symbol": "",
+      "created_at": "2026-12-14T08:57:03.481367177Z",
+      "first_seen": "2026-12-14T08:57:21.532239+00:00"
+    },
+    "CDJcPhFh5YXKkjZuMkAxQSnvi93WJgwny2ddtyUHP7Aj": {
+      "symbol": "SNOWBALL",
+      "created_at": "2026-12-14T08:57:02.403810573Z",
+      "first_seen": "2026-12-14T08:57:21.532239+00:00"
+    },
+    "35ivhA9g2jpyyP8z3N64MJASpSsABzsqqq1byQ1Qpump": {
+      "symbol": "GTA 6",
+      "created_at": "2026-12-14T08:57:01.196258088Z",
+      "first_seen": "2026-12-14T08:57:21.532239+00:00"
+    },
+    "31ZLKizkuxP71Y9L8rxhsYANpPx76GAGxrw9VwGcpump": {
+      "symbol": "Banana",
+      "created_at": "2026-12-14T08:56:59.643053714Z",
+      "first_seen": "2026-12-14T08:57:21.532239+00:00"
+    },
+    "7beaNojqcTqBbkjVkt2bFSvHMzzcj7Vo5pgb4h7Cpump": {
+      "symbol": "TRAP",
+      "created_at": "2026-12-14T08:56:58.767990223Z",
+      "first_seen": "2026-12-14T08:57:21.532239+00:00"
+    },
+    "3F1SuHbYSwEPASwRHW5RyBgaiFZHfyK3toeL2qtubNRs": {
+      "symbol": "BTC-UP",
+      "created_at": "2026-12-14T08:56:56.400791438Z",
+      "first_seen": "2026-12-14T08:57:21.532239+00:00"
+    },
+    "3afcMcfFkj7sqRDcxpvJkXcYtfJfrCnbRnfxuqDafgDF": {
+      "symbol": "",
+      "created_at": "2026-12-14T08:56:55.106543239Z",
+      "first_seen": "2026-12-14T08:57:21.532239+00:00"
     }
   },
   "alerted": [
@@ -2192,10 +2227,10 @@
     "C7bqUSudXLEGTqM9rvoicZinY6huvkuZ32rPJix3pump",
     "7PxZNS5USPWgx9Q5wET8REwyH1GqYUyJkddXFvnkpump",
     "GhGTbUEdgr9jt94wcXnKuZRxYxkA6mTsQptqr9wwpump",
-    "6t2RsnS2guHt3R45yU1i3YQNyvb1mpoxkdRZwjj2fEgt"
+    "6t2RsnS2guHt3R45yU1i3YQNyvb1mpoxkdRZwjj2fEgt",
+    "6xk5fdddwWkzT2VwG27Ayh5avkBDENhBH4Ftj3q8pump"
   ],
   "rejected": [
-    "GF4D7hymG77sZrvs6qTo7jG1n9xf3fHbtzpE66fE4V6",
     "FoMs2fXiV7V95fy9GvcXBguJMRAwyDprjZhgciBriH14",
     "9BirrW5mPZC6TKVsRjsh4QjFEzuzuLvMayK1DjY8jgq6",
     "9LZGkvCUUJgpjt8HSrq7V2mwoyFSo8nCPuxUU71PWzDe",
@@ -4194,6 +4229,7 @@
     "6kfZBPzm1KoLa5EG4BunD2rLDuvN6RCE6jcKtbSkiBdT",
     "42oBezPPxYGpzyMUSwyQXw5tTzCwnSdbvV9Wm5N2pump",
     "8b1wjSnbXzoHEbyxeyQjBYqoSEqQf9VcjYCpJMyhde6d",
-    "HVKXSW5QCEtK7Kux5BA1HFwSojjmiteNVp6HosUppy66"
+    "HVKXSW5QCEtK7Kux5BA1HFwSojjmiteNVp6HosUppy66",
+    "BPHfSp8h5Gpnxign9M1fvoGkfyaRXZBKxruYLwFRvpEM"
   ]
 }
