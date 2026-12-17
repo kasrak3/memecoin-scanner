@@ -475,11 +475,6 @@
       "created_at": "2026-12-17T13:00:27.533323994Z",
       "first_seen": "2026-12-17T13:00:29.514866+00:00"
     },
-    "3R8r8zPa7nVG9jJniBKUaLsxJHsRwjDnWaUQp4GFQX3b": {
-      "symbol": "USD0",
-      "created_at": "2026-12-17T13:00:26.597321901Z",
-      "first_seen": "2026-12-17T13:00:29.514866+00:00"
-    },
     "CfpCTuBbNJmTiQ9bDtDrJ1hcXcvWdCfEJSTpsvoqpump": {
       "symbol": "PQS",
       "created_at": "2026-12-17T13:00:25.942646913Z",
@@ -699,6 +694,56 @@
       "symbol": "CLAUDIA",
       "created_at": "2026-12-17T13:08:35.995898659Z",
       "first_seen": "2026-12-17T13:09:08.826260+00:00"
+    },
+    "ADUAkyfnPY6cR4Tux85tUaytSJDVNyiYRZ2uQd36zyqL": {
+      "symbol": "Pillworks",
+      "created_at": "2026-12-17T13:11:13.844349717Z",
+      "first_seen": "2026-12-17T13:11:18.661937+00:00"
+    },
+    "6s9Y5LdrysZBgxb1YDLUnMCdU8aEhnLX1ZgvcZr6pump": {
+      "symbol": "$TNA",
+      "created_at": "2026-12-17T13:11:13.784754703Z",
+      "first_seen": "2026-12-17T13:11:18.661937+00:00"
+    },
+    "95VphG3YrPXKXYMJTHgyXQHkPbZ9Q6e5Jb5SgCYKXgh6": {
+      "symbol": "",
+      "created_at": "2026-12-17T13:11:11.137456428Z",
+      "first_seen": "2026-12-17T13:11:18.661937+00:00"
+    },
+    "7y3NNyPHfMcY2Lb6V19WiGEuudXvR7AXFn49QTWCMonE": {
+      "symbol": "ETH-UP",
+      "created_at": "2026-12-17T13:11:09.910938377Z",
+      "first_seen": "2026-12-17T13:11:18.661937+00:00"
+    },
+    "6GsEUAWPWAAYe8GdDjkKaoTkZuVshVShLvWKeL6Zpump": {
+      "symbol": "Slu",
+      "created_at": "2026-12-17T13:11:09.510873016Z",
+      "first_seen": "2026-12-17T13:11:18.661937+00:00"
+    },
+    "DxuBZHLXH4zcsof2PJgSXEWtzxs1HwTKVhH66NF6pump": {
+      "symbol": "FOMOCAT",
+      "created_at": "2026-12-17T13:11:07.616086004Z",
+      "first_seen": "2026-12-17T13:11:18.661937+00:00"
+    },
+    "3uorWcWQTvQ9uXNsru1sZSGrViC6mjtRF8bGqMyxpump": {
+      "symbol": "guthib",
+      "created_at": "2026-12-17T13:11:06.649524617Z",
+      "first_seen": "2026-12-17T13:11:18.661937+00:00"
+    },
+    "2G5unQmqycdfUY1Ju9CzSy7ptekHJcaZMaFuRr1ihWB2": {
+      "symbol": "",
+      "created_at": "2026-12-17T13:11:06.558664981Z",
+      "first_seen": "2026-12-17T13:11:18.661937+00:00"
+    },
+    "HU7xcx8zjst2yfVQJXVBkW5CBwjcPuMGVDwgxvcFbgoh": {
+      "symbol": "BTC-DN",
+      "created_at": "2026-12-17T13:11:06.49555609Z",
+      "first_seen": "2026-12-17T13:11:18.661937+00:00"
+    },
+    "9zo32oCAEHjKzDfwqFFVy6rMpQPDagNE6cnwW6jKmAoc": {
+      "symbol": "QC",
+      "created_at": "2026-12-17T13:11:05.146719626Z",
+      "first_seen": "2026-12-17T13:11:18.661937+00:00"
     }
   },
   "alerted": [
@@ -1388,7 +1433,6 @@
     "GR6EUWCbyLnM6XD66UcqgXavqTbKZNzXCyWzw5ACpump"
   ],
   "rejected": [
-    "DjmNwrPXHc7Ey8151KKEwKQP1AC4FuGpDNewkTqPfaUE",
     "12Rn9S3a5YrvpsM1LfGq6RJ9krR1jSZYRW5mvPfapump",
     "26UPynkHfBuB6DKJew8fKzvdw5YTZkRsUENFzg9tEoKm",
     "3EXxsJUQv7kW3NwhZV8dxfsKToqmfM6uQ5UzFcM5heFf",
@@ -3387,6 +3431,7 @@
     "BJjUnH8feKcLcNut22F1ZKbdVgpfkStoz4PQz2VkwEUj",
     "3RxbSvFn3ajcL1pkwnAK6SUWLEBFuGNgAUP9Zn9Xkrtu",
     "CCCFmpm5JAVrZuWuxyf4AWhPstLKehZJecVHGxrahMpn",
-    "3KrsJnHs4nNp1DnA4vmxfTU1V5J97sdzCJsscHXP787G"
+    "3KrsJnHs4nNp1DnA4vmxfTU1V5J97sdzCJsscHXP787G",
+    "3R8r8zPa7nVG9jJniBKUaLsxJHsRwjDnWaUQp4GFQX3b"
   ]
 }
