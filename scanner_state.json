@@ -550,19 +550,9 @@
       "created_at": "2026-12-18T12:54:35.252840189Z",
       "first_seen": "2026-12-18T12:54:42.927156+00:00"
     },
-    "28SnyzYjpmmqqVqUzf42ikgkUCoHKWeCPr4NbMxT5FEe": {
-      "symbol": "CatFi",
-      "created_at": "2026-12-18T12:54:35.038650554Z",
-      "first_seen": "2026-12-18T12:54:42.927156+00:00"
-    },
     "F47QrpCcUx9NUwbYntz9AZLeUCw1qruqkWkTiXf2hsrw": {
       "symbol": "WBBL",
       "created_at": "2026-12-18T12:54:31.846289175Z",
-      "first_seen": "2026-12-18T12:54:42.927156+00:00"
-    },
-    "HyGctPiHtHp4acFcgreNt6dTrqAPwDZiwQMNUeY26Uax": {
-      "symbol": "Ollie",
-      "created_at": "2026-12-18T12:54:29.601950006Z",
       "first_seen": "2026-12-18T12:54:42.927156+00:00"
     },
     "6Nb6EUSaSwrzFKKbkH28p9f7ovGVaFMA1mRssQMUpump": {
@@ -784,6 +774,56 @@
       "symbol": "Good",
       "created_at": "2026-12-18T13:02:59.947518268Z",
       "first_seen": "2026-12-18T13:03:16.039443+00:00"
+    },
+    "78sy1TUF4AdthJ47A16Vb3B9toi8usaa3DrMQaMf1kN2": {
+      "symbol": "RIKO",
+      "created_at": "2026-12-18T13:05:20.031006597Z",
+      "first_seen": "2026-12-18T13:05:25.338317+00:00"
+    },
+    "BrebQriFu4mVUKqWjZwUogT2U7jjyMnuTaieCfE5Tj2k": {
+      "symbol": "XRP-DN",
+      "created_at": "2026-12-18T13:05:18.772995423Z",
+      "first_seen": "2026-12-18T13:05:25.338317+00:00"
+    },
+    "4hwjSNJsi38qj8u7LcbMW38RnkorbHzxtZA2FmcwVCAh": {
+      "symbol": "SOL-DN",
+      "created_at": "2026-12-18T13:05:18.733475633Z",
+      "first_seen": "2026-12-18T13:05:25.338317+00:00"
+    },
+    "BoCAdbksLBJbUdMUd9Hyvp5PMQKSkLRBctNUNhyApump": {
+      "symbol": "sol",
+      "created_at": "2026-12-18T13:05:16.075413947Z",
+      "first_seen": "2026-12-18T13:05:25.338317+00:00"
+    },
+    "9qzoLjWV83jKKWeeBRP22ZXgGSv4g6cHgoSbg7zMpump": {
+      "symbol": "TXK",
+      "created_at": "2026-12-18T13:05:15.846204022Z",
+      "first_seen": "2026-12-18T13:05:25.338317+00:00"
+    },
+    "Df31TdigKE9u6T6V1usN5Xyjns3qJGA7ZpWxnBnYrSG1": {
+      "symbol": "Stella",
+      "created_at": "2026-12-18T13:05:15.695646279Z",
+      "first_seen": "2026-12-18T13:05:25.338317+00:00"
+    },
+    "DYiwmYiwxFSApg16r4A2ZpyeuzNJPxf5m8E5aVeP8tYs": {
+      "symbol": "CA94",
+      "created_at": "2026-12-18T13:05:14.906212381Z",
+      "first_seen": "2026-12-18T13:05:25.338317+00:00"
+    },
+    "9rTfwQ5QJavofg7ZNu9T1anFyCrbk2cp2iS4o7iNRY47": {
+      "symbol": "HASH",
+      "created_at": "2026-12-18T13:05:13.973835622Z",
+      "first_seen": "2026-12-18T13:05:25.338317+00:00"
+    },
+    "8W2pPq7p61jRz2URmMazxGh8Dn97hGtSj3c2pPb5coVT": {
+      "symbol": "OTTER",
+      "created_at": "2026-12-18T13:05:12.885643726Z",
+      "first_seen": "2026-12-18T13:05:25.338317+00:00"
+    },
+    "2CukRxDSsoyv2JVzYx7efeXnUytuwZdkhHYGj5zFvJrx": {
+      "symbol": "BTC-UP",
+      "created_at": "2026-12-18T13:05:10.434254634Z",
+      "first_seen": "2026-12-18T13:05:25.338317+00:00"
     }
   },
   "alerted": [
@@ -1473,8 +1513,6 @@
     "GR6EUWCbyLnM6XD66UcqgXavqTbKZNzXCyWzw5ACpump"
   ],
   "rejected": [
-    "2PAj8sW9dukctEvv2743XN4hPZ8qbSnX6eDznsoYMJ6L",
-    "9gqkWbyr9NnrYsLQfGGhXX21KQs9yaGqsNhEjX1jGSTU",
     "CAqnmsoybRCdqEg679fupfnukTAYdFwCoxcaQDRFHwPa",
     "d6H9wFv821BuJvEZaEBYE9BbshtkXKpuQJ3zENWuue3",
     "PSi9YfQAkkiQ8CCDAoTPPpoUprg7cUtydkmraogKcgD",
@@ -3472,6 +3510,8 @@
     "yz7KLo5dDnkR8rz1b5uec85aQUkfCWrT4hvLbAj8KYz",
     "DwcBDuh925JKmZJX9X9ejPJ9LNVGoFmiqDqfytXPEgM5",
     "3fP6HsXPtpPvqz9yknPDkKioqKRmct8HM4yDq6UBFLe4",
-    "9f352sE33mxZ9wMqsx2Q3BjF2xPUwJ8tngE41XVWN61J"
+    "9f352sE33mxZ9wMqsx2Q3BjF2xPUwJ8tngE41XVWN61J",
+    "28SnyzYjpmmqqVqUzf42ikgkUCoHKWeCPr4NbMxT5FEe",
+    "HyGctPiHtHp4acFcgreNt6dTrqAPwDZiwQMNUeY26Uax"
   ]
 }
