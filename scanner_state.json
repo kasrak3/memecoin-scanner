@@ -925,11 +925,6 @@
       "created_at": "2026-12-20T12:40:55.275213004Z",
       "first_seen": "2026-12-20T12:41:02.279010+00:00"
     },
-    "5tZPVE2pKCx5H6MBJjwrTKBDvk3tkGiDnj3Z4XeRb7B2": {
-      "symbol": "OSTR",
-      "created_at": "2026-12-20T12:40:53.686674717Z",
-      "first_seen": "2026-12-20T12:41:02.279010+00:00"
-    },
     "2vvUj2PP4hP1REJkUoefJbBueGjboYSYZL5rvKrXDXV9": {
       "symbol": "BGLHT",
       "created_at": "2026-12-20T12:40:51.494118978Z",
@@ -1084,6 +1079,56 @@
       "symbol": "SHARK",
       "created_at": "2026-12-20T12:47:59.766356211Z",
       "first_seen": "2026-12-20T12:48:24.207826+00:00"
+    },
+    "EhYDJBYxNkLepZMHG6LuRg6Qv2oT7LQRaBVbdu9Exbq8": {
+      "symbol": "XRP-UP",
+      "created_at": "2026-12-20T12:50:53.471814378Z",
+      "first_seen": "2026-12-20T12:50:56.228470+00:00"
+    },
+    "EvdzC3EJZDZfRQgLjgHPY6BoHESK4fGiJe7YPPeCSi2T": {
+      "symbol": "ETH-UP",
+      "created_at": "2026-12-20T12:50:53.373013973Z",
+      "first_seen": "2026-12-20T12:50:56.228470+00:00"
+    },
+    "GrDCZdckC6dCnZNPmRofFyV627myCfZw2YqM6fp12TVi": {
+      "symbol": "HYPE-DN",
+      "created_at": "2026-12-20T12:50:52.470390307Z",
+      "first_seen": "2026-12-20T12:50:56.228470+00:00"
+    },
+    "FN6aEG5dCgQTkH1hgMpn3STbGCKcffQqKi3Gn2a6ShY6": {
+      "symbol": "HYPE-UP",
+      "created_at": "2026-12-20T12:50:52.416636003Z",
+      "first_seen": "2026-12-20T12:50:56.228470+00:00"
+    },
+    "9mUWE7STwWB4m3xf5mZMdRQ9J99k3VpCFLtjyiMknRmw": {
+      "symbol": "XRP-UP",
+      "created_at": "2026-12-20T12:50:52.316357058Z",
+      "first_seen": "2026-12-20T12:50:56.228470+00:00"
+    },
+    "GHtC3LTB2CPD3iuX9MDnTe9Argsptb5NCyDKcuwxhB5p": {
+      "symbol": "SOL-UP",
+      "created_at": "2026-12-20T12:50:52.30122714Z",
+      "first_seen": "2026-12-20T12:50:56.228470+00:00"
+    },
+    "5R9Ybya8mDVos4mD6epHNyKsZdRoR4YzXNSCH1pYbpTM": {
+      "symbol": "BTC-UP",
+      "created_at": "2026-12-20T12:50:51.54065193Z",
+      "first_seen": "2026-12-20T12:50:56.228470+00:00"
+    },
+    "A1Pw42oxLjPeW4NJ82t5AYfASZaUFBKmpfVLVTppKM9e": {
+      "symbol": "MPN",
+      "created_at": "2026-12-20T12:50:51.528382929Z",
+      "first_seen": "2026-12-20T12:50:56.228470+00:00"
+    },
+    "Chzpd7paPGwDvSH83HCCorRTqY7UT2H2r5EKH5XsM79u": {
+      "symbol": "BTC-DN",
+      "created_at": "2026-12-20T12:50:51.293474144Z",
+      "first_seen": "2026-12-20T12:50:56.228470+00:00"
+    },
+    "Ekxrii7AZsRjiH2SZGwn9SKYdj662DVV6dMW6GRiR9p6": {
+      "symbol": "MPN",
+      "created_at": "2026-12-20T12:50:51.26651947Z",
+      "first_seen": "2026-12-20T12:50:56.228470+00:00"
     }
   },
   "alerted": [
@@ -1777,7 +1822,6 @@
     "ELG4Q7ED2AFdSqxZmTX2yVJNcuziGiUUVb5jk9vspump"
   ],
   "rejected": [
-    "5dJUfZwxk69AaXzSdvJX6wEF8DStgCcZTRXYWsFzay7",
     "4ye8XdrurAe5Jc6nYZZYEBvmmiMxyi7n6Wc683Kprbv",
     "14QNvQwBekQaD8AisUv6MiV99wRNon7zVmtM4ANV6rkV",
     "82MEQghxScr6DAfYaPYBX6h22E6vGveQQrtpyetAYeHG",
@@ -3776,6 +3820,7 @@
     "8c7UBEz1GMFGPaFmwaKGTVFeCZiUq2UjfYxKyLVov1nV",
     "HNuWmrBUywX484QUT8kVn8WUpqtGP9ES5WDwL44dvpNb",
     "25DyLBnsoQSjcifvSfooSvq4kqTjt4tFYP3xbePYNogh",
-    "2XzH6iSGKF6FCY4MVxtHg5k6pMTuCFGrJVH3m7GrH8Gy"
+    "2XzH6iSGKF6FCY4MVxtHg5k6pMTuCFGrJVH3m7GrH8Gy",
+    "5tZPVE2pKCx5H6MBJjwrTKBDvk3tkGiDnj3Z4XeRb7B2"
   ]
 }
