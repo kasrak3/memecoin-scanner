@@ -1,55 +1,5 @@
 {
   "pending": {
-    "BqU6Dn8pF6fdkeU8thDEKu7Hc8aVXuJV4vkjJ7Rppump": {
-      "symbol": "NAUTILUS",
-      "created_at": "2026-12-20T06:44:08.242016859Z",
-      "first_seen": "2026-12-20T06:44:16.926444+00:00"
-    },
-    "4YkwH7WxkEM2QvY2jwNS69TwXeCSyEVBw1PGfnpNpump": {
-      "symbol": "BARKOUR",
-      "created_at": "2026-12-20T06:44:05.483482879Z",
-      "first_seen": "2026-12-20T06:44:16.926444+00:00"
-    },
-    "F82EkHtmWTS3enpKTr9fNFdZ9uvd4rbJQzKttuCQ2Zk1": {
-      "symbol": "GA65",
-      "created_at": "2026-12-20T06:44:04.331741717Z",
-      "first_seen": "2026-12-20T06:44:16.926444+00:00"
-    },
-    "D3zADnQXDiQ3Ex5FhTza1C2CQuimUwdRNzvW5n87pump": {
-      "symbol": "\u8336\u8272",
-      "created_at": "2026-12-20T06:44:04.055855086Z",
-      "first_seen": "2026-12-20T06:44:16.926444+00:00"
-    },
-    "H8sPQQFsgdfQ4fVpXkoRqEFZq2yp4y6XvqwXUj67ieGk": {
-      "symbol": "NVIDIA",
-      "created_at": "2026-12-20T06:44:00.733917211Z",
-      "first_seen": "2026-12-20T06:44:16.926444+00:00"
-    },
-    "CWJJ6iNUsvTDuwAa5YMbuHtjubqC2YMdVXuZWCGZpump": {
-      "symbol": "niggas",
-      "created_at": "2026-12-20T06:43:58.875151412Z",
-      "first_seen": "2026-12-20T06:44:16.926444+00:00"
-    },
-    "GVk7LjFjXhAR2YQRo2riP6NVdvRPAUGcAmVzZxs9pump": {
-      "symbol": "Brawl",
-      "created_at": "2026-12-20T06:43:57.7120924Z",
-      "first_seen": "2026-12-20T06:44:16.926444+00:00"
-    },
-    "HXjjtHqHo9JN9bTrjNMmjYhsM39MJv6mF8gj3xk7pump": {
-      "symbol": "trench",
-      "created_at": "2026-12-20T06:43:57.553730704Z",
-      "first_seen": "2026-12-20T06:44:16.926444+00:00"
-    },
-    "9mMPsm77LZqwWvsoQ9XVvD62u7SYz183x6c93QMNUV48": {
-      "symbol": "PIXELGOA",
-      "created_at": "2026-12-20T06:43:56.474297878Z",
-      "first_seen": "2026-12-20T06:44:16.926444+00:00"
-    },
-    "K3WtZdt8F2dCyVahb2NQTpvbg65gt6CtEULYxBmpump": {
-      "symbol": "FERSPE",
-      "created_at": "2026-12-20T06:43:53.153344455Z",
-      "first_seen": "2026-12-20T06:44:16.926444+00:00"
-    },
     "D9tbUzRxF4rT2o6dY3CDviZPDmNaFzPBf4ugZNgdpump": {
       "symbol": "$GOAT",
       "created_at": "2026-12-20T06:47:26.23535829Z",
@@ -1293,7 +1243,12 @@
     "ELG4Q7ED2AFdSqxZmTX2yVJNcuziGiUUVb5jk9vspump": {
       "symbol": "MULLIGAN",
       "created_at": "2026-12-20T08:05:10.72927302Z",
-      "first_seen": "2026-12-20T08:05:39.538173+00:00"
+      "first_seen": "2026-12-20T08:05:39.538173+00:00",
+      "confirm": {
+        "liquidity": 7927.55,
+        "market_cap": 19037,
+        "at": "2026-12-20T08:44:58.016047+00:00"
+      }
     },
     "A8rpZtN1K2XjRFHMy1fADLkAyMi7TydaEsj71ZPmYmsn": {
       "symbol": "",
@@ -1894,6 +1849,56 @@
       "symbol": "RCL",
       "created_at": "2026-12-20T08:41:38.574776251Z",
       "first_seen": "2026-12-20T08:42:00.072537+00:00"
+    },
+    "EUDnUVMuSnZW8JY5aae634ZU4jz68RvPzzeifn1xpump": {
+      "symbol": "ULTRA",
+      "created_at": "2026-12-20T08:44:53.695363861Z",
+      "first_seen": "2026-12-20T08:44:58.015701+00:00"
+    },
+    "FzwB5JY6cqWufTns7yKErb7wmZY7GWkQYQ8kArNkpump": {
+      "symbol": "MISTLETOE",
+      "created_at": "2026-12-20T08:44:51.217687763Z",
+      "first_seen": "2026-12-20T08:44:58.015701+00:00"
+    },
+    "7KsxkaeVxgwcFsUQkrEibqfpangPfT3UycP92VBXKLK9": {
+      "symbol": "MULLIGAN",
+      "created_at": "2026-12-20T08:44:46.326797195Z",
+      "first_seen": "2026-12-20T08:44:58.015701+00:00"
+    },
+    "3GUvvC6ZicAEZjNixspN5YhkS8UNkaiLrrXsM6c7pump": {
+      "symbol": "PKM",
+      "created_at": "2026-12-20T08:44:43.993250632Z",
+      "first_seen": "2026-12-20T08:44:58.015701+00:00"
+    },
+    "cuVZkrsff3JtMz4w4H9VuqBhiLFf4n8JXh98mTspump": {
+      "symbol": "NOODLE",
+      "created_at": "2026-12-20T08:44:41.518978775Z",
+      "first_seen": "2026-12-20T08:44:58.015701+00:00"
+    },
+    "EaooYrLAvcdsPH45BzWxi1hVB5f9NW72W8j9fDvkpump": {
+      "symbol": "DOOYET",
+      "created_at": "2026-12-20T08:44:36.995290716Z",
+      "first_seen": "2026-12-20T08:44:58.015701+00:00"
+    },
+    "GkbYKxaNcMdfj92orAyKWULDMZcRqsnren7CcVxkkWcA": {
+      "symbol": "RENTR",
+      "created_at": "2026-12-20T08:44:33.910268553Z",
+      "first_seen": "2026-12-20T08:44:58.015701+00:00"
+    },
+    "5TzRdukDsnqZGp8EMyLEP5zo7be6bN2ckQpz7DYBpump": {
+      "symbol": "GOLEM",
+      "created_at": "2026-12-20T08:44:28.211269306Z",
+      "first_seen": "2026-12-20T08:44:58.015701+00:00"
+    },
+    "Cdspvp3GGuhygD1mX5KGLdeVws8gH8nhkGaaisy6pump": {
+      "symbol": "BRAINROT",
+      "created_at": "2026-12-20T08:44:26.392222218Z",
+      "first_seen": "2026-12-20T08:44:58.015701+00:00"
+    },
+    "7KcJdauCRntFjiiYJYpr5dDjWu2Fp7NAQfi6M5mypump": {
+      "symbol": "vaxxed",
+      "created_at": "2026-12-20T08:44:24.365573733Z",
+      "first_seen": "2026-12-20T08:44:58.015701+00:00"
     }
   },
   "alerted": [
