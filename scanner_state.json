@@ -1,50 +1,5 @@
 {
   "pending": {
-    "CczJ7VPtpZYCAX2LUmKpQnrHaKgTWpgsZudNgNPPpump": {
-      "symbol": "\u2340",
-      "created_at": "2026-12-20T12:58:38.246454163Z",
-      "first_seen": "2026-12-20T12:58:44.086604+00:00"
-    },
-    "AMrzhHcNLkuxAccDHHeZzM2KT3cMLnmLXX3TmEBmpump": {
-      "symbol": "kittylick",
-      "created_at": "2026-12-20T12:58:37.837256859Z",
-      "first_seen": "2026-12-20T12:58:44.086604+00:00"
-    },
-    "FbyU2K35nvjsFMr4PamvwXapjRKMtEfst88MU8vAss68": {
-      "symbol": "CHRISTMA",
-      "created_at": "2026-12-20T12:58:37.749501835Z",
-      "first_seen": "2026-12-20T12:58:44.086604+00:00"
-    },
-    "97uU3eNyKcttdsffFTWFhnCxo1BDqhteRcLXnADzq2ZT": {
-      "symbol": "CHAOSLAND",
-      "created_at": "2026-12-20T12:58:31.696714691Z",
-      "first_seen": "2026-12-20T12:58:44.086604+00:00"
-    },
-    "D7jdgCCNi1fZXQPsLhp8NduVZoiTCZnhjMNvWPLHpump": {
-      "symbol": "alladin",
-      "created_at": "2026-12-20T12:58:28.762613726Z",
-      "first_seen": "2026-12-20T12:58:44.086604+00:00"
-    },
-    "3XihwwmNuG3XTuAJuUyz56AgmEDp7ZsXCtswRV3HQWpZ": {
-      "symbol": "AGI",
-      "created_at": "2026-12-20T12:58:28.276032876Z",
-      "first_seen": "2026-12-20T12:58:44.086604+00:00"
-    },
-    "GceGRuadTqj8kdqGH1XsSPQUGgqDWtfCGEQCvqzg4Kth": {
-      "symbol": "PERPS",
-      "created_at": "2026-12-20T12:58:27.687237097Z",
-      "first_seen": "2026-12-20T12:58:44.086604+00:00"
-    },
-    "5ZmMDiv8vuJ8n8RB5TUXfWa86VqKqCRVEjUMpNAroprx": {
-      "symbol": "POOP",
-      "created_at": "2026-12-20T12:58:25.961775747Z",
-      "first_seen": "2026-12-20T12:58:44.086604+00:00"
-    },
-    "DWaXFUibtdz4oU3fHRt7vYFVCA5S89pvnZVTkLDYpump": {
-      "symbol": "OTTER",
-      "created_at": "2026-12-20T12:58:24.172582579Z",
-      "first_seen": "2026-12-20T12:58:44.086604+00:00"
-    },
     "Dmba9zAUup4nFHB7sQmGtRsmXqtM9BvqU8RHjStvpump": {
       "symbol": "mmrich",
       "created_at": "2026-12-20T13:01:19.242050286Z",
@@ -1283,7 +1238,12 @@
     "G7Uz9hzuCtW2Dyxip7ZjhRWk13yAkssaXsarUNetpump": {
       "symbol": "Mage",
       "created_at": "2026-12-20T14:16:13.581736437Z",
-      "first_seen": "2026-12-20T14:16:26.508048+00:00"
+      "first_seen": "2026-12-20T14:16:26.508048+00:00",
+      "confirm": {
+        "liquidity": 7952.25,
+        "market_cap": 19037,
+        "at": "2026-12-20T15:00:03.241866+00:00"
+      }
     },
     "4aNKQrKXfp9vVoVDD4rRLN3W2B7giFj1EurU5Lu4pump": {
       "symbol": "BOB",
@@ -1954,6 +1914,56 @@
       "symbol": "Declaude",
       "created_at": "2026-12-20T14:56:44.910832786Z",
       "first_seen": "2026-12-20T14:57:01.429223+00:00"
+    },
+    "BMbPjDkCwh6RegvG4bF1jmWF4ALUiBrWdehnnd6capx": {
+      "symbol": "ONCE",
+      "created_at": "2026-12-20T14:59:52.641187948Z",
+      "first_seen": "2026-12-20T15:00:03.241511+00:00"
+    },
+    "EwgkgqLwV7fkivAkLdY2PAidmAr7KqqCpyPhbFoMpump": {
+      "symbol": "Final",
+      "created_at": "2026-12-20T14:59:50.536399815Z",
+      "first_seen": "2026-12-20T15:00:03.241511+00:00"
+    },
+    "2Suw7UCE3vSY8N7XnxjL7xkdUAR9GP12gcYc2PzPpump": {
+      "symbol": "SATINU",
+      "created_at": "2026-12-20T14:59:49.620235578Z",
+      "first_seen": "2026-12-20T15:00:03.241511+00:00"
+    },
+    "8sQfjxR56HRqgLQmxRzextsDWLW4mktLVxVi49QcR9HQ": {
+      "symbol": "STC",
+      "created_at": "2026-12-20T14:59:48.584668607Z",
+      "first_seen": "2026-12-20T15:00:03.241511+00:00"
+    },
+    "Co5gUsnXxvZ4Je2cGH6tYGF19VWR91mx5WZGbJDbpump": {
+      "symbol": "$CAT",
+      "created_at": "2026-12-20T14:59:47.590960585Z",
+      "first_seen": "2026-12-20T15:00:03.241511+00:00"
+    },
+    "GqTwZHqY7xLLPLqP5c92VLEVz6yNwqY68ESjHNbxpump": {
+      "symbol": "SOLTA",
+      "created_at": "2026-12-20T14:59:46.252143253Z",
+      "first_seen": "2026-12-20T15:00:03.241511+00:00"
+    },
+    "GB24nWtFXAUshifaH3SyLwY1hR2SWLgG6ByMK3g1HoxL": {
+      "symbol": "ROCKET",
+      "created_at": "2026-12-20T14:59:44.979894499Z",
+      "first_seen": "2026-12-20T15:00:03.241511+00:00"
+    },
+    "AmzZaeUiqBPwfn8hrbwMFDD6aSZf3doW9mPKBtrppump": {
+      "symbol": "NEC",
+      "created_at": "2026-12-20T14:59:43.291209617Z",
+      "first_seen": "2026-12-20T15:00:03.241511+00:00"
+    },
+    "CQPvKRiXxXpj4oqqv9JnwkL3fkQ4fPRC1sjhiLvnzAvf": {
+      "symbol": "TEST",
+      "created_at": "2026-12-20T14:59:41.824715803Z",
+      "first_seen": "2026-12-20T15:00:03.241511+00:00"
+    },
+    "CTL3VSAGiosux7t4gmWs9jwkxujBEST4Wrq1mt2H5sdq": {
+      "symbol": "Declaude",
+      "created_at": "2026-12-20T14:59:41.6615289Z",
+      "first_seen": "2026-12-20T15:00:03.241511+00:00"
     }
   },
   "alerted": [
