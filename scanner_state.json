@@ -1,50 +1,5 @@
 {
   "pending": {
-    "HkymkCT4DJVPvqQmdT3YbEMJ916f5NLvpLktj8iQ6Q44": {
-      "symbol": "MPN",
-      "created_at": "2026-12-21T07:39:12.863801624Z",
-      "first_seen": "2026-12-21T07:39:18.445590+00:00"
-    },
-    "CSqFbi2wzAk2giQrRMjkd26wQVyTBySXTaaD6H1aC1TK": {
-      "symbol": "",
-      "created_at": "2026-12-21T07:39:12.060582274Z",
-      "first_seen": "2026-12-21T07:39:18.445590+00:00"
-    },
-    "FGaM4oGFiKEoKwYZbiVXAXXM4V4kuSR8H5G2PJL8FBPS": {
-      "symbol": "\u7dcf",
-      "created_at": "2026-12-21T07:39:10.551498167Z",
-      "first_seen": "2026-12-21T07:39:18.445590+00:00"
-    },
-    "G1EpZpRR5K7sgfQtfn9cf9UUbDACDoLoF4ZBknV6pump": {
-      "symbol": "SI/AI",
-      "created_at": "2026-12-21T07:39:10.078411354Z",
-      "first_seen": "2026-12-21T07:39:18.445590+00:00"
-    },
-    "9FzGiedn95FYif7V74wXhTFiPx4XBMy34FWGqgbnjrS3": {
-      "symbol": "SLOP",
-      "created_at": "2026-12-21T07:39:08.79726448Z",
-      "first_seen": "2026-12-21T07:39:18.445590+00:00"
-    },
-    "4HG3he7aBmiccpqhc7FzfSDSDfCdgAe6qnYg29mqETCH": {
-      "symbol": "HASHCASH",
-      "created_at": "2026-12-21T07:39:07.465177658Z",
-      "first_seen": "2026-12-21T07:39:18.445590+00:00"
-    },
-    "5mhZnxyWip7fC39arfnoiKV44mi1Whxd5Q7mMzD3Et7w": {
-      "symbol": "",
-      "created_at": "2026-12-21T07:39:06.333591109Z",
-      "first_seen": "2026-12-21T07:39:18.445590+00:00"
-    },
-    "4Pcw9cVx2rD39m8MppfgdQozAbwQNG3ncCHas5CR8RRW": {
-      "symbol": "compute",
-      "created_at": "2026-12-21T07:39:06.033975304Z",
-      "first_seen": "2026-12-21T07:39:18.445590+00:00"
-    },
-    "3s27ouuM7LXSbBE3b2iUWGRGoheFjE6RwVuoTPaPyG7L": {
-      "symbol": "RE77",
-      "created_at": "2026-12-21T07:38:54.347604537Z",
-      "first_seen": "2026-12-21T07:39:18.445590+00:00"
-    },
     "E5MN5TnMi38UuuswGnWTUX1zJ6dngbNKqGninzkuvoaX": {
       "symbol": "",
       "created_at": "2026-12-21T07:41:57.516071855Z",
@@ -1918,7 +1873,12 @@
     "p9YZKSG1G1HQYojezLziSbooKoVh4riK3GGgqKJpump": {
       "symbol": "ZIPKO",
       "created_at": "2026-12-21T09:30:13.248992636Z",
-      "first_seen": "2026-12-21T09:30:23.482426+00:00"
+      "first_seen": "2026-12-21T09:30:23.482426+00:00",
+      "confirm": {
+        "liquidity": 13452.45,
+        "market_cap": 50776,
+        "at": "2026-12-21T09:41:35.786815+00:00"
+      }
     },
     "Fv7TSZzBwiAjhwMpKRNjzCMh5npwiMzz5KLj2WU6pump": {
       "symbol": "go",
@@ -1938,11 +1898,6 @@
     "BqHdDHBAcAXYD2GkCFdCjVN3gSFKFjYqRqnxvzFMpump": {
       "symbol": "100x",
       "created_at": "2026-12-21T09:30:07.021117764Z",
-      "first_seen": "2026-12-21T09:30:23.482426+00:00"
-    },
-    "AoAsA5oZd2cRe3efVKS16SKhhaTYVP1uCUzvFcWKye4a": {
-      "symbol": "\u7ef5\u7ef5\u7f8a 2027",
-      "created_at": "2026-12-21T09:30:05.421958869Z",
       "first_seen": "2026-12-21T09:30:23.482426+00:00"
     },
     "2VaxcnzFQtonj5wksw6R5oSEe8hsKvmzoZ9feYgn5vov": {
@@ -2094,6 +2049,56 @@
       "symbol": "MPN",
       "created_at": "2026-12-21T09:38:23.003473078Z",
       "first_seen": "2026-12-21T09:38:45.130787+00:00"
+    },
+    "Yi2S8dV1phyB4U5hB1rk1C6XNKDDKZ4WzxRrRjvpump": {
+      "symbol": "Nikumaru",
+      "created_at": "2026-12-21T09:41:30.017397789Z",
+      "first_seen": "2026-12-21T09:41:35.786588+00:00"
+    },
+    "G4UMvtQcrxX293ewQfa86rfDu4XY9Rrp8ebw6kTyRUzD": {
+      "symbol": "TIGERV",
+      "created_at": "2026-12-21T09:41:28.446951204Z",
+      "first_seen": "2026-12-21T09:41:35.786588+00:00"
+    },
+    "6GPVhuPRykFn46kZcof5nT7R9Min6Hwwks7heFWHpump": {
+      "symbol": "PERCENT",
+      "created_at": "2026-12-21T09:41:28.41978011Z",
+      "first_seen": "2026-12-21T09:41:35.786588+00:00"
+    },
+    "HYZRA7erC1L3RC1FrQasdUhEuxJVHfgfvuU9NhgTFLHH": {
+      "symbol": "",
+      "created_at": "2026-12-21T09:41:27.792431713Z",
+      "first_seen": "2026-12-21T09:41:35.786588+00:00"
+    },
+    "BL2Kerh1LK26ZgPxcZPNRCyzpv4HP1yNAuhtCiAXNuNW": {
+      "symbol": "SPRUCE",
+      "created_at": "2026-12-21T09:41:26.894168408Z",
+      "first_seen": "2026-12-21T09:41:35.786588+00:00"
+    },
+    "BHrvnrpbUdEnmsMec3MsDjX1zwQquEiU9X4sVah5pump": {
+      "symbol": "QLEAP",
+      "created_at": "2026-12-21T09:41:25.913944168Z",
+      "first_seen": "2026-12-21T09:41:35.786588+00:00"
+    },
+    "BDwsWstN7XHRt3e3TAktjvQSoM3wHZTrqqGC7PWCwSmp": {
+      "symbol": "",
+      "created_at": "2026-12-21T09:41:22.818507016Z",
+      "first_seen": "2026-12-21T09:41:35.786588+00:00"
+    },
+    "9Q5PMJcKpfFyZK1EUHac9hEUSMZCVcuSmmkkTCD4z2oD": {
+      "symbol": "",
+      "created_at": "2026-12-21T09:41:21.154030182Z",
+      "first_seen": "2026-12-21T09:41:35.786588+00:00"
+    },
+    "3vS2cAoWuiCGVp6dmN6VPR7Az7qPS6bLg4rPzCumpump": {
+      "symbol": "beer",
+      "created_at": "2026-12-21T09:41:20.974231794Z",
+      "first_seen": "2026-12-21T09:41:35.786588+00:00"
+    },
+    "EbsGtEVjBZK5oBNGq2Cw2vPJVdipdjtUPoG6dhWNrzBw": {
+      "symbol": "Nikumaru",
+      "created_at": "2026-12-21T09:41:20.628351962Z",
+      "first_seen": "2026-12-21T09:41:35.786588+00:00"
     }
   },
   "alerted": [
@@ -2788,7 +2793,6 @@
     "G7Uz9hzuCtW2Dyxip7ZjhRWk13yAkssaXsarUNetpump"
   ],
   "rejected": [
-    "58okqXoxYh1hbSgvUjHG4iNw1PekncGvAxGFRoRDpump",
     "EoKVqiDVDpEtMicxtRPjHgWXNjibNXnu8sKVC1aRShbS",
     "7EU3WvqZwQg9Awgrsgp4KqdwSYHraA8qcHtg2vzde8qM",
     "35s6bKuq1dAwD7zKdCPWadSuqykVfA78vxDwGHYrDppo",
@@ -4787,6 +4791,7 @@
     "8egr2vJQzvUeQERk9eSWhQM4GqGCLPa6199Er4orKBpf",
     "AAKwokpmiiQhULUzazMkQjGSNpHNMNRv3XAapEZS3Bjh",
     "FRj1nuxy6Uwte647hzMgRqWDguwf1fpo2FSMdYdsGCZ",
-    "4K2kJo6nP3xixWb1kx2YUFRX3Lb7WM2DiJE22cCyMFML"
+    "4K2kJo6nP3xixWb1kx2YUFRX3Lb7WM2DiJE22cCyMFML",
+    "AoAsA5oZd2cRe3efVKS16SKhhaTYVP1uCUzvFcWKye4a"
   ]
 }
