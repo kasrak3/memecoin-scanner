@@ -1530,16 +1530,6 @@
       "created_at": "2026-12-21T16:05:24.046814456Z",
       "first_seen": "2026-12-21T16:05:36.156036+00:00"
     },
-    "pzVpT9KZYQFc9aA3WRNsiRyBkiLDkYBHv1G6gNJpump": {
-      "symbol": "PUFFLO",
-      "created_at": "2026-12-21T16:05:23.080893724Z",
-      "first_seen": "2026-12-21T16:05:36.156036+00:00",
-      "confirm": {
-        "liquidity": 8953.2,
-        "market_cap": 24209,
-        "at": "2026-12-21T16:17:52.920498+00:00"
-      }
-    },
     "A2Ca2Z84eMXttsRaxqtaJxrVybKVmXQQVMXjvq5Fr2DR": {
       "symbol": "RAPEMAXX",
       "created_at": "2026-12-21T16:05:22.280166225Z",
@@ -1874,6 +1864,56 @@
       "symbol": "SI",
       "created_at": "2026-12-21T16:20:08.162142725Z",
       "first_seen": "2026-12-21T16:20:24.663180+00:00"
+    },
+    "G7XWqASAF47BAQmhKTWR6LKqfsnb4TZH8rCco7gLpump": {
+      "symbol": "LOOM",
+      "created_at": "2026-12-21T16:22:46.498047886Z",
+      "first_seen": "2026-12-21T16:22:53.542475+00:00"
+    },
+    "sNk9Dr9dMkrQ99YkzakUz8hEGJ2F1SMq8huzydipump": {
+      "symbol": "LOOM",
+      "created_at": "2026-12-21T16:22:46.00572883Z",
+      "first_seen": "2026-12-21T16:22:53.542475+00:00"
+    },
+    "HhGLW7cJogDtczehRR5ZQoyj65Cduo6uNDRdDY4oXZjz": {
+      "symbol": "BLUM",
+      "created_at": "2026-12-21T16:22:45.451202038Z",
+      "first_seen": "2026-12-21T16:22:53.542475+00:00"
+    },
+    "EExDcQNnZ3Qr2cdyvcFsgFbuTeXuL7LhjPvkMHUTpump": {
+      "symbol": "SCRVAN",
+      "created_at": "2026-12-21T16:22:45.307176487Z",
+      "first_seen": "2026-12-21T16:22:53.542475+00:00"
+    },
+    "3KhZ7w6xiJrK55cTPM2y6eoN59dM11AyPx91AwLxpump": {
+      "symbol": "FOMOCAT",
+      "created_at": "2026-12-21T16:22:42.959621023Z",
+      "first_seen": "2026-12-21T16:22:53.542475+00:00"
+    },
+    "9Liy8Ba4s1VWGqaybTTTAHfessZnUjB2Fkq6gAekpump": {
+      "symbol": "$GOAT",
+      "created_at": "2026-12-21T16:22:39.298392516Z",
+      "first_seen": "2026-12-21T16:22:53.542475+00:00"
+    },
+    "ByHtEM7wRbdX77JfnCk7YE13dSPjDb3QLVZHz2Z8pump": {
+      "symbol": "beer",
+      "created_at": "2026-12-21T16:22:36.118225653Z",
+      "first_seen": "2026-12-21T16:22:53.542475+00:00"
+    },
+    "9Ywqav6HgCGd7TVt9YD3pdtkDG3BXEM6V1fumaUWpump": {
+      "symbol": "ZLY",
+      "created_at": "2026-12-21T16:22:35.785783449Z",
+      "first_seen": "2026-12-21T16:22:53.542475+00:00"
+    },
+    "4ddQw7kDK2tUMJWoZgy7zxQcqyaGnfRNUCznmnKNpump": {
+      "symbol": "scamcat",
+      "created_at": "2026-12-21T16:22:35.63469185Z",
+      "first_seen": "2026-12-21T16:22:53.542475+00:00"
+    },
+    "EupZ27gC7VpWD9exzA1XDmXMPHYHdbwAd3MDk6SQYqrp": {
+      "symbol": "PRISMIX",
+      "created_at": "2026-12-21T16:22:33.191605504Z",
+      "first_seen": "2026-12-21T16:22:53.542475+00:00"
     }
   },
   "alerted": [
@@ -2566,7 +2606,8 @@
     "7pSkfTUMJyVmmmEJsSfbUWgRf58Y8pVqjvUvWpSCpump",
     "ELG4Q7ED2AFdSqxZmTX2yVJNcuziGiUUVb5jk9vspump",
     "G7Uz9hzuCtW2Dyxip7ZjhRWk13yAkssaXsarUNetpump",
-    "p9YZKSG1G1HQYojezLziSbooKoVh4riK3GGgqKJpump"
+    "p9YZKSG1G1HQYojezLziSbooKoVh4riK3GGgqKJpump",
+    "pzVpT9KZYQFc9aA3WRNsiRyBkiLDkYBHv1G6gNJpump"
   ],
   "rejected": [
     "F3fEfTxGhAfhkbAaxtiErdcDEMZdTrqssXbfMVKbpump",
