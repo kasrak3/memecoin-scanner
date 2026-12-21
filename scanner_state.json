@@ -1295,11 +1295,6 @@
       "created_at": "2026-12-21T06:19:04.1092213Z",
       "first_seen": "2026-12-21T06:19:19.480502+00:00"
     },
-    "F4SB8Ai82gGhEzzh4dhNUWrCkpEVV4V2n9fQV1vyP6jE": {
-      "symbol": "neuron",
-      "created_at": "2026-12-21T06:19:03.817437597Z",
-      "first_seen": "2026-12-21T06:19:19.480502+00:00"
-    },
     "AXHB2JtBTexeigud4fbSMBJaNN9zUdCg8Vpf1ttEpump": {
       "symbol": "Potato",
       "created_at": "2026-12-21T06:18:58.178237052Z",
@@ -1474,6 +1469,56 @@
       "symbol": "CHFTHL",
       "created_at": "2026-12-21T06:26:36.507409395Z",
       "first_seen": "2026-12-21T06:26:58.401753+00:00"
+    },
+    "3AWvHnA8uDyCkncEZxA864MSGD4U6UXaLEMXfYQSdWDi": {
+      "symbol": "SOUL",
+      "created_at": "2026-12-21T06:29:27.377824485Z",
+      "first_seen": "2026-12-21T06:29:32.207182+00:00"
+    },
+    "C5ox41CG7W62H5wYEqCRm6FGQJNE5ZvLTfXfCtY9PcDC": {
+      "symbol": "CICADA",
+      "created_at": "2026-12-21T06:29:26.160772046Z",
+      "first_seen": "2026-12-21T06:29:32.207182+00:00"
+    },
+    "AskgeUE8Sejr3sRM8wwZL5W6eWKVKa16kKZuc6VvAhqD": {
+      "symbol": "Cheese",
+      "created_at": "2026-12-21T06:29:24.729961384Z",
+      "first_seen": "2026-12-21T06:29:32.207182+00:00"
+    },
+    "ArWnJe3d2sfg1Uni19kyohv8fiDT6rZobuw3d5xEpump": {
+      "symbol": "chef",
+      "created_at": "2026-12-21T06:29:14.819934779Z",
+      "first_seen": "2026-12-21T06:29:32.207182+00:00"
+    },
+    "GKNUA5HAxmPWinmgfKMDFfFfCa9eqz5uUffur9mTpump": {
+      "symbol": "SOUL",
+      "created_at": "2026-12-21T06:29:14.609335274Z",
+      "first_seen": "2026-12-21T06:29:32.207182+00:00"
+    },
+    "DyjMJgRFKS9agYVMwj2MkgtifFij9SM2qrxhVGiQpump": {
+      "symbol": "sol",
+      "created_at": "2026-12-21T06:29:14.474465459Z",
+      "first_seen": "2026-12-21T06:29:32.207182+00:00"
+    },
+    "EhuuAWw9yv8KLERbZX31QgeV7oU2118wNZxvfk1opump": {
+      "symbol": "go",
+      "created_at": "2026-12-21T06:29:09.408521036Z",
+      "first_seen": "2026-12-21T06:29:32.207182+00:00"
+    },
+    "8e8V9vHbYJdpSxErorr93zFDKNMeyCNS8CVhuSi6vKj7": {
+      "symbol": "SATOSHI",
+      "created_at": "2026-12-21T06:29:07.49180494Z",
+      "first_seen": "2026-12-21T06:29:32.207182+00:00"
+    },
+    "Gr4N3NnqwoqoC6LRju2Ed5oMp4Ph2dibQ7WfM8M8pump": {
+      "symbol": "song",
+      "created_at": "2026-12-21T06:29:06.642929988Z",
+      "first_seen": "2026-12-21T06:29:32.207182+00:00"
+    },
+    "A6L9DsQyAYzqFg87FuMB6vTThZjCMdvfgVVz9ByQpump": {
+      "symbol": "SantaBall",
+      "created_at": "2026-12-21T06:29:05.919061481Z",
+      "first_seen": "2026-12-21T06:29:32.207182+00:00"
     }
   },
   "alerted": [
@@ -2168,7 +2213,6 @@
     "G7Uz9hzuCtW2Dyxip7ZjhRWk13yAkssaXsarUNetpump"
   ],
   "rejected": [
-    "DDboyCg1f5nY5YtwDvRG1hjiFr4h1zFugUeBj46PK5yw",
     "BLhhVRFnY85v87ARYAWD9UmiDAPijWSgXU6epcyc3g58",
     "D5pntiUBB9jGvUd9RkEM7QtSgaZE6EXWXtHu7KikjuKE",
     "LP5BmQ8NW3raSUjdaMetujSHvbj1vCX4Mnofvuxpump",
@@ -4167,6 +4211,7 @@
     "HUPZ4xvbnAoGjNZgG7BXkrwMm5cEzQMnpzv3qnPTFmsH",
     "G4dpm25xe6fZwU2QWiWtTEAFLUnSxDWVNfedzj88AsTW",
     "8ahhsrghsjCU9aH7KGGoVCCQc5ZEU9RgU4W1s4S8RWjT",
-    "4wZDWABVchhiGejDoomaHw3EH8bjLvgXymMTLMwFqE6e"
+    "4wZDWABVchhiGejDoomaHw3EH8bjLvgXymMTLMwFqE6e",
+    "F4SB8Ai82gGhEzzh4dhNUWrCkpEVV4V2n9fQV1vyP6jE"
   ]
 }
