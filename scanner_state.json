@@ -1,55 +1,5 @@
 {
   "pending": {
-    "4N6MsK3GUsaJHusknF1RhvrNGeoNypdtHXvnY91dpump": {
-      "symbol": "Trump",
-      "created_at": "2026-12-21T00:05:22.848174118Z",
-      "first_seen": "2026-12-21T00:05:29.692460+00:00"
-    },
-    "2iQhJHhSEtbckEW5Yjdsdb1R32YnNSCV5AzYMvmCpump": {
-      "symbol": "CHAROC",
-      "created_at": "2026-12-21T00:05:21.171097833Z",
-      "first_seen": "2026-12-21T00:05:29.692460+00:00"
-    },
-    "J1sQR7HiSkGJ18EzLDGF7XmakANEfKvwKjcMKax6vKX": {
-      "symbol": "KAYLEIGH",
-      "created_at": "2026-12-21T00:05:20.690107408Z",
-      "first_seen": "2026-12-21T00:05:29.692460+00:00"
-    },
-    "Hj7EFJV8czrsve8z8rc9k1n3dWdkiuTMUeKuaAJEpump": {
-      "symbol": "MAGADUCK",
-      "created_at": "2026-12-21T00:05:20.384575851Z",
-      "first_seen": "2026-12-21T00:05:29.692460+00:00"
-    },
-    "3M4VK7oDNQgRLj8pfh53aTnZYrCD87VAt6vn8Gufs4ho": {
-      "symbol": "ATA",
-      "created_at": "2026-12-21T00:05:17.95626429Z",
-      "first_seen": "2026-12-21T00:05:29.692460+00:00"
-    },
-    "2NYxctHUiQgvD77tRTpquLCjrECw2zYfRq82xgKKpump": {
-      "symbol": "3.96MoonB",
-      "created_at": "2026-12-21T00:05:16.615712881Z",
-      "first_seen": "2026-12-21T00:05:29.692460+00:00"
-    },
-    "DbRm81Z5vE52TUkc5ufA9hWKBuBixjjLR8Umd7Am6mCM": {
-      "symbol": "BTC-DN",
-      "created_at": "2026-12-21T00:05:14.207908313Z",
-      "first_seen": "2026-12-21T00:05:29.692460+00:00"
-    },
-    "7LAMWByUNEjk6gRfSsYv2zGaJtdBajiChCPe4FQcpump": {
-      "symbol": "DD",
-      "created_at": "2026-12-21T00:05:13.174324981Z",
-      "first_seen": "2026-12-21T00:05:29.692460+00:00"
-    },
-    "4YC98EH4Yf1g34dnWMXmhVUFbuFCfBKL2jWJnXv4QGCY": {
-      "symbol": "VXMPGR",
-      "created_at": "2026-12-21T00:05:11.468936591Z",
-      "first_seen": "2026-12-21T00:05:29.692460+00:00"
-    },
-    "HDGdNMWWikJctP5D6b4cSuakKBxRm3qPH2Du3SiRpump": {
-      "symbol": "marieanne",
-      "created_at": "2026-12-21T00:05:11.06859706Z",
-      "first_seen": "2026-12-21T00:05:29.692460+00:00"
-    },
     "Bb9VBqT5gqkUqeezjM2zFCwY7eCJGZScXgZEqVMXpump": {
       "symbol": "TUFTIANS",
       "created_at": "2026-12-21T00:07:56.167711325Z",
@@ -1228,7 +1178,12 @@
     "5TgYHUhokuBDkaX3kV9vgtrDabt9kHkdFNKJzabtpump": {
       "symbol": "SROK",
       "created_at": "2026-12-21T01:07:12.371918658Z",
-      "first_seen": "2026-12-21T01:07:22.686623+00:00"
+      "first_seen": "2026-12-21T01:07:22.686623+00:00",
+      "confirm": {
+        "liquidity": 9160.76,
+        "market_cap": 24852,
+        "at": "2026-12-21T02:06:31.966336+00:00"
+      }
     },
     "3cmcEr8Z82pbrebMXrUQtnCqPVkW6o5xHby1LtDNpump": {
       "symbol": "GROKBT",
@@ -2329,6 +2284,56 @@
       "symbol": "$BWIZ",
       "created_at": "2026-12-21T02:03:40.728682841Z",
       "first_seen": "2026-12-21T02:03:58.710483+00:00"
+    },
+    "P1GarGkAzvtBdUZ6YTvfki1VgvmzTeX8ztbU9K3pump": {
+      "symbol": "USMS",
+      "created_at": "2026-12-21T02:06:21.134790393Z",
+      "first_seen": "2026-12-21T02:06:31.966132+00:00"
+    },
+    "BeAiWtP1bxi3ghjzwVdasCoBnqTXuEG5HELFUEkApump": {
+      "symbol": "PAIN",
+      "created_at": "2026-12-21T02:06:20.413943154Z",
+      "first_seen": "2026-12-21T02:06:31.966132+00:00"
+    },
+    "4dX7a4KujUSHzFX2yFpzW1zViTtPGFiWSpUFRJHUpump": {
+      "symbol": "HANS",
+      "created_at": "2026-12-21T02:06:18.836699303Z",
+      "first_seen": "2026-12-21T02:06:31.966132+00:00"
+    },
+    "qV6h18REzPfpqCm8ZFtAR1vF4ixckAYnivNfcarpump": {
+      "symbol": "P",
+      "created_at": "2026-12-21T02:06:18.563798155Z",
+      "first_seen": "2026-12-21T02:06:31.966132+00:00"
+    },
+    "7XJbDEivt3u35iSxKaiVtynqtLRKWR2dBGHgh5uvpump": {
+      "symbol": "ch",
+      "created_at": "2026-12-21T02:06:17.849862943Z",
+      "first_seen": "2026-12-21T02:06:31.966132+00:00"
+    },
+    "R9Sn6FXKoEBBsHiX6QWc3eSkEAjySRfzYJbuXmZpump": {
+      "symbol": "Null",
+      "created_at": "2026-12-21T02:06:16.098845126Z",
+      "first_seen": "2026-12-21T02:06:31.966132+00:00"
+    },
+    "Cfc1xozmHfrnnUDawua1zWgemVrfzciR3qDaRXbMcFXe": {
+      "symbol": "ETCHED",
+      "created_at": "2026-12-21T02:06:14.682882824Z",
+      "first_seen": "2026-12-21T02:06:31.966132+00:00"
+    },
+    "25qqkEKve4T1Yfai4nwij1RVCMnGRPg3meh5LAUapump": {
+      "symbol": "CHABAN",
+      "created_at": "2026-12-21T02:06:14.486186614Z",
+      "first_seen": "2026-12-21T02:06:31.966132+00:00"
+    },
+    "6YyZVPjoVBC3b3igpuEfRaxeJqokSiTmGMqnUQCdvgZ5": {
+      "symbol": "RCL",
+      "created_at": "2026-12-21T02:06:12.931349848Z",
+      "first_seen": "2026-12-21T02:06:31.966132+00:00"
+    },
+    "Gca31QbiZ3GEzTqHTdNBDouQ5XhQ4xS9qcgmyuhjpump": {
+      "symbol": "uinhim",
+      "created_at": "2026-12-21T02:06:08.572085777Z",
+      "first_seen": "2026-12-21T02:06:31.966132+00:00"
     }
   },
   "alerted": [
