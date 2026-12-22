@@ -978,7 +978,12 @@
     "3VNFRfuKKWfzBDLV2pooUyiLBzCMxnH3a84Jz3mJUdU8": {
       "symbol": "FRESHET",
       "created_at": "2026-12-22T23:37:11.800242834Z",
-      "first_seen": "2026-12-22T23:37:32.247381+00:00"
+      "first_seen": "2026-12-22T23:37:32.247381+00:00",
+      "confirm": {
+        "liquidity": 5962.75,
+        "market_cap": 8073,
+        "at": "2026-12-22T23:48:49.022857+00:00"
+      }
     },
     "BWK5m6z9MR6GLGzSpDC4SHsRExX1emY2poE4J6FFpump": {
       "symbol": "$JSON.",
@@ -1179,6 +1184,56 @@
       "symbol": "",
       "created_at": "2026-12-22T23:46:21.087826469Z",
       "first_seen": "2026-12-22T23:46:31.614456+00:00"
+    },
+    "AZS7Vb6RzEtHWnA1xyxMDR4t9bYtstPXkZ4bmjP8pump": {
+      "symbol": "$GOAT",
+      "created_at": "2026-12-22T23:48:35.958230218Z",
+      "first_seen": "2026-12-22T23:48:49.022481+00:00"
+    },
+    "J2622pG2JAVGWqfcqczg4EPiohVZAzoZxozwhAjFpump": {
+      "symbol": "MSGA",
+      "created_at": "2026-12-22T23:48:35.50019402Z",
+      "first_seen": "2026-12-22T23:48:49.022481+00:00"
+    },
+    "HZNpoE8DgxNPSDVnCcRuhHgmZy59y6BGyXrKZ1RiJQCd": {
+      "symbol": "TONYSPIRO",
+      "created_at": "2026-12-22T23:48:34.064086229Z",
+      "first_seen": "2026-12-22T23:48:49.022481+00:00"
+    },
+    "D1CRVM6La1ppE1DYCYGav2aAtsxnYJrx7Ycmqst6pump": {
+      "symbol": "$MANEYYYY",
+      "created_at": "2026-12-22T23:48:31.141267896Z",
+      "first_seen": "2026-12-22T23:48:49.022481+00:00"
+    },
+    "Anm3YQbgMBTq7oyBQRDp9L1vckSWaJpc9aqob8vMpump": {
+      "symbol": "dogbaton",
+      "created_at": "2026-12-22T23:48:29.491434833Z",
+      "first_seen": "2026-12-22T23:48:49.022481+00:00"
+    },
+    "2qHNR72kAEUD66kXVeugkrmM9FEvRagari4LLTZEpump": {
+      "symbol": "YOYO",
+      "created_at": "2026-12-22T23:48:29.085960002Z",
+      "first_seen": "2026-12-22T23:48:49.022481+00:00"
+    },
+    "A7udPPSf9Qx6jCKjnYWwekGoiCaCLjiqLkuFRMbLpump": {
+      "symbol": "DOGE PAID",
+      "created_at": "2026-12-22T23:48:28.274032611Z",
+      "first_seen": "2026-12-22T23:48:49.022481+00:00"
+    },
+    "DySTovJZSDrq2TsnWodPnr77i3EBE8KurYKKbkdehDFq": {
+      "symbol": "MHSLCT",
+      "created_at": "2026-12-22T23:48:27.278780009Z",
+      "first_seen": "2026-12-22T23:48:49.022481+00:00"
+    },
+    "CD9tn3DP7uBLGsPSPEkJrc49pdJGsA8DEMHAUTTDpump": {
+      "symbol": "$CCOW",
+      "created_at": "2026-12-22T23:48:26.583489229Z",
+      "first_seen": "2026-12-22T23:48:49.022481+00:00"
+    },
+    "91aEUSVUSgQ63zMpCsUugjLyYgrvquzw31jYHFUhpump": {
+      "symbol": "z/miner",
+      "created_at": "2026-12-22T23:48:25.992219928Z",
+      "first_seen": "2026-12-22T23:48:49.022481+00:00"
     }
   },
   "alerted": [
