@@ -220,16 +220,6 @@
       "created_at": "2026-12-22T00:33:19.154606337Z",
       "first_seen": "2026-12-22T00:33:31.562315+00:00"
     },
-    "JCKa6XdN1KaYX17cRmFpKduAN46jNFPdm7mgfZ2E16D4": {
-      "symbol": "NVIDIA",
-      "created_at": "2026-12-22T00:33:18.931662292Z",
-      "first_seen": "2026-12-22T00:33:31.562315+00:00",
-      "confirm": {
-        "liquidity": 8566.81,
-        "market_cap": 22592,
-        "at": "2026-12-22T01:27:59.985810+00:00"
-      }
-    },
     "FSracTZRgjXUNmyK8sEy4zvoNEKFidefdhz3zch2pump": {
       "symbol": "Pilly",
       "created_at": "2026-12-22T00:33:16.334621473Z",
@@ -1494,6 +1484,56 @@
       "symbol": "",
       "created_at": "2026-12-22T01:27:44.206059888Z",
       "first_seen": "2026-12-22T01:27:59.985548+00:00"
+    },
+    "GphiadkDk7yVaMHksng2HXuV8afphMzxW9JXSAz7pump": {
+      "symbol": "COGE",
+      "created_at": "2026-12-22T01:30:17.631800537Z",
+      "first_seen": "2026-12-22T01:30:21.838581+00:00"
+    },
+    "9j2EvTG1wgjaFnbJMjNFssTnpyuWiop8xGeXZ71cpump": {
+      "symbol": "DOGE PAID",
+      "created_at": "2026-12-22T01:30:16.378458806Z",
+      "first_seen": "2026-12-22T01:30:21.838581+00:00"
+    },
+    "3Jc4pMpPzHpvGjAmuo9vyU5Q6qjLUyGKjkTstu6Jpump": {
+      "symbol": "SI",
+      "created_at": "2026-12-22T01:30:15.928338917Z",
+      "first_seen": "2026-12-22T01:30:21.838581+00:00"
+    },
+    "71CKtck8EwAdQQukJeCfUnMePnGMpPrmFNJUdoZrpump": {
+      "symbol": "ELIZABETH",
+      "created_at": "2026-12-22T01:30:15.923125677Z",
+      "first_seen": "2026-12-22T01:30:21.838581+00:00"
+    },
+    "2WrY9P2P6BpJE2n9rAmCVJNBbMar5EnLrHq1pTv6pump": {
+      "symbol": "PAIN",
+      "created_at": "2026-12-22T01:30:14.975692337Z",
+      "first_seen": "2026-12-22T01:30:21.838581+00:00"
+    },
+    "ApPG3efoQVJsuZjRU5RxVhaeVzKMpKaqVEvhAdwqpump": {
+      "symbol": "se\u00f1or p",
+      "created_at": "2026-12-22T01:30:14.86464346Z",
+      "first_seen": "2026-12-22T01:30:21.838581+00:00"
+    },
+    "2ewfd6nLaXqM2K5Cb3XMFPtegnYaL3ikBCfDGLwcdAgd": {
+      "symbol": "",
+      "created_at": "2026-12-22T01:30:13.734749248Z",
+      "first_seen": "2026-12-22T01:30:21.838581+00:00"
+    },
+    "6sx1fgbay8iVHnEqKJrgjEmHSTdMFyoAgcNj8WoZqn19": {
+      "symbol": "PILLY",
+      "created_at": "2026-12-22T01:30:10.678927087Z",
+      "first_seen": "2026-12-22T01:30:21.838581+00:00"
+    },
+    "2qURiQkEdat1KFtj16wGGXkoHpvjzPD21M5EKZpBpump": {
+      "symbol": "DOGE PAID",
+      "created_at": "2026-12-22T01:30:09.291827995Z",
+      "first_seen": "2026-12-22T01:30:21.838581+00:00"
+    },
+    "7qEdc4FaJBNfaDhuJq9ARx4dmq5nBpYKsjnK6je4iLM": {
+      "symbol": "SOLC",
+      "created_at": "2026-12-22T01:30:07.490713278Z",
+      "first_seen": "2026-12-22T01:30:21.838581+00:00"
     }
   },
   "alerted": [
@@ -2187,7 +2227,8 @@
     "ELG4Q7ED2AFdSqxZmTX2yVJNcuziGiUUVb5jk9vspump",
     "G7Uz9hzuCtW2Dyxip7ZjhRWk13yAkssaXsarUNetpump",
     "p9YZKSG1G1HQYojezLziSbooKoVh4riK3GGgqKJpump",
-    "pzVpT9KZYQFc9aA3WRNsiRyBkiLDkYBHv1G6gNJpump"
+    "pzVpT9KZYQFc9aA3WRNsiRyBkiLDkYBHv1G6gNJpump",
+    "JCKa6XdN1KaYX17cRmFpKduAN46jNFPdm7mgfZ2E16D4"
   ],
   "rejected": [
     "AUudpcv3MdCGZt19QErHdKikqPb2AZRcMiZTWDwkrwGh",
