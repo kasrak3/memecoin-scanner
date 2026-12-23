@@ -1075,11 +1075,6 @@
       "created_at": "2026-12-23T14:20:31.285504049Z",
       "first_seen": "2026-12-23T14:20:47.857548+00:00"
     },
-    "3THx8nCA2JDkKTurEqP52h91bm7qDEyf8Nwuq4F36LzB": {
-      "symbol": "ANT",
-      "created_at": "2026-12-23T14:22:57.54144563Z",
-      "first_seen": "2026-12-23T14:23:05.809445+00:00"
-    },
     "G7tA5DfqYYsj1hjeftU6bt93Kuk4KXvRVChh8Nvvpump": {
       "symbol": "ULTRA",
       "created_at": "2026-12-23T14:22:57.318987675Z",
@@ -1374,6 +1369,56 @@
       "symbol": "Agatha",
       "created_at": "2026-12-23T14:34:40.72898735Z",
       "first_seen": "2026-12-23T14:34:59.010375+00:00"
+    },
+    "65Xhf74NuKzhvyHFTR2NzmhVRPHbk6yTRmTB8SSZd6sk": {
+      "symbol": "NVIDIA",
+      "created_at": "2026-12-23T14:37:14.233433322Z",
+      "first_seen": "2026-12-23T14:37:25.249125+00:00"
+    },
+    "9GkQAXrU9pv5MZYKebHk8Kk22TYTZmGTVZXvh54e7EZ8": {
+      "symbol": "MPN",
+      "created_at": "2026-12-23T14:37:13.028100497Z",
+      "first_seen": "2026-12-23T14:37:25.249125+00:00"
+    },
+    "CBgqfqEnhm2fYetFB1WpE55RwckhS9qXzPJsWbibPjjR": {
+      "symbol": "",
+      "created_at": "2026-12-23T14:37:12.523305052Z",
+      "first_seen": "2026-12-23T14:37:25.249125+00:00"
+    },
+    "Gm5wLhuVriGQ6Li3Kcz99xNM9V49C7CNMXecqQq5ag3q": {
+      "symbol": "",
+      "created_at": "2026-12-23T14:37:12.500964989Z",
+      "first_seen": "2026-12-23T14:37:25.249125+00:00"
+    },
+    "9EZvaWgjY6yDCX99MHh1uXR4CimoVdcddNQ95YVzmoon": {
+      "symbol": "MITANO",
+      "created_at": "2026-12-23T14:37:12.405922272Z",
+      "first_seen": "2026-12-23T14:37:25.249125+00:00"
+    },
+    "672VfcbKe94Lzt61d8kAWp9LXqXcG71EHDWhUwzPpump": {
+      "symbol": "Horse",
+      "created_at": "2026-12-23T14:37:09.229683517Z",
+      "first_seen": "2026-12-23T14:37:25.249125+00:00"
+    },
+    "AY7Y3Ze9vdsovkyZ3gbyvrDNhG4becLXMythAZ1WNiZs": {
+      "symbol": "FOXV",
+      "created_at": "2026-12-23T14:37:09.124746709Z",
+      "first_seen": "2026-12-23T14:37:25.249125+00:00"
+    },
+    "A2BaZxYSVpKz3ejjPJLnw9Zd8A6Vc53XteYzXuN2HKGB": {
+      "symbol": "",
+      "created_at": "2026-12-23T14:37:05.288070137Z",
+      "first_seen": "2026-12-23T14:37:25.249125+00:00"
+    },
+    "8u4RS1L85nfw653HWVSL8am4d5CTfmSPz92ayu7XuuiP": {
+      "symbol": "PUMPC",
+      "created_at": "2026-12-23T14:37:05.174988386Z",
+      "first_seen": "2026-12-23T14:37:25.249125+00:00"
+    },
+    "5aqrk3jMuJd67MDFL4pgU6U4m4xtuZ5tiwuMH8RWmP5r": {
+      "symbol": "",
+      "created_at": "2026-12-23T14:37:05.024754496Z",
+      "first_seen": "2026-12-23T14:37:25.249125+00:00"
     }
   },
   "alerted": [
@@ -2074,7 +2119,6 @@
     "GQ7EgkvWi2KyzsyLXYNYzTqzKsoYzn6yX4GfQkVkiPSA"
   ],
   "rejected": [
-    "CmF1tqBvoNW9B1wxJNrcga6KgqJgjLzcyjU7i4eu5nN",
     "EQfvwvVpoWHLcKGniTrwzrnkSiM3WGLdcZZ7sBQh2sJt",
     "GpBBmRQhEmtaJFVNNu18Fn4BCnXVhJJQsscFh4MtjtVW",
     "8bCnHAGQEqqJvaaM1Bs4jAER5wKf1AMzqNmzA4zbHs79",
@@ -4073,6 +4117,7 @@
     "FoR9tApvG1jBRLtnHbWsFaGebd46QRgHs6BUgtHXAaxA",
     "HUYg7GgbNmfav4uomdURYa47HbazhfZ5v5xnXqmPRnTN",
     "G9SDyxbxNkYZWqV9U7gsPoX4U4n9KRg18pdeaF95jbJC",
-    "8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump"
+    "8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump",
+    "3THx8nCA2JDkKTurEqP52h91bm7qDEyf8Nwuq4F36LzB"
   ]
 }
