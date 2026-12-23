@@ -1,55 +1,5 @@
 {
   "pending": {
-    "59nTy71z1wMVY8KVqdcnp9J7awCMtHgVMmaJfxpkpump": {
-      "symbol": "cok",
-      "created_at": "2026-12-23T09:20:01.394683467Z",
-      "first_seen": "2026-12-23T09:20:05.941009+00:00"
-    },
-    "9A6XcRTMJZpT5UAFJvZS1U1mARbrZHdoVPacBj8EcfGv": {
-      "symbol": "Mememas",
-      "created_at": "2026-12-23T09:20:00.245796875Z",
-      "first_seen": "2026-12-23T09:20:05.941009+00:00"
-    },
-    "BaNNmvbZMprVub1xTjDSUuKu7SqWgc3HiAGfPiXYpump": {
-      "symbol": "$HZCN",
-      "created_at": "2026-12-23T09:19:57.054887198Z",
-      "first_seen": "2026-12-23T09:20:05.941009+00:00"
-    },
-    "G88RKQxjp4vuzjGBBhTiATW751pGTQYJgEpmGuXxhxVv": {
-      "symbol": "lml",
-      "created_at": "2026-12-23T09:19:53.910314417Z",
-      "first_seen": "2026-12-23T09:20:05.941009+00:00"
-    },
-    "GxYznNbXK95XAKwByCnB9RrJ7xLBtHmpNYgbKBEDpump": {
-      "symbol": "GH0ST",
-      "created_at": "2026-12-23T09:19:52.496955851Z",
-      "first_seen": "2026-12-23T09:20:05.941009+00:00"
-    },
-    "GzYpbbod5T53cZByL39bk5iQsRw8t5eYBFLAfmkLv4Gh": {
-      "symbol": "ELEPHANT",
-      "created_at": "2026-12-23T09:19:47.38798075Z",
-      "first_seen": "2026-12-23T09:20:05.941009+00:00"
-    },
-    "77R6EtM1ZwvXv7BCcf1szvTVNZf1VRKQvbEhm3sjQRiH": {
-      "symbol": "",
-      "created_at": "2026-12-23T09:19:44.186416719Z",
-      "first_seen": "2026-12-23T09:20:05.941009+00:00"
-    },
-    "BdCCDyZUMSV3XhKb52fdpnn16Qrf5VtgDmA9SphSpump": {
-      "symbol": "20267",
-      "created_at": "2026-12-23T09:19:40.139389369Z",
-      "first_seen": "2026-12-23T09:20:05.941009+00:00"
-    },
-    "6jgD6tu3xYV4Hr5XiuoMAJxQy2ufCfM88fXMzHixpump": {
-      "symbol": "cok",
-      "created_at": "2026-12-23T09:19:37.326973934Z",
-      "first_seen": "2026-12-23T09:20:05.941009+00:00"
-    },
-    "8BeamHLt58Pi5tuZmdmn4KJhMakcG2oRMGdfbD9zpump": {
-      "symbol": "PEPINA",
-      "created_at": "2026-12-23T09:19:36.86649741Z",
-      "first_seen": "2026-12-23T09:20:05.941009+00:00"
-    },
     "Ed1Wt3bi7W8ys9CrohxSBRDCmdMMmwVMqfzogEeopump": {
       "symbol": "LaMisery",
       "created_at": "2026-12-23T09:22:32.02964694Z",
@@ -1738,7 +1688,12 @@
     "32xwe7CZNfewoeu2ci7Kkpa7uCux5Qgj3poLiJUKpump": {
       "symbol": "Tori",
       "created_at": "2026-12-23T10:51:03.262838912Z",
-      "first_seen": "2026-12-23T10:51:12.865990+00:00"
+      "first_seen": "2026-12-23T10:51:12.865990+00:00",
+      "confirm": {
+        "liquidity": 7473.54,
+        "market_cap": 17369,
+        "at": "2026-12-23T11:22:37.810013+00:00"
+      }
     },
     "9bzUFwem8Eg5f96j765sm8vtSdWA4QmEbi26gq1GQcqp": {
       "symbol": "$ZU",
@@ -2319,6 +2274,56 @@
       "symbol": "FLIP",
       "created_at": "2026-12-23T11:19:30.311536727Z",
       "first_seen": "2026-12-23T11:20:01.186365+00:00"
+    },
+    "GkJvH4Rmpy8iwakqDzfmXDMSJA3xqUK4hQAs6FZApump": {
+      "symbol": "song",
+      "created_at": "2026-12-23T11:22:31.022806002Z",
+      "first_seen": "2026-12-23T11:22:37.809574+00:00"
+    },
+    "BPm5isZZseedmcaumNmeoyZuPSYbTjLTNbJctfcxqyyH": {
+      "symbol": "M&C",
+      "created_at": "2026-12-23T11:22:28.471776105Z",
+      "first_seen": "2026-12-23T11:22:37.809574+00:00"
+    },
+    "6Hb2fGbqxczFpLuiaxPCU63kMTmWxu7H6V6Y8i56AR4t": {
+      "symbol": "M&C",
+      "created_at": "2026-12-23T11:22:27.541277051Z",
+      "first_seen": "2026-12-23T11:22:37.809574+00:00"
+    },
+    "9SjoTW8zbGd7uTwnbr2dhdKK4wg491uDDQ4iL4egr7xU": {
+      "symbol": "M&C",
+      "created_at": "2026-12-23T11:22:26.311774565Z",
+      "first_seen": "2026-12-23T11:22:37.809574+00:00"
+    },
+    "DgC5Axq3Kwmx62tstCrXDPkVZYyt7mjCXhDf5XEz6QFN": {
+      "symbol": "M&C",
+      "created_at": "2026-12-23T11:22:25.328600353Z",
+      "first_seen": "2026-12-23T11:22:37.809574+00:00"
+    },
+    "DnLYY2UUPAXp7aLk2hqVf6tfpKL7eEdThb9ooFpypump": {
+      "symbol": "what?",
+      "created_at": "2026-12-23T11:22:24.966919584Z",
+      "first_seen": "2026-12-23T11:22:37.809574+00:00"
+    },
+    "9ejYk18viVHy6RVsMXunu4cgoSDxCVbADfh7FSBkpump": {
+      "symbol": "CHAROC",
+      "created_at": "2026-12-23T11:22:24.963673807Z",
+      "first_seen": "2026-12-23T11:22:37.809574+00:00"
+    },
+    "GLfJZKSqot78bsDxfro7vWcphHLKyvxPBsxivt9dqnBS": {
+      "symbol": "M&C",
+      "created_at": "2026-12-23T11:22:24.476269059Z",
+      "first_seen": "2026-12-23T11:22:37.809574+00:00"
+    },
+    "4xAmESekngYjshxgnT5aKpiNa2VqNMP2BFDYVfn39Nyt": {
+      "symbol": "ELK",
+      "created_at": "2026-12-23T11:22:22.559199219Z",
+      "first_seen": "2026-12-23T11:22:37.809574+00:00"
+    },
+    "Gjfivy8q5utPBiVfmMzUfrMZZ3XeLCKDKM1WioPU6FYw": {
+      "symbol": "uglyaa",
+      "created_at": "2026-12-23T11:22:20.910453489Z",
+      "first_seen": "2026-12-23T11:22:37.809574+00:00"
     }
   },
   "alerted": [
