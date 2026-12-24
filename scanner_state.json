@@ -1,55 +1,5 @@
 {
   "pending": {
-    "4kpGnmnfRe2WrtwFyxMUHxsMtHNSZK8P4hUX6Y6EsroG": {
-      "symbol": "ZEC-UP",
-      "created_at": "2026-12-24T04:25:32.506635403Z",
-      "first_seen": "2026-12-24T04:25:36.796702+00:00"
-    },
-    "5FXuUVU5u6Zw3yWcFioUbQ3NvUY4k3ZKEYCnH8Vbpump": {
-      "symbol": "mmrich",
-      "created_at": "2026-12-24T04:25:32.214380017Z",
-      "first_seen": "2026-12-24T04:25:36.796702+00:00"
-    },
-    "F5iYxpY4YnBBNhxCBoHXLbApdPHZFVqHyBPxBWeUpump": {
-      "symbol": "doge",
-      "created_at": "2026-12-24T04:25:31.101688304Z",
-      "first_seen": "2026-12-24T04:25:36.796702+00:00"
-    },
-    "Bzj1o6SsSVjwxYeowYD6LoGD91QBM7CWHNZR1n4m8QgG": {
-      "symbol": "ETH-UP",
-      "created_at": "2026-12-24T04:25:29.569827772Z",
-      "first_seen": "2026-12-24T04:25:36.796702+00:00"
-    },
-    "6EZNyqPQBjbKzPq9Yd9WdnRPkqHfBs9PMshLdhFGpump": {
-      "symbol": "sharehold",
-      "created_at": "2026-12-24T04:25:29.538041871Z",
-      "first_seen": "2026-12-24T04:25:36.796702+00:00"
-    },
-    "AeGmD1bFqcqrmJ5A8kzNxrGZ7vsd3CgrEwHHXiL64gkA": {
-      "symbol": "DUCKS",
-      "created_at": "2026-12-24T04:25:29.03311493Z",
-      "first_seen": "2026-12-24T04:25:36.796702+00:00"
-    },
-    "C6zvZ8GnxmqRbQb6X1psiYzHa8xaK9D33KMwSRQtpump": {
-      "symbol": "CANCERGPT",
-      "created_at": "2026-12-24T04:25:28.967847022Z",
-      "first_seen": "2026-12-24T04:25:36.796702+00:00"
-    },
-    "FwDyhR8fupquACBTJcEgtCq3DqXW39sma9Wd2yqhpump": {
-      "symbol": "CANCERGPT",
-      "created_at": "2026-12-24T04:25:27.519260729Z",
-      "first_seen": "2026-12-24T04:25:36.796702+00:00"
-    },
-    "Dqe7u5ZQv27ZiAT1MpVyghxTueFaX1EtqKzDnSDqpump": {
-      "symbol": "merry",
-      "created_at": "2026-12-24T04:25:26.726316999Z",
-      "first_seen": "2026-12-24T04:25:36.796702+00:00"
-    },
-    "DpPHTGfp6kJQFi4rqo9Vv1PAseyNAtG7x4ffZfJbpump": {
-      "symbol": "SXSN",
-      "created_at": "2026-12-24T04:25:26.709764112Z",
-      "first_seen": "2026-12-24T04:25:36.796702+00:00"
-    },
     "55dJH7bACXja2aE9x6u2fjp6fVip8tAvBu2XA2aDsFbh": {
       "symbol": "DERFO",
       "created_at": "2026-12-24T04:28:35.291886242Z",
@@ -633,7 +583,12 @@
     "5xYELjGTtHWrLimrgmDmF2gfDbRosBLykxKU5PuBVSey": {
       "symbol": "SI",
       "created_at": "2026-12-24T06:13:50.336015433Z",
-      "first_seen": "2026-12-24T06:14:04.300485+00:00"
+      "first_seen": "2026-12-24T06:14:04.300485+00:00",
+      "confirm": {
+        "liquidity": 9645,
+        "market_cap": 22081,
+        "at": "2026-12-24T06:25:52.688869+00:00"
+      }
     },
     "12LeFxQcoaBaDmXd7ZFAy5qFyt1vprnWxtbCnJgnh4Gz": {
       "symbol": "CAT",
@@ -849,6 +804,56 @@
       "symbol": "DICE",
       "created_at": "2026-12-24T06:23:06.403628274Z",
       "first_seen": "2026-12-24T06:23:28.399925+00:00"
+    },
+    "DH9wwXsgeqrsPm7rNzbk4E3Y9oTEgmDNkEenkJ8nrXwX": {
+      "symbol": "LADYBUG",
+      "created_at": "2026-12-24T06:25:47.631675144Z",
+      "first_seen": "2026-12-24T06:25:52.688524+00:00"
+    },
+    "8Kr18KCYgurRQuxqoTLcZUJF87eKT5939vv9r8dMpump": {
+      "symbol": "ch",
+      "created_at": "2026-12-24T06:25:47.09687426Z",
+      "first_seen": "2026-12-24T06:25:52.688524+00:00"
+    },
+    "CbqxeXiDc2oP9nKh4AhqSb7iu8TmUGtGiFAdhbLxpump": {
+      "symbol": "Anon",
+      "created_at": "2026-12-24T06:25:44.870075225Z",
+      "first_seen": "2026-12-24T06:25:52.688524+00:00"
+    },
+    "CcJ6Xhf2csG6cK9KVXtDAhB7fqGb9YuyfnBkc6uQySEd": {
+      "symbol": "FCR",
+      "created_at": "2026-12-24T06:25:44.685799553Z",
+      "first_seen": "2026-12-24T06:25:52.688524+00:00"
+    },
+    "5h5uuEiC4KSFhybdgbxRS5Lv9Z4rnizBLJLQrYXvK7X8": {
+      "symbol": "ARHPPY",
+      "created_at": "2026-12-24T06:25:44.461408067Z",
+      "first_seen": "2026-12-24T06:25:52.688524+00:00"
+    },
+    "6xQ5idHSWu4yhzoMip3KDaUpD2swLHMkNA1RaY7ZDoDr": {
+      "symbol": "OWP",
+      "created_at": "2026-12-24T06:25:40.537684743Z",
+      "first_seen": "2026-12-24T06:25:52.688524+00:00"
+    },
+    "5nm3QcYzyhcd9EC4XfDqC6w8TyFF7PdEdpdNRp3V19Za": {
+      "symbol": "FOX",
+      "created_at": "2026-12-24T06:25:33.644465052Z",
+      "first_seen": "2026-12-24T06:25:52.688524+00:00"
+    },
+    "BbEnBhu9xBA6RtTiXqndKaTRuaUfKAQZAefvsGFBpump": {
+      "symbol": "666",
+      "created_at": "2026-12-24T06:25:32.802287868Z",
+      "first_seen": "2026-12-24T06:25:52.688524+00:00"
+    },
+    "7c3TAg846yUFxwUmAAnWPjWaFpNDXLqYgSUyDd47pyV7": {
+      "symbol": "ROCKET",
+      "created_at": "2026-12-24T06:25:32.3448384Z",
+      "first_seen": "2026-12-24T06:25:52.688524+00:00"
+    },
+    "49K2xuK1bmZQ3GRKxePUFEGuu9S38NHbcDL3ZG1fgVVm": {
+      "symbol": "MOUSE",
+      "created_at": "2026-12-24T06:25:30.803047176Z",
+      "first_seen": "2026-12-24T06:25:52.688524+00:00"
     }
   },
   "alerted": [
