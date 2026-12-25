@@ -1,55 +1,5 @@
 {
   "pending": {
-    "5TjwARjT4cu4hbZsoPu5gqmmzBfGgAw38otWiwDQ8NGg": {
-      "symbol": "BAT",
-      "created_at": "2026-12-25T16:33:25.865244736Z",
-      "first_seen": "2026-12-25T16:33:34.732766+00:00"
-    },
-    "5an5DEYHBLdbg7GVwxTFi1muL5WiYT7i6WC56pBupump": {
-      "symbol": "X-MASS",
-      "created_at": "2026-12-25T16:33:25.664745377Z",
-      "first_seen": "2026-12-25T16:33:34.732766+00:00"
-    },
-    "2AEfN2hDJFsV3mgynGdvtHponubSdSnfaGx1FpwUacBH": {
-      "symbol": "DRAUS",
-      "created_at": "2026-12-25T16:33:25.133184287Z",
-      "first_seen": "2026-12-25T16:33:34.732766+00:00"
-    },
-    "5ygjEqXTekoHvaJwxWBEQnQ1VK97bx7XWRW2966fpump": {
-      "symbol": "Archer",
-      "created_at": "2026-12-25T16:33:24.439273369Z",
-      "first_seen": "2026-12-25T16:33:34.732766+00:00"
-    },
-    "8wgjvdH9s4JiKEvfdYHCZ1qHFtErAk2iG1jWGL9Y4cBC": {
-      "symbol": "ZEC-DN",
-      "created_at": "2026-12-25T16:33:24.033133077Z",
-      "first_seen": "2026-12-25T16:33:34.732766+00:00"
-    },
-    "CPhozz2sLNFzhhbRwma6AaZe7g83xermjF4LxiDjpump": {
-      "symbol": "TWO",
-      "created_at": "2026-12-25T16:33:22.554476227Z",
-      "first_seen": "2026-12-25T16:33:34.732766+00:00"
-    },
-    "2HxoVXPgz5SkdkuWQFYhCNy6h1FarKbMJTwfUV6dpump": {
-      "symbol": "BetOnBlak",
-      "created_at": "2026-12-25T16:33:18.059370427Z",
-      "first_seen": "2026-12-25T16:33:34.732766+00:00"
-    },
-    "6dWoHs5grgX5q4GizS4G6jjFT2aMqhVEpqRdigEgrEDd": {
-      "symbol": "",
-      "created_at": "2026-12-25T16:33:17.137581306Z",
-      "first_seen": "2026-12-25T16:33:34.732766+00:00"
-    },
-    "G1iU1Mwq3ckuBKJDoHYFkEvdGxHuG3Awi8KXS6Lkcnu1": {
-      "symbol": "POTTER",
-      "created_at": "2026-12-25T16:33:17.08683439Z",
-      "first_seen": "2026-12-25T16:33:34.732766+00:00"
-    },
-    "GC4wSxQf8nPbsysmRNYdUe2SHUdVBwzPSSiTgP16PuyK": {
-      "symbol": "REPL",
-      "created_at": "2026-12-25T16:33:15.489493281Z",
-      "first_seen": "2026-12-25T16:33:34.732766+00:00"
-    },
     "DB732hZXpqtFqaz7Rk2WZ1ac5cr3cpHviV8ueovdpump": {
       "symbol": "BRAINROT",
       "created_at": "2026-12-25T16:36:05.692681496Z",
@@ -1633,7 +1583,12 @@
     "BDsRoDNvjS2pCump26xbsdp7gwGeHCBJw54RZ5avpump": {
       "symbol": "SJELLY",
       "created_at": "2026-12-25T17:59:28.122292531Z",
-      "first_seen": "2026-12-25T17:59:42.380131+00:00"
+      "first_seen": "2026-12-25T17:59:42.380131+00:00",
+      "confirm": {
+        "liquidity": 13627.73,
+        "market_cap": 45674,
+        "at": "2026-12-25T18:33:38.029238+00:00"
+      }
     },
     "8j7Ub58DXRiU7hhB65wYeZat5RqCQ6vjdM4ZKE24pump": {
       "symbol": "RUG",
@@ -2254,6 +2209,56 @@
       "symbol": "RABBIT",
       "created_at": "2026-12-25T18:30:49.864821422Z",
       "first_seen": "2026-12-25T18:31:02.808111+00:00"
+    },
+    "29BXjDaARxpJox2KNg9YrkMuo29AL5Yhu9ZXrgsnpump": {
+      "symbol": "KIM",
+      "created_at": "2026-12-25T18:33:27.44670993Z",
+      "first_seen": "2026-12-25T18:33:38.028902+00:00"
+    },
+    "7K436Rf7CUpVCU7wjQfwXWdgBEfy6TK5mRLz9cpypump": {
+      "symbol": "HB JESUS",
+      "created_at": "2026-12-25T18:33:26.059874281Z",
+      "first_seen": "2026-12-25T18:33:38.028902+00:00"
+    },
+    "BiT5k8zcyet4SduUJ8gw7aXpVcmbNMmCaE65YNGv2Yb4": {
+      "symbol": "Datacat",
+      "created_at": "2026-12-25T18:33:24.391120494Z",
+      "first_seen": "2026-12-25T18:33:38.028902+00:00"
+    },
+    "HVyEJB4qhgnoeh64J38wQvK6aC8S89MHLjaQqNirfkQa": {
+      "symbol": "SE44",
+      "created_at": "2026-12-25T18:33:20.105232973Z",
+      "first_seen": "2026-12-25T18:33:38.028902+00:00"
+    },
+    "8adPHu9ZQ54L5WjFSvoS3baDaesqoWQK5m8vAAbNLBaF": {
+      "symbol": "MONSTER",
+      "created_at": "2026-12-25T18:33:18.815264417Z",
+      "first_seen": "2026-12-25T18:33:38.028902+00:00"
+    },
+    "J3kfpv2egQJhzkTkmXNfqQxcuBBNBA4UgDjbG4HGP526": {
+      "symbol": "CC",
+      "created_at": "2026-12-25T18:33:17.829708138Z",
+      "first_seen": "2026-12-25T18:33:38.028902+00:00"
+    },
+    "BjFpaEJgd3EffRr5XkqrKVRxP82dfhbq835sg1mNpump": {
+      "symbol": "WEIRDCAT",
+      "created_at": "2026-12-25T18:33:15.408899487Z",
+      "first_seen": "2026-12-25T18:33:38.028902+00:00"
+    },
+    "yBcvKBZMJa41163U145V9N2J3Tcg6b3FtuJfBtTJrVR": {
+      "symbol": "FUCKED",
+      "created_at": "2026-12-25T18:33:15.262986851Z",
+      "first_seen": "2026-12-25T18:33:38.028902+00:00"
+    },
+    "FDTUtu3Xq2xqmyrqsYGp8Fp7R2uorQsXHormdxuHpump": {
+      "symbol": "BERNARD",
+      "created_at": "2026-12-25T18:33:10.727726512Z",
+      "first_seen": "2026-12-25T18:33:38.028902+00:00"
+    },
+    "3hxCr4p1ptCtheghFMUBGdBXULYPWaCuLp9tnHMQnQ7d": {
+      "symbol": "FENAUX",
+      "created_at": "2026-12-25T18:33:10.700224927Z",
+      "first_seen": "2026-12-25T18:33:38.028902+00:00"
     }
   },
   "alerted": [
