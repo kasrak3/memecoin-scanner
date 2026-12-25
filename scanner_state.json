@@ -1,50 +1,5 @@
 {
   "pending": {
-    "FFji4kop99BRre82hpvKFGnHcyBo9p8fCSFrp7fgpump": {
-      "symbol": "ZCAT",
-      "created_at": "2026-12-25T17:02:16.505788938Z",
-      "first_seen": "2026-12-25T17:02:23.939631+00:00"
-    },
-    "D1phXWhYyvcp3YrwJEL9mQvf4XCueFN3WSeszBAJpump": {
-      "symbol": "WHALE",
-      "created_at": "2026-12-25T17:02:14.862139354Z",
-      "first_seen": "2026-12-25T17:02:23.939631+00:00"
-    },
-    "7yoi6kDx35EDQR4FGAoZT8v81xGUCVFes1P6MRHhoFbE": {
-      "symbol": "FENAR",
-      "created_at": "2026-12-25T17:02:14.084349323Z",
-      "first_seen": "2026-12-25T17:02:23.939631+00:00"
-    },
-    "2PPqptg6jtDXaCyiCBMceqmp2291trqaGeMPJ7oYpump": {
-      "symbol": "INU\u2122",
-      "created_at": "2026-12-25T17:02:11.178842117Z",
-      "first_seen": "2026-12-25T17:02:23.939631+00:00"
-    },
-    "5tPxjqSj7JtDHJKW2JSeqHUKdTtCNRtxkNs7zG3Ypump": {
-      "symbol": "PeterGriff",
-      "created_at": "2026-12-25T17:02:08.847128824Z",
-      "first_seen": "2026-12-25T17:02:23.939631+00:00"
-    },
-    "G4bF9Fk13gLALg5i4ixf4YwD1GJxCEdgCEE5Xfphpump": {
-      "symbol": "GJELLY",
-      "created_at": "2026-12-25T17:02:07.045042026Z",
-      "first_seen": "2026-12-25T17:02:23.939631+00:00"
-    },
-    "DbcRBBWpWq1XdB6vgPyZf35MT9qDwHryJ5NPJzYfpump": {
-      "symbol": "TAPP",
-      "created_at": "2026-12-25T17:02:06.853126092Z",
-      "first_seen": "2026-12-25T17:02:23.939631+00:00"
-    },
-    "2uikJQFBcCDctBthUBcQjnZxHgS1MeQzirMZpGozpump": {
-      "symbol": "fg",
-      "created_at": "2026-12-25T17:02:06.667123165Z",
-      "first_seen": "2026-12-25T17:02:23.939631+00:00"
-    },
-    "6jAJdUM6rucX1sroK6pENitr9GWA92T4Lh7D9FjHpump": {
-      "symbol": "SATINU",
-      "created_at": "2026-12-25T17:02:06.377973136Z",
-      "first_seen": "2026-12-25T17:02:23.939631+00:00"
-    },
     "33zKTWSEwJwZ1895AHLYAunfLR7QfCt8YDpUpnN8Y2sM": {
       "symbol": "SPIDER",
       "created_at": "2026-12-25T17:04:54.786102971Z",
@@ -1743,7 +1698,12 @@
     "FDTUtu3Xq2xqmyrqsYGp8Fp7R2uorQsXHormdxuHpump": {
       "symbol": "BERNARD",
       "created_at": "2026-12-25T18:33:10.727726512Z",
-      "first_seen": "2026-12-25T18:33:38.028902+00:00"
+      "first_seen": "2026-12-25T18:33:38.028902+00:00",
+      "confirm": {
+        "liquidity": 8548.04,
+        "market_cap": 21323,
+        "at": "2026-12-25T19:04:50.660844+00:00"
+      }
     },
     "3hxCr4p1ptCtheghFMUBGdBXULYPWaCuLp9tnHMQnQ7d": {
       "symbol": "FENAUX",
@@ -2299,6 +2259,56 @@
       "symbol": "Unclvxr",
       "created_at": "2026-12-25T19:02:03.071789935Z",
       "first_seen": "2026-12-25T19:02:14.542954+00:00"
+    },
+    "5eL3yGCjVxzmDBHPaAZehHrNWg77F1gr18J4q3Da1ign": {
+      "symbol": "MGOAT",
+      "created_at": "2026-12-25T19:04:40.89491356Z",
+      "first_seen": "2026-12-25T19:04:50.660510+00:00"
+    },
+    "2cwAgManpqjKepjGnf5118qTUKuUcvNpc2ouhMXZpump": {
+      "symbol": "yikersisland",
+      "created_at": "2026-12-25T19:04:40.580254526Z",
+      "first_seen": "2026-12-25T19:04:50.660510+00:00"
+    },
+    "3wRHmCbG5yrHMTWSpj672s81mNK4QWRw8JRpwFChpump": {
+      "symbol": "HOLD",
+      "created_at": "2026-12-25T19:04:40.392799403Z",
+      "first_seen": "2026-12-25T19:04:50.660510+00:00"
+    },
+    "GUNShZ187fuGKnps1irt5z4m7ZofaGg1gNGrcznTpump": {
+      "symbol": "Snape",
+      "created_at": "2026-12-25T19:04:40.213338544Z",
+      "first_seen": "2026-12-25T19:04:50.660510+00:00"
+    },
+    "694wc5J73a1mzhZo7L8DArFTT6TUug7WcCQbFzuapump": {
+      "symbol": "song",
+      "created_at": "2026-12-25T19:04:39.318450892Z",
+      "first_seen": "2026-12-25T19:04:50.660510+00:00"
+    },
+    "AU7R581gz1YPMb5FGpNu6wyv7hoEXSycGwKMnjCNQ4tg": {
+      "symbol": "LLAMA",
+      "created_at": "2026-12-25T19:04:38.226148454Z",
+      "first_seen": "2026-12-25T19:04:50.660510+00:00"
+    },
+    "6BiCZozPQyrcZKoaDq4AvPwZt2g7ZgHVNWieBh8kpump": {
+      "symbol": "PEPEMAS",
+      "created_at": "2026-12-25T19:04:37.915022712Z",
+      "first_seen": "2026-12-25T19:04:50.660510+00:00"
+    },
+    "E8AXUjTCL34PqE62murLxnAp2ZdKE95FitNuVs31pump": {
+      "symbol": "CHRISTMAS",
+      "created_at": "2026-12-25T19:04:37.232439427Z",
+      "first_seen": "2026-12-25T19:04:50.660510+00:00"
+    },
+    "HdVAhtpvE4j1Bin8fzwwrf1t598ArW4ixdydGmKhpump": {
+      "symbol": "Christmas",
+      "created_at": "2026-12-25T19:04:36.46597618Z",
+      "first_seen": "2026-12-25T19:04:50.660510+00:00"
+    },
+    "GGrEwJ5H973DwPkSVs3165bvFmTEgQ1ZSqjAJdMXpump": {
+      "symbol": "Christmas",
+      "created_at": "2026-12-25T19:04:36.126992515Z",
+      "first_seen": "2026-12-25T19:04:50.660510+00:00"
     }
   },
   "alerted": [
