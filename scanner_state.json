@@ -1560,11 +1560,6 @@
       "created_at": "2026-12-26T22:49:00.807565291Z",
       "first_seen": "2026-12-26T22:49:15.161050+00:00"
     },
-    "9SumYmmDdphmykv2EcEfMFhvwUUEEjoiScybYbgypToZ": {
-      "symbol": "FORK",
-      "created_at": "2026-12-26T22:49:00.491724074Z",
-      "first_seen": "2026-12-26T22:49:15.161050+00:00"
-    },
     "EUKL8GcWMAhrnN37cbFufPdwY3enwaa3KEF6DjhPSn6P": {
       "symbol": "STONKS",
       "created_at": "2026-12-26T22:49:00.377343306Z",
@@ -1620,19 +1615,9 @@
       "created_at": "2026-12-26T22:51:23.440164768Z",
       "first_seen": "2026-12-26T22:51:38.460173+00:00"
     },
-    "HwqSZ1i1z3du1D93T1DcTNVqyucMh73zvu6FHLUHtC7y": {
-      "symbol": "Memecoin",
-      "created_at": "2026-12-26T22:53:56.47348585Z",
-      "first_seen": "2026-12-26T22:54:03.416172+00:00"
-    },
     "DTzfAMZPgSiWSNAL5u5xpqXtDSK4wE7rX9d7cHd2pump": {
       "symbol": "Memecoin",
       "created_at": "2026-12-26T22:53:56.275041672Z",
-      "first_seen": "2026-12-26T22:54:03.416172+00:00"
-    },
-    "DVpRZG7Fmc7TSpMV7Gvonn7CchoK92aUAFE3gt7Dpump": {
-      "symbol": "Memecoin",
-      "created_at": "2026-12-26T22:53:55.376548769Z",
       "first_seen": "2026-12-26T22:54:03.416172+00:00"
     },
     "7oenCNjKXh5V8rnt8Putk3HubxmfTh26K2rwwFn6pump": {
@@ -1919,6 +1904,56 @@
       "symbol": "goldinu",
       "created_at": "2026-12-26T23:05:55.362786745Z",
       "first_seen": "2026-12-26T23:06:12.614530+00:00"
+    },
+    "J2sTV6XADapwm8pCkXHsQtRjaiDZ1hadSAGBB9WWpump": {
+      "symbol": "CHIMP",
+      "created_at": "2026-12-26T23:08:32.454111571Z",
+      "first_seen": "2026-12-26T23:08:41.742228+00:00"
+    },
+    "3SqQPT7GhY1cVvvBdVepuQEeHoAYPp356aWpR2brpump": {
+      "symbol": "67%",
+      "created_at": "2026-12-26T23:08:32.316913122Z",
+      "first_seen": "2026-12-26T23:08:41.742228+00:00"
+    },
+    "4hPDa6WUeLh1oyem5yLyvPZKc58YcvEdVwY5XorKs2o7": {
+      "symbol": "MPN",
+      "created_at": "2026-12-26T23:08:30.302014733Z",
+      "first_seen": "2026-12-26T23:08:41.742228+00:00"
+    },
+    "9EKJdu8prVCtsNf8rPuyPJ9yRWFnacassbY7UYq195Da": {
+      "symbol": "3DDAMIEN",
+      "created_at": "2026-12-26T23:08:29.403090345Z",
+      "first_seen": "2026-12-26T23:08:41.742228+00:00"
+    },
+    "79xvbEiuuKhxS5if9m9ah37BDb1G8Dxkf2he5hHuzLA3": {
+      "symbol": "",
+      "created_at": "2026-12-26T23:08:28.862846109Z",
+      "first_seen": "2026-12-26T23:08:41.742228+00:00"
+    },
+    "7aCHuG1h126gmiwyCY9sMQQjuLe48oKTXDwdpr6apump": {
+      "symbol": "x",
+      "created_at": "2026-12-26T23:08:28.754235778Z",
+      "first_seen": "2026-12-26T23:08:41.742228+00:00"
+    },
+    "4k7spDMfggpQ98bGEhbCaj4ozYPZx9z3mL3CARt8Bfpt": {
+      "symbol": "Floo",
+      "created_at": "2026-12-26T23:08:28.384307377Z",
+      "first_seen": "2026-12-26T23:08:41.742228+00:00"
+    },
+    "HPtyH61JvFGxckEnd5NPReSo2izUJesq6JwqEPXNpump": {
+      "symbol": "GTA 6",
+      "created_at": "2026-12-26T23:08:28.007158057Z",
+      "first_seen": "2026-12-26T23:08:41.742228+00:00"
+    },
+    "BQkZrbCjVPG9vA4gagGeRq29LTnoPpSs1tdB1tPFpump": {
+      "symbol": "goldinu",
+      "created_at": "2026-12-26T23:08:27.746400505Z",
+      "first_seen": "2026-12-26T23:08:41.742228+00:00"
+    },
+    "FxvFt5gw4uyDhZ6dwge6R4SYXKR5pbu8UuJ8xmhSpump": {
+      "symbol": "2027",
+      "created_at": "2026-12-26T23:08:25.983751554Z",
+      "first_seen": "2026-12-26T23:08:41.742228+00:00"
     }
   },
   "alerted": [
@@ -2626,9 +2661,6 @@
     "HkmZybDBszf9h96ZzaXsqDZF2Pj8GA1TowwpTjbKCNDR"
   ],
   "rejected": [
-    "8cZnXEV6c8QwQ47SsfDwmgauzbatnt9x4pQ8LCiHVUnk",
-    "AgpNkxGJ53t8qAKbTQY1tTPAaTpS4egFj2o7ooraAiVi",
-    "DdiLg6XJSiSDYHpPMGFFK5JaGDoJcdD2rHvbYntpump",
     "DUBss3U3zixqbDW9sWZP6it8chDWpsLFU9kW8QdwmBks",
     "EzwSjq9QmWEbhjKRtCVL7BuJx36SxLMhDvGCHNfF37gv",
     "8WbGtXbT4vSbdjtbZJRuXKaxzXcnrJKzZy8s59Lgpump",
@@ -4625,6 +4657,9 @@
     "AWpFe2b8p48oea15CWU8DrDeKpgGDrgMT1839NqQEQ98",
     "HA8M6i4zD8h1f7KgdoiGGAunuUWmQ4sENx9YqhPJXT8j",
     "4sgBdsRrhzJWtSVwHnrYnuixsn6EHgH8XVdSxkG3pump",
-    "Ce9Wrb9RkaePLN6W8zZJg4yfN5p5KU9c75QCLg8Nddx9"
+    "Ce9Wrb9RkaePLN6W8zZJg4yfN5p5KU9c75QCLg8Nddx9",
+    "9SumYmmDdphmykv2EcEfMFhvwUUEEjoiScybYbgypToZ",
+    "HwqSZ1i1z3du1D93T1DcTNVqyucMh73zvu6FHLUHtC7y",
+    "DVpRZG7Fmc7TSpMV7Gvonn7CchoK92aUAFE3gt7Dpump"
   ]
 }
