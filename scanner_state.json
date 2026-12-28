@@ -245,11 +245,6 @@
       "created_at": "2026-12-28T16:30:46.819432839Z",
       "first_seen": "2026-12-28T16:30:57.123027+00:00"
     },
-    "CV7zKttPi1MGYPqhjcaisMcizHS1SYdL8RaysqU2KJe5": {
-      "symbol": "ECASH2",
-      "created_at": "2026-12-28T16:30:45.518492098Z",
-      "first_seen": "2026-12-28T16:30:57.123027+00:00"
-    },
     "24az3h53jiAdijCLTcw3uDWpUSvXxsj2fBKmhuXn475X": {
       "symbol": "PCT",
       "created_at": "2026-12-28T16:32:47.89605222Z",
@@ -449,6 +444,56 @@
       "symbol": "LIVECOIN",
       "created_at": "2026-12-28T16:38:54.440698139Z",
       "first_seen": "2026-12-28T16:39:09.590217+00:00"
+    },
+    "5fpqy8PRoU2bTZBirwHzfy3BombjVtX7ehJuubi3pump": {
+      "symbol": "Cuba",
+      "created_at": "2026-12-28T16:41:11.491374615Z",
+      "first_seen": "2026-12-28T16:41:14.636097+00:00"
+    },
+    "CV79XE5qwxmbMWMxuceYFL8wGJm6eEJKosDUxaWHZRta": {
+      "symbol": "dream",
+      "created_at": "2026-12-28T16:41:11.008071909Z",
+      "first_seen": "2026-12-28T16:41:14.636097+00:00"
+    },
+    "ECawEz9z5KCpF4h76jiFujurXY1Qa2jGyXkouycZpump": {
+      "symbol": "Zerg",
+      "created_at": "2026-12-28T16:41:09.992249119Z",
+      "first_seen": "2026-12-28T16:41:14.636097+00:00"
+    },
+    "G1wJs3Nv1nBSsRXNENNimYASzzLoxb2JeEZSAWT6btMA": {
+      "symbol": "BTC-UP",
+      "created_at": "2026-12-28T16:41:09.260409808Z",
+      "first_seen": "2026-12-28T16:41:14.636097+00:00"
+    },
+    "CChT8qVg4nUuxBnda7CnP8JC99yp47VLXXZuSzKupump": {
+      "symbol": "ZORG",
+      "created_at": "2026-12-28T16:41:08.571933395Z",
+      "first_seen": "2026-12-28T16:41:14.636097+00:00"
+    },
+    "5dAweGgzNnFFGxbePB9d61LGgEb3gLbYQqbbko4yZZo7": {
+      "symbol": "LCL",
+      "created_at": "2026-12-28T16:41:08.493746116Z",
+      "first_seen": "2026-12-28T16:41:14.636097+00:00"
+    },
+    "5vEosfdyC8poTqLivKYB86hhYiQaxyWsqywut92Jh999": {
+      "symbol": "GEMBER",
+      "created_at": "2026-12-28T16:41:08.46816884Z",
+      "first_seen": "2026-12-28T16:41:14.636097+00:00"
+    },
+    "AHgFeRpKm9icSccvxrhLMMLPdbNn9EskRg3Sn4XXUXsS": {
+      "symbol": "warcoin",
+      "created_at": "2026-12-28T16:41:07.234093054Z",
+      "first_seen": "2026-12-28T16:41:14.636097+00:00"
+    },
+    "7NfTfWEzfJPSm2Beb3NET4atCsd5Q2N97tEYt4qNpump": {
+      "symbol": "Dex",
+      "created_at": "2026-12-28T16:41:05.27708873Z",
+      "first_seen": "2026-12-28T16:41:14.636097+00:00"
+    },
+    "HjfXDC7MFyzypzwfqfZCS4i4zmJcY8mbcHEoA5UHvmYh": {
+      "symbol": "TESTONLY",
+      "created_at": "2026-12-28T16:41:05.195530682Z",
+      "first_seen": "2026-12-28T16:41:14.636097+00:00"
     }
   },
   "alerted": [
@@ -1157,7 +1202,6 @@
     "SNKYX2Lf3g146FMDXri48Cqi9cWi3SStbno74Ndpump"
   ],
   "rejected": [
-    "HxrsBU7EQb6z9X3ifi8EwFF7TDF3tB8iro13ERa8pump",
     "3yxsNufZSWNrvMXw8gwCJFCuUkuTDsb1a55aR7evpump",
     "2iEtCtoAfgJGzGc2kTHiU4RrjKqehJCpu5dqokg3pump",
     "7KJdhbgBZwCLW91K5G4XpsRpBZTXtdMaftw6ZLAypump",
@@ -3156,6 +3200,7 @@
     "9snpbcUao6sFocWnTv5FpbTAmvtTZvw3qxFkheVjXY6W",
     "7Egzsdpr1GibbGe9qByyMyexdkbEpBDjxTKzFU6qKb3Y",
     "13FsM6S3eFze8HAgXqB1DWJfUtN3kPEwHo2VQB4ZSRyt",
-    "7esUB5azWHRUDXA9w2VbocA2ojK2vxUoTKmghTEduNFG"
+    "7esUB5azWHRUDXA9w2VbocA2ojK2vxUoTKmghTEduNFG",
+    "CV7zKttPi1MGYPqhjcaisMcizHS1SYdL8RaysqU2KJe5"
   ]
 }
