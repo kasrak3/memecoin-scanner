@@ -1,55 +1,5 @@
 {
   "pending": {
-    "5i8Pd7DivL78rLPPxbxAQPPteftc2ufRidE2yu2bQfVR": {
-      "symbol": "",
-      "created_at": "2026-12-31T14:56:06.041566193Z",
-      "first_seen": "2026-12-31T14:56:06.959851+00:00"
-    },
-    "Bt4GfqPKpQv4tLnpfrjzPsSPRKPQQnf8rqLWw1SbBAGS": {
-      "symbol": "Rfefx",
-      "created_at": "2026-12-31T14:56:03.170247605Z",
-      "first_seen": "2026-12-31T14:56:06.959851+00:00"
-    },
-    "3NCQ4VtPGVaE5CnSjRkStfcX4wGJVTCe69UPsjVR2bSc": {
-      "symbol": "HXLTTS",
-      "created_at": "2026-12-31T14:56:02.293472033Z",
-      "first_seen": "2026-12-31T14:56:06.959851+00:00"
-    },
-    "Dz3Wn154GPqmq8jXCzsCZWk9MGrvt17YmGoGkD2Spump": {
-      "symbol": "Lone",
-      "created_at": "2026-12-31T14:55:59.272682171Z",
-      "first_seen": "2026-12-31T14:56:06.959851+00:00"
-    },
-    "FibzDu46BCEx4VC5bgHyZjdDcomTPM8WhSknF1u5jv6J": {
-      "symbol": "RHINOCEROS",
-      "created_at": "2026-12-31T14:55:58.097186984Z",
-      "first_seen": "2026-12-31T14:56:06.959851+00:00"
-    },
-    "AfCQM21yQFnAdaWrTabhUk5GzFHwosRuLyXHRvr6wsET": {
-      "symbol": "alo",
-      "created_at": "2026-12-31T14:55:56.905829031Z",
-      "first_seen": "2026-12-31T14:56:06.959851+00:00"
-    },
-    "J2Cj5E68S7KhNLLM1n4eKQJUShmJcYKVoZ6SrKE1pump": {
-      "symbol": "FREEDOM",
-      "created_at": "2026-12-31T14:55:56.454285541Z",
-      "first_seen": "2026-12-31T14:56:06.959851+00:00"
-    },
-    "5fke14uxaopqgmpDM681kjcozmsnuxSRkHyjjudApump": {
-      "symbol": "BCST",
-      "created_at": "2026-12-31T14:55:56.27567259Z",
-      "first_seen": "2026-12-31T14:56:06.959851+00:00"
-    },
-    "EjSA5fkZNCFpcBsRCP1uaNkv2EiV4HJzcPbEfQsiCW7v": {
-      "symbol": "NVIDIA",
-      "created_at": "2026-12-31T14:55:54.359566589Z",
-      "first_seen": "2026-12-31T14:56:06.959851+00:00"
-    },
-    "2NfAoDjJioRCMPB3KME7R74UusX1hkyNJpBtxXy1Tywf": {
-      "symbol": "",
-      "created_at": "2026-12-31T14:55:53.929340622Z",
-      "first_seen": "2026-12-31T14:56:06.959851+00:00"
-    },
     "3fBPs5qWQXPqrCX6mAmUKXbSVWK5XBy628eKHtXrpump": {
       "symbol": "SPU",
       "created_at": "2026-12-31T14:58:21.217682471Z",
@@ -1743,7 +1693,12 @@
     "HrgfkGmyHYNANg8CTTKFaJ5hamEtc3BoE1995dvhpump": {
       "symbol": "INSYN",
       "created_at": "2026-12-31T16:23:41.209636703Z",
-      "first_seen": "2026-12-31T16:23:53.852807+00:00"
+      "first_seen": "2026-12-31T16:23:53.852807+00:00",
+      "confirm": {
+        "liquidity": 6994.73,
+        "market_cap": 15379,
+        "at": "2026-12-31T16:56:39.264738+00:00"
+      }
     },
     "7eqLJTffpdsLDannNTcTHUvjCPH2Z48JeqkDMwXHpump": {
       "symbol": "John",
@@ -2329,6 +2284,56 @@
       "symbol": "trench",
       "created_at": "2026-12-31T16:53:47.031008919Z",
       "first_seen": "2026-12-31T16:53:59.649411+00:00"
+    },
+    "66QVku26P4LwMyMfdEhq9X52q1yFVXX676PZUXCpxdtL": {
+      "symbol": "Bank",
+      "created_at": "2026-12-31T16:56:29.474995534Z",
+      "first_seen": "2026-12-31T16:56:39.264456+00:00"
+    },
+    "FuDdJef76bxzs3Q4yGyUp2mPJ6Le63bfjNzwPARxpump": {
+      "symbol": "SPICE",
+      "created_at": "2026-12-31T16:56:29.448178522Z",
+      "first_seen": "2026-12-31T16:56:39.264456+00:00"
+    },
+    "9kTWhRTQaGCC6FY4Nduy7vUoav64Hfgm7f67Niropump": {
+      "symbol": "FLOWER",
+      "created_at": "2026-12-31T16:56:29.418095828Z",
+      "first_seen": "2026-12-31T16:56:39.264456+00:00"
+    },
+    "2mEQV2srYJG3tbetbuRc5xaEtZStZY8UykE3Nw5dpump": {
+      "symbol": "SPAPE",
+      "created_at": "2026-12-31T16:56:29.303558721Z",
+      "first_seen": "2026-12-31T16:56:39.264456+00:00"
+    },
+    "J5p1WfdRrfjrFwZ2F8v2mEHfVEwSVyC3UuW2tsVpump": {
+      "symbol": "FLOWER",
+      "created_at": "2026-12-31T16:56:27.462100099Z",
+      "first_seen": "2026-12-31T16:56:39.264456+00:00"
+    },
+    "Hi2NxqcwUPiCBdx3uz9LE1gXy9ad5Drzfja28cLLpump": {
+      "symbol": "OnchainPvP",
+      "created_at": "2026-12-31T16:56:25.567385031Z",
+      "first_seen": "2026-12-31T16:56:39.264456+00:00"
+    },
+    "GxWUU6rwuNZPUPbHG1DcRJhkTY848EtqbFTYxxoV7CNa": {
+      "symbol": "ZLCRDL",
+      "created_at": "2026-12-31T16:56:23.993837749Z",
+      "first_seen": "2026-12-31T16:56:39.264456+00:00"
+    },
+    "Ef4HDyEk8A1C24jZXWo44CiiRQTuhBiFHiosW2yCpump": {
+      "symbol": "BANK",
+      "created_at": "2026-12-31T16:56:23.860870156Z",
+      "first_seen": "2026-12-31T16:56:39.264456+00:00"
+    },
+    "NLbNr9vot9gdxZReaLFoXH3Z68LezUNfMH86cMr2oCk": {
+      "symbol": "CEDIL",
+      "created_at": "2026-12-31T16:56:23.327001865Z",
+      "first_seen": "2026-12-31T16:56:39.264456+00:00"
+    },
+    "F9SFPz5Q1RSRcPXiW2rCU2U6DE9onzhYTiqn8Skzpump": {
+      "symbol": "ANVIL",
+      "created_at": "2026-12-31T16:56:22.949272809Z",
+      "first_seen": "2026-12-31T16:56:39.264456+00:00"
     }
   },
   "alerted": [
