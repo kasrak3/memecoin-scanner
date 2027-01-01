@@ -915,11 +915,6 @@
       "created_at": "2027-01-01T00:06:27.085512128Z",
       "first_seen": "2027-01-01T00:06:33.278219+00:00"
     },
-    "ED2uPmsyZAAycinMgNNEB6LoKuVrHJn3c4XMHNksr5Ro": {
-      "symbol": "New Year",
-      "created_at": "2027-01-01T00:06:26.460300917Z",
-      "first_seen": "2027-01-01T00:06:33.278219+00:00"
-    },
     "9Y7QMKBhh4N2KuoR6PPBL9919v6nXDrkMYmvRb6afEtd": {
       "symbol": "NOVALUE",
       "created_at": "2027-01-01T00:06:26.424182858Z",
@@ -988,11 +983,6 @@
     "586gE36VFhNj9dz4kvC1NB2sgsyaS3FVh314Uogvpump": {
       "symbol": "COIN",
       "created_at": "2027-01-01T00:08:41.801682168Z",
-      "first_seen": "2027-01-01T00:08:56.818651+00:00"
-    },
-    "hCFurwnKW3btShxeanKg3wYGdbr6A79PkHf3Hz4La8h": {
-      "symbol": "Optimi",
-      "created_at": "2027-01-01T00:08:40.342174353Z",
       "first_seen": "2027-01-01T00:08:56.818651+00:00"
     },
     "7Qq2oEpwpQL7ToKEwC7REV6iVZ4HaXYjiL8huyJHEhhW": {
@@ -1149,6 +1139,56 @@
       "symbol": "ZAUC",
       "created_at": "2027-01-01T00:15:59.844763016Z",
       "first_seen": "2027-01-01T00:16:12.852137+00:00"
+    },
+    "GPtJhuV5sxFHgGqJqpeoMjEX5o8jHiBrUYTExzSRwMz2": {
+      "symbol": "NOVALUE",
+      "created_at": "2027-01-01T00:18:40.735662318Z",
+      "first_seen": "2027-01-01T00:18:43.729729+00:00"
+    },
+    "DTUXhqqM8L79j827Hmv6TR1M4Gr5GdtnidJq59dveggg": {
+      "symbol": "DRFSKV",
+      "created_at": "2027-01-01T00:18:39.973632659Z",
+      "first_seen": "2027-01-01T00:18:43.729729+00:00"
+    },
+    "YFd3sBUjWU59j1BtjAjSb8SunbzLNZY6aNfRfbK8NEz": {
+      "symbol": "DONOTBUY",
+      "created_at": "2027-01-01T00:18:39.585965186Z",
+      "first_seen": "2027-01-01T00:18:43.729729+00:00"
+    },
+    "A8nstNhMduQTs4Mgtpc9YqCVvkSbm9Ffwam8m83Du4c": {
+      "symbol": "Dyh9",
+      "created_at": "2027-01-01T00:18:39.415972535Z",
+      "first_seen": "2027-01-01T00:18:43.729729+00:00"
+    },
+    "3VpzByswCWey6H73fRYnUr2LRMXo4iUV3AY4uYxeXtdV": {
+      "symbol": "NOVALUE",
+      "created_at": "2027-01-01T00:18:37.976997301Z",
+      "first_seen": "2027-01-01T00:18:43.729729+00:00"
+    },
+    "HeH5CvfSRyHN6HDrLhVQN5oeP1thHvmS3EjAKA8KRGbQ": {
+      "symbol": "NOVALUE",
+      "created_at": "2027-01-01T00:18:37.646856551Z",
+      "first_seen": "2027-01-01T00:18:43.729729+00:00"
+    },
+    "F7w9rYu1ymdDignxHgw1TEvcJhsDrJEBLNDfY1ezTFSA": {
+      "symbol": "NOVALUE",
+      "created_at": "2027-01-01T00:18:37.591676362Z",
+      "first_seen": "2027-01-01T00:18:43.729729+00:00"
+    },
+    "CMbFmscgZb2YdQUZ8NqxQ9hEb5i8cWAzKVQhV4x4VzNj": {
+      "symbol": "Dyh9",
+      "created_at": "2027-01-01T00:18:37.577046139Z",
+      "first_seen": "2027-01-01T00:18:43.729729+00:00"
+    },
+    "5z1dPcBMk7PztvvcUcQTVo68kTaetYbSqD9M54h4CnJN": {
+      "symbol": "DO NOT BUY",
+      "created_at": "2027-01-01T00:18:37.575820744Z",
+      "first_seen": "2027-01-01T00:18:43.729729+00:00"
+    },
+    "yfdnxBQbQm8tUSoCDMLMWTLQMnBsNjroTpjNEMZRjTq": {
+      "symbol": "DAMELD",
+      "created_at": "2027-01-01T00:18:36.589466812Z",
+      "first_seen": "2027-01-01T00:18:43.729729+00:00"
     }
   },
   "alerted": [
@@ -1857,8 +1897,6 @@
     "SNKYX2Lf3g146FMDXri48Cqi9cWi3SStbno74Ndpump"
   ],
   "rejected": [
-    "3shztpYo7QT168442PfRn9AdDuPLuDxRnw3wiZD6wkUH",
-    "GN6SeY7igKvyojJTg1pS9NXY9YMtJWskhkANA49RHwxL",
     "7LmHDLjihra4bx461mjMMPksjWUbvZxiWAQshEBvQ49R",
     "B37rbm69wqaFQsBD7VUcHu5x5UpUSnKysTkmRgJ7x3B5",
     "CGGSR3taTTZzMvRujog7Mos1Ncuzv9VcQs7zaPVArSxZ",
@@ -3856,6 +3894,8 @@
     "5PifxugqWL5j4KhEf3oaoKCMb7PKLpZbQz8bwiedznyU",
     "7Jpm6X5KwCBHKhz896dp8JVzYn355ajXNdneLbEJpump",
     "BHNVsVsss93C1tzp76YBWJiodkXHhtdsUTdT8GdDM516",
-    "3QtZ2XQudjTKmiGhPrR73cW9E6sBB6SYNuMMVscLUMDk"
+    "3QtZ2XQudjTKmiGhPrR73cW9E6sBB6SYNuMMVscLUMDk",
+    "ED2uPmsyZAAycinMgNNEB6LoKuVrHJn3c4XMHNksr5Ro",
+    "hCFurwnKW3btShxeanKg3wYGdbr6A79PkHf3Hz4La8h"
   ]
 }
