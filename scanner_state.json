@@ -1950,16 +1950,6 @@
       "created_at": "2027-01-01T01:02:22.367744635Z",
       "first_seen": "2027-01-01T01:02:32.430041+00:00"
     },
-    "JADvpSz2Q8SCtyc4EyHXGbxCtUWzEpGaPVttJHUbpump": {
-      "symbol": "ROKO",
-      "created_at": "2027-01-01T01:02:21.364710808Z",
-      "first_seen": "2027-01-01T01:02:32.430041+00:00",
-      "confirm": {
-        "liquidity": 7872.95,
-        "market_cap": 18438,
-        "at": "2027-01-01T01:14:33.188797+00:00"
-      }
-    },
     "BVaYthNdzkkUjsZuNzfHuGrNaEx5yMQF1mKi1XRoGo8o": {
       "symbol": "Trust",
       "created_at": "2027-01-01T01:05:18.18403842Z",
@@ -2159,6 +2149,56 @@
       "symbol": "LUDLOW",
       "created_at": "2027-01-01T01:14:16.442903917Z",
       "first_seen": "2027-01-01T01:14:33.188549+00:00"
+    },
+    "B1Z8uxXthwpKdXxghCmUxjd19EWZLKYBBrWLMSykoZkn": {
+      "symbol": "FCHZ",
+      "created_at": "2027-01-01T01:17:33.753493551Z",
+      "first_seen": "2027-01-01T01:17:37.655080+00:00"
+    },
+    "DfgMYx8YGMYmeLqZRgXrwMh1h1M2f2qFey4oSv3p5jhW": {
+      "symbol": "FCHZ",
+      "created_at": "2027-01-01T01:17:32.971351649Z",
+      "first_seen": "2027-01-01T01:17:37.655080+00:00"
+    },
+    "DPenXHYffAvuL62np5CEYDFsnGY9s4XRCVUpKg8ypump": {
+      "symbol": "beer",
+      "created_at": "2027-01-01T01:17:32.426598177Z",
+      "first_seen": "2027-01-01T01:17:37.655080+00:00"
+    },
+    "632sDfBQB4MvDfvkWeDqJSMKcXTa4h7cCdqa6sW5koQy": {
+      "symbol": "FCHZ",
+      "created_at": "2027-01-01T01:17:32.355115912Z",
+      "first_seen": "2027-01-01T01:17:37.655080+00:00"
+    },
+    "4DpVDvAHPovJQQ5penWMWAVkZQSESS9VevDKDW8TghFk": {
+      "symbol": "NOVALUE",
+      "created_at": "2027-01-01T01:17:31.86960443Z",
+      "first_seen": "2027-01-01T01:17:37.655080+00:00"
+    },
+    "9xX4bDXkaYa7SCsSeW3MhZy9Cq2kGakQht73qN7xb21s": {
+      "symbol": "FCHZ",
+      "created_at": "2027-01-01T01:17:31.7740488Z",
+      "first_seen": "2027-01-01T01:17:37.655080+00:00"
+    },
+    "2CWkTU8ajNYBzvndMSvDpnPZvp7UNY1ovjVmrKaSxB1z": {
+      "symbol": "FCHZ",
+      "created_at": "2027-01-01T01:17:31.095901459Z",
+      "first_seen": "2027-01-01T01:17:37.655080+00:00"
+    },
+    "35TFCNjqRW5SsnF2RrcK1BXekhMFMoJ6aRrxTcg5Pdn3": {
+      "symbol": "FCHZ",
+      "created_at": "2027-01-01T01:17:30.403314644Z",
+      "first_seen": "2027-01-01T01:17:37.655080+00:00"
+    },
+    "ETr7cJgi2rqiyzWmSvGdTxzR4GPdUBoPAm6ZuTaNcnia": {
+      "symbol": "DONOTBUY",
+      "created_at": "2027-01-01T01:17:30.337745862Z",
+      "first_seen": "2027-01-01T01:17:37.655080+00:00"
+    },
+    "DaRBSYxkknuaat6CjL8ditYUD3wXs7H1xmNtoP6rU47w": {
+      "symbol": "FCHZ",
+      "created_at": "2027-01-01T01:17:29.870338186Z",
+      "first_seen": "2027-01-01T01:17:37.655080+00:00"
     }
   },
   "alerted": [
@@ -2867,7 +2907,6 @@
     "SNKYX2Lf3g146FMDXri48Cqi9cWi3SStbno74Ndpump"
   ],
   "rejected": [
-    "AZ353Q63aBtvQk7pGJUwef6JZrkpJgxtkR8Vrhgt4wu",
     "9ENK9FphHmv92Z5oUAWEm8UqFkWmYqdNFHpdjQti9UAH",
     "DjossXPi4qhuo8r2TPTENb6VW3HKRp19ohpEHZdyf7fs",
     "Fk3JEEu6bExQEMvayiWjfp5TaxsQbNyAU9tqncYwxeo5",
@@ -4866,6 +4905,7 @@
     "2WfUW6E2BCTkRqYgi8iWvxRwJ6XNii5WDHfSM1bW9pUQ",
     "HMNfgbaBbs1pghMLZoYPRsAR4c4sgKdZSD4qDkREgsSr",
     "2ztZbTGH55BpkNyJ52vk3P6zSrGGiGV7zGcEsE9Tom4c",
-    "HVvzwtyQ1cEGt5ML7WpywbXSjAnKnaZuwppSfxiuGq2Q"
+    "HVvzwtyQ1cEGt5ML7WpywbXSjAnKnaZuwppSfxiuGq2Q",
+    "JADvpSz2Q8SCtyc4EyHXGbxCtUWzEpGaPVttJHUbpump"
   ]
 }
