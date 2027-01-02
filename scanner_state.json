@@ -1020,16 +1020,6 @@
       "created_at": "2027-01-02T14:12:02.217827783Z",
       "first_seen": "2027-01-02T14:12:23.461994+00:00"
     },
-    "9z7P7JiHgPr15ws3y3EZZCFRCntVzWdkZhghiM25pump": {
-      "symbol": "RYKER",
-      "created_at": "2027-01-02T14:14:35.335408984Z",
-      "first_seen": "2027-01-02T14:14:40.117868+00:00",
-      "confirm": {
-        "liquidity": 9887.35,
-        "market_cap": 27759,
-        "at": "2027-01-02T15:12:38.570873+00:00"
-      }
-    },
     "4i9n3YadreYbQXpbRpx1ZHMrvioqNuwCSqFnbH49dDwf": {
       "symbol": "NOVALUE",
       "created_at": "2027-01-02T14:14:33.404520801Z",
@@ -2219,6 +2209,56 @@
       "symbol": "DO NOT BUY",
       "created_at": "2027-01-02T15:12:22.771480317Z",
       "first_seen": "2027-01-02T15:12:38.570671+00:00"
+    },
+    "5dmFS2dVKvMW4BTfMA4EKvkzBpXGTKoiwpWN4nEayMgg": {
+      "symbol": "CMJ",
+      "created_at": "2027-01-02T15:15:19.452214954Z",
+      "first_seen": "2027-01-02T15:15:22.643033+00:00"
+    },
+    "B8dwst1DnSBKZu2aUDEKcJ9QfbW5Lv7eaYfjPPq1pump": {
+      "symbol": "DEADBAT",
+      "created_at": "2027-01-02T15:15:18.901472599Z",
+      "first_seen": "2027-01-02T15:15:22.643033+00:00"
+    },
+    "Da7uPxpMQa3PTLmX3eLgdJtejMiAN61aQmDCTCAzxeJR": {
+      "symbol": "RCL",
+      "created_at": "2027-01-02T15:15:17.111355753Z",
+      "first_seen": "2027-01-02T15:15:22.643033+00:00"
+    },
+    "5ie4cHTuuqu48GzFtYewxTStSQzeBwKPCXPrdzLyKxj6": {
+      "symbol": "RYKER",
+      "created_at": "2027-01-02T15:15:16.183170185Z",
+      "first_seen": "2027-01-02T15:15:22.643033+00:00"
+    },
+    "EgmmaX3k4NRQ5tGh1iFg6PJxNNPH94JUYcwoUacaxrbU": {
+      "symbol": "PLASTIC",
+      "created_at": "2027-01-02T15:15:16.060532809Z",
+      "first_seen": "2027-01-02T15:15:22.643033+00:00"
+    },
+    "29Y2B3WPUEBrtnj4KJDa4HKX1igzn8LpFf7kubdDpump": {
+      "symbol": "RICCIME",
+      "created_at": "2027-01-02T15:15:14.207683499Z",
+      "first_seen": "2027-01-02T15:15:22.643033+00:00"
+    },
+    "8ttL4fV2WR1pzcF2oetGgBKACKbZHpmPKhELFxpsFfxK": {
+      "symbol": "MPN",
+      "created_at": "2027-01-02T15:15:13.052015615Z",
+      "first_seen": "2027-01-02T15:15:22.643033+00:00"
+    },
+    "Gdo7QPn4TignPs2sRuFPN6GojFnZ9viyiXa1ULFAdAo4": {
+      "symbol": "BUY",
+      "created_at": "2027-01-02T15:15:10.473839121Z",
+      "first_seen": "2027-01-02T15:15:22.643033+00:00"
+    },
+    "Fc1ksQsCr9Uphh1A3YLnVx45GS2QsU55ERWMkWSmpump": {
+      "symbol": "Lone",
+      "created_at": "2027-01-02T15:15:09.358315229Z",
+      "first_seen": "2027-01-02T15:15:22.643033+00:00"
+    },
+    "Fh9YEogyMxQdNCtqq7VwU3vA6TS8w9za3Eh9pBpXpump": {
+      "symbol": "TURRAP",
+      "created_at": "2027-01-02T15:15:04.207860268Z",
+      "first_seen": "2027-01-02T15:15:22.643033+00:00"
     }
   },
   "alerted": [
@@ -2925,7 +2965,8 @@
     "BDsRoDNvjS2pCump26xbsdp7gwGeHCBJw54RZ5avpump",
     "HkmZybDBszf9h96ZzaXsqDZF2Pj8GA1TowwpTjbKCNDR",
     "SNKYX2Lf3g146FMDXri48Cqi9cWi3SStbno74Ndpump",
-    "DkmPSdAMACtJK4qY5oupgpsZqhgoPHjvUPD2bPbYpump"
+    "DkmPSdAMACtJK4qY5oupgpsZqhgoPHjvUPD2bPbYpump",
+    "9z7P7JiHgPr15ws3y3EZZCFRCntVzWdkZhghiM25pump"
   ],
   "rejected": [
     "Qe52YFkAdBiPj2PmWLJRY1UyFWhusDHczsPRh3i5Nfi",
