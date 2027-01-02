@@ -1030,11 +1030,6 @@
       "created_at": "2027-01-02T06:41:19.558081862Z",
       "first_seen": "2027-01-02T06:41:29.691324+00:00"
     },
-    "Wra7YcFz7LTMeUhBjcHJcNgE5jRradsXnLRCVJuwfVF": {
-      "symbol": "faucet",
-      "created_at": "2027-01-02T06:41:16.721291124Z",
-      "first_seen": "2027-01-02T06:41:29.691324+00:00"
-    },
     "GSfuP887Gxgk9e9R8AYCAXXAn7wzBHkBxZmC7qhtpump": {
       "symbol": "SBOMBA",
       "created_at": "2027-01-02T06:41:15.527238391Z",
@@ -1224,6 +1219,56 @@
       "symbol": "UNIT",
       "created_at": "2027-01-02T06:48:29.193630659Z",
       "first_seen": "2027-01-02T06:48:52.458505+00:00"
+    },
+    "2bx94b4QEN4dLprNsj7oiwiUjoJqkdsVgBw1pLmMpump": {
+      "symbol": "pumpfun",
+      "created_at": "2027-01-02T06:51:11.85630619Z",
+      "first_seen": "2027-01-02T06:51:22.365938+00:00"
+    },
+    "7UuN5ctAcSEKbw8ZdLRKbRAbye2gStk3G4NEBQmepump": {
+      "symbol": "80085",
+      "created_at": "2027-01-02T06:51:11.42391794Z",
+      "first_seen": "2027-01-02T06:51:22.365938+00:00"
+    },
+    "Wx2AkNftzQDdpoLN6vSeRZMu91yDzb5b6YNojgQUHYx": {
+      "symbol": "",
+      "created_at": "2027-01-02T06:51:11.369478481Z",
+      "first_seen": "2027-01-02T06:51:22.365938+00:00"
+    },
+    "7mhFGLwupRZeD8LBUGsSDiCPaNmuJZ4NpQr1oBz1CVS6": {
+      "symbol": "MDNFMS",
+      "created_at": "2027-01-02T06:51:08.84312327Z",
+      "first_seen": "2027-01-02T06:51:22.365938+00:00"
+    },
+    "7yZgNH8BFwaxYbLnduqv3ZoJGgTBBhhCDW2Xy8Lx1op8": {
+      "symbol": "Tibet",
+      "created_at": "2027-01-02T06:51:07.714621614Z",
+      "first_seen": "2027-01-02T06:51:22.365938+00:00"
+    },
+    "5SHMBUAJ7rUKM1BVhWVA1MNLD4MxhmWy1ZsefWFZSqWH": {
+      "symbol": "ROUTE",
+      "created_at": "2027-01-02T06:51:06.767850459Z",
+      "first_seen": "2027-01-02T06:51:22.365938+00:00"
+    },
+    "ALMuqKSHm2jgojGSWdkZ8u5uo8phHhkgDEqyXvoUpump": {
+      "symbol": "SIREA",
+      "created_at": "2027-01-02T06:51:03.462046155Z",
+      "first_seen": "2027-01-02T06:51:22.365938+00:00"
+    },
+    "HT9KSDkvqSWwWG7oJopRdWhtSiZuYRtSrfA3NPTpump": {
+      "symbol": "TowerChes",
+      "created_at": "2027-01-02T06:51:03.36808521Z",
+      "first_seen": "2027-01-02T06:51:22.365938+00:00"
+    },
+    "2zdKSR8Avb4kLxmRoXj7fyYBqaKvmWZ1Akk4FfaNHVQp": {
+      "symbol": "GRIMREAPER",
+      "created_at": "2027-01-02T06:51:01.440600561Z",
+      "first_seen": "2027-01-02T06:51:22.365938+00:00"
+    },
+    "H9sXSxru6hQxTjrJo1N2qd14s8EWYuFWT39ZcWxcPEk": {
+      "symbol": "DONOTBUY",
+      "created_at": "2027-01-02T06:51:01.318003333Z",
+      "first_seen": "2027-01-02T06:51:22.365938+00:00"
     }
   },
   "alerted": [
@@ -1932,7 +1977,6 @@
     "SNKYX2Lf3g146FMDXri48Cqi9cWi3SStbno74Ndpump"
   ],
   "rejected": [
-    "5nEAxkHgswSsHLtZTy9H9oaB2wVGjQFSXZbaLA1nedUj",
     "7ZpZX6p9pKfZEDSEteSiCYdM6ScsxBLj1A9f4kQei8d5",
     "EBsgEvniiB72aWwY2xKjwwojcQPKMpwnT9N8AvEt38N2",
     "2bSCZxsojgPvZSNUY3nargg3zP64R6HRCKTwuFZ4BXky",
@@ -3931,6 +3975,7 @@
     "8V7nwUh7vkfYrTC9x1FsdR5aPam5e75HTVc6aBT4kSR8",
     "ASLU6A5g9LfQHJGVA7M64WUw8FrGcUTBCaYTTp7EsM3z",
     "2ak1MSbJRTSj7tKtfJyRAiqwxaWPFJ8yDQfKoqdUCpNo",
-    "9koRwo6iXp95reev1LW3REH9VK8JkQDvW7UVwDwNQQXo"
+    "9koRwo6iXp95reev1LW3REH9VK8JkQDvW7UVwDwNQQXo",
+    "Wra7YcFz7LTMeUhBjcHJcNgE5jRradsXnLRCVJuwfVF"
   ]
 }
