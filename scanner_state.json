@@ -1,50 +1,5 @@
 {
   "pending": {
-    "5eQQZvg9HSxsqKXTdrbZ9RMvAeB8X2veecCKXPMZpump": {
-      "symbol": "AI",
-      "created_at": "2027-01-01T22:41:02.915079043Z",
-      "first_seen": "2027-01-01T22:41:08.017596+00:00"
-    },
-    "AZrCscY6WXJi9rVZfWVZFNg968Q8aCZduw6VkGDLLePF": {
-      "symbol": "CCHTBR",
-      "created_at": "2027-01-01T22:41:02.428194484Z",
-      "first_seen": "2027-01-01T22:41:08.017596+00:00"
-    },
-    "GaHjTzPkcn2TPmSiisJ3WUXJehj3vaEZY1E5aYVZMaYj": {
-      "symbol": "NOVALUE",
-      "created_at": "2027-01-01T22:41:01.565464072Z",
-      "first_seen": "2027-01-01T22:41:08.017596+00:00"
-    },
-    "Cf3hsHphKZ1KsKdgVDJ3j5Zb8AtvB6zCCsMTZqGjv6fB": {
-      "symbol": "NOVALUE",
-      "created_at": "2027-01-01T22:41:00.728114932Z",
-      "first_seen": "2027-01-01T22:41:08.017596+00:00"
-    },
-    "EofX1WSr6HFMaakRKyyEBB237CnUHU6pkYbjMhT3kz7a": {
-      "symbol": "NOVALUE",
-      "created_at": "2027-01-01T22:41:00.123850165Z",
-      "first_seen": "2027-01-01T22:41:08.017596+00:00"
-    },
-    "C5djECjotDsNxYrtjWdndfp9b6KUZkyX72WE9qewmwBf": {
-      "symbol": "PREFERR",
-      "created_at": "2027-01-01T22:40:59.140626346Z",
-      "first_seen": "2027-01-01T22:41:08.017596+00:00"
-    },
-    "8qgGp5vUj3ejtPvUtJbrTnLtyxigAFGj6o2NkG3xsXpN": {
-      "symbol": "NOVALUE",
-      "created_at": "2027-01-01T22:40:59.107699247Z",
-      "first_seen": "2027-01-01T22:41:08.017596+00:00"
-    },
-    "DbeCchf5zhx3JW6xKAHtMEBt3231NaEBnMBNbXvwfsu4": {
-      "symbol": "Ordinal",
-      "created_at": "2027-01-01T22:40:58.768260345Z",
-      "first_seen": "2027-01-01T22:41:08.017596+00:00"
-    },
-    "B4Uj68H1wE2qXBUuVEXX1Ez2RLNwiFtEhDvCurCzioV1": {
-      "symbol": "DO NOT BUY",
-      "created_at": "2027-01-01T22:40:58.300386149Z",
-      "first_seen": "2027-01-01T22:41:08.017596+00:00"
-    },
     "HhA1X8Rxskb7AbHso7sMfjPonJQx7AtSzMBnKUJTV3tQ": {
       "symbol": "X",
       "created_at": "2027-01-01T22:43:44.476515614Z",
@@ -2229,6 +2184,56 @@
       "symbol": "NOVALUE",
       "created_at": "2027-01-02T00:39:16.043274562Z",
       "first_seen": "2027-01-02T00:39:31.447824+00:00"
+    },
+    "H3HR5FwdcJWhRPVqQJ3oGhackgpPQ471KQdqhW3n4Q3m": {
+      "symbol": "test",
+      "created_at": "2027-01-02T00:42:06.855799129Z",
+      "first_seen": "2027-01-02T00:42:14.246072+00:00"
+    },
+    "2SqmMvtch4t8LKUKH3D3dECSQAJfY7d3SkJ5P6AT9JaU": {
+      "symbol": "test",
+      "created_at": "2027-01-02T00:42:06.241665024Z",
+      "first_seen": "2027-01-02T00:42:14.246072+00:00"
+    },
+    "HRxMZ9JMX6iU1cpFTeUDBcynKRB8hU1qxkuKFrLsLJub": {
+      "symbol": "hop",
+      "created_at": "2027-01-02T00:42:06.175390751Z",
+      "first_seen": "2027-01-02T00:42:14.246072+00:00"
+    },
+    "As9N5rKnYm6bNfGZRqnoBxZXWCYHKZgvvFHNcFgj52pJ": {
+      "symbol": "DO NOT BUY",
+      "created_at": "2027-01-02T00:42:01.721188321Z",
+      "first_seen": "2027-01-02T00:42:14.246072+00:00"
+    },
+    "CcxvoAx7hGe4QPo7EHr8fPdgNb8F8zVqhfJAGa9cwnxm": {
+      "symbol": "2Qqh",
+      "created_at": "2027-01-02T00:42:01.550006958Z",
+      "first_seen": "2027-01-02T00:42:14.246072+00:00"
+    },
+    "9ZfTjKEEpfpHHbBidrDfr5sBDkEsZMQxLLJm3oZnPstQ": {
+      "symbol": "ROUTE",
+      "created_at": "2027-01-02T00:42:00.748724025Z",
+      "first_seen": "2027-01-02T00:42:14.246072+00:00"
+    },
+    "5Qe39sSWHT1JWHt4pLqGrAaonwisYQE1G3bbPCecT4mm": {
+      "symbol": "2Qqh",
+      "created_at": "2027-01-02T00:42:00.15947659Z",
+      "first_seen": "2027-01-02T00:42:14.246072+00:00"
+    },
+    "CyP2ukETss3RE2e2aj4H65UgKiQhJurRPw2NMWnzpump": {
+      "symbol": "elsbc",
+      "created_at": "2027-01-02T00:42:00.09512974Z",
+      "first_seen": "2027-01-02T00:42:14.246072+00:00"
+    },
+    "8RapZcUqDs5LDMTsLKzNLiw8BeN7CY2UgojpEHW2kDs": {
+      "symbol": "OWP",
+      "created_at": "2027-01-02T00:41:59.387614067Z",
+      "first_seen": "2027-01-02T00:42:14.246072+00:00"
+    },
+    "6pyY5vws2ubCgWjac6cibaLCKRaNV4Pi9D4adS2UfDiT": {
+      "symbol": "hop",
+      "created_at": "2027-01-02T00:41:59.223344134Z",
+      "first_seen": "2027-01-02T00:42:14.246072+00:00"
     }
   },
   "alerted": [
